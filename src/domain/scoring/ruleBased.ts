@@ -1,5 +1,7 @@
 import type { Horse, HorseFactors, Race } from "../types";
 import { popularityByNumber } from "../odds";
+import jockeyDistanceTable from "../../data/jockeyDistance.json";
+import { jockeyDistancePhrase } from "./jockeyDistance.mjs";
 import { trackGateBiasScore } from "./trackGateBias.mjs";
 import { popularityWinScore, WIN_POP_BLEND } from "./popularityPrior";
 import {
@@ -127,7 +129,8 @@ export const ruleBasedScorer: Scorer = {
       horse.formStats?.lastRank != null
         ? `前走${horse.formStats.lastRank}着${formContextLabel(horse.formStats)}`
         : "前走データなし";
-    const rationale = `${horse.name}は複勝圏${placePotential}／1着見込み${winPotential}（${popNote}・${formNote}）。${highlights.join("・")}が牽引。単勝${horse.oddsWin.toFixed(1)}倍。`;
+    const jockeyNote = jockeyDistancePhrase(horse.jockey, race.distance, jockeyDistanceTable);
+    const rationale = `${horse.name}は複勝圏${placePotential}／1着見込み${winPotential}（${popNote}・${formNote}）。${highlights.join("・")}が牽引。単勝${horse.oddsWin.toFixed(1)}倍。${jockeyNote ? `${jockeyNote}。` : ""}`;
 
     return { placePotential, winPotential, factors, rationale };
   },

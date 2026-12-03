@@ -1,6 +1,8 @@
 /**
  * レース詳細の走行は、リクエスト中に netkeiba を取りに行かない。
- * 手元の馬成績キャッシュから、日付ごとの並びを src/data/sim-fields に書く。
+ * 手元の馬成績キャッシュと、TARGET 成績フルセットの通過順を合わせて
+ * 日付ごとの並びを src/data/sim-fields に書く。
+ * ラップがある日は、前3Fを paceFrontSec にする。キャッシュの前半は、ラップが無い日だけ残す。
  *   npx tsx scripts/build-sim-fields.mts
  *   npx tsx scripts/build-sim-fields.mts 2026-10-18
  */
@@ -11,6 +13,7 @@ import { parseDistanceMeters } from "../src/domain/courseNotes.mjs";
 import { flatSimId } from "../src/domain/sim/flatSimCatalog.ts";
 import { simFieldFromRuns } from "../src/domain/sim/nakayamaTurf1200Field.ts";
 import type { StyleRun } from "../src/domain/sim/runningStyle.ts";
+import { loadTfjvStyleIndex, mergeStyleRuns } from "./lib/tfjv-style.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const snapDir = path.join(root, "src", "data", "snapshots");
@@ -41,6 +44,8 @@ if (!names.length) {
 }
 
 await mkdir(outDir, { recursive: true });
+const tfjv = loadTfjvStyleIndex();
+console.log(`tfjv horses=${tfjv.horseCount} runs=${tfjv.runCount} laps=${tfjv.lapCount}`);
 
 for (const date of names) {
   const snap = JSON.parse(await readFile(path.join(snapDir, `${date}.json`), "utf8")) as {
@@ -64,7 +69,9 @@ for (const date of names) {
     if (!courseId) continue;
     const runsByNumber = new Map<number, StyleRun[]>();
     for (const horse of race.horses ?? []) {
-      runsByNumber.set(horse.number, horse.horseId ? await cachedRuns(horse.horseId) : []);
+      const cached = horse.horseId ? await cachedRuns(horse.horseId) : [];
+      const fromTfjv = horse.horseId ? tfjv.runsFor(horse.horseId) : [];
+      runsByNumber.set(horse.number, mergeStyleRuns(cached, fromTfjv));
     }
     const field = simFieldFromRuns(
       (race.horses ?? []).map((horse) => ({

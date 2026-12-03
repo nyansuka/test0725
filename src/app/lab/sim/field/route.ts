@@ -4,7 +4,7 @@ import path from "node:path";
 export const dynamic = "force-dynamic";
 
 /**
- * 並びは scripts/build-sim-fields.mts が馬成績キャッシュから先に作る。
+ * 並びは scripts/build-sim-fields.mts が馬成績キャッシュと成績フルセットから先に作る。
  * ここで netkeiba を取りに行くと、本番の関数が時間切れになり走行が出ない。
  */
 export async function GET(request: Request) {

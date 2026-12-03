@@ -1,0 +1,52 @@
+-- TARGET 騎手データ（見出し付き）。成績の馬行とは別。
+-- 適用: npm run tfjv:load-jockey
+
+CREATE TABLE IF NOT EXISTS tfjv_jockeys (
+  jockey_code TEXT PRIMARY KEY,
+  rank_no SMALLINT,
+  name_short TEXT NOT NULL,
+  name_full TEXT,
+  reading TEXT,
+  name_en TEXT,
+  affiliation TEXT,
+  age SMALLINT,
+  birthday DATE,
+  license_year SMALLINT,
+  career SMALLINT,
+  wins INTEGER,
+  seconds INTEGER,
+  thirds INTEGER,
+  outs INTEGER,
+  starts INTEGER,
+  win_rate REAL,
+  exacta_rate REAL,
+  place_rate REAL,
+  prev_wins INTEGER,
+  prev_seconds INTEGER,
+  prev_thirds INTEGER,
+  prev_outs INTEGER,
+  prev_starts INTEGER,
+  prev_win_rate REAL,
+  prev_exacta_rate REAL,
+  prev_place_rate REAL,
+  career_wins INTEGER,
+  career_seconds INTEGER,
+  career_thirds INTEGER,
+  career_outs INTEGER,
+  career_starts INTEGER,
+  career_win_rate REAL,
+  career_exacta_rate REAL,
+  career_place_rate REAL,
+  status TEXT,
+  checked SMALLINT,
+  win_yoy REAL,
+  starts_yoy REAL,
+  comment TEXT,
+  rank_flat SMALLINT,
+  rank_flat_prev SMALLINT,
+  source_file TEXT,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
+CREATE INDEX IF NOT EXISTS tfjv_jockeys_name_idx ON tfjv_jockeys (name_short);
+CREATE INDEX IF NOT EXISTS tfjv_jockeys_affiliation_idx ON tfjv_jockeys (affiliation);
