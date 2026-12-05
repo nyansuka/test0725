@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T06:25:30.821Z",
+  "fetchedAt": "2026-12-05T16:09:46.605Z",
   "source": "netkeiba (public pages / odds API + results)",
   "raceDate": "2026-12-05",
   "raceCount": 36,
@@ -26122,7 +26122,226 @@
         }
       ],
       "oddsUpdatedAt": "2026-12-05 12:41:45",
-      "featured": true
+      "featured": true,
+      "result": {
+        "status": "official",
+        "finishedAt": "2026-12-05T16:09:42.752Z",
+        "finishes": [
+          {
+            "rank": 1,
+            "number": 9,
+            "bracket": 5,
+            "name": "ローシャムパーク",
+            "jockey": "ルメール",
+            "time": "3:43.2",
+            "popularity": 4,
+            "oddsWin": 5.5
+          },
+          {
+            "rank": 2,
+            "number": 8,
+            "bracket": 5,
+            "name": "チャックネイト",
+            "jockey": "ムーア",
+            "time": "3:43.7",
+            "popularity": 6
+          },
+          {
+            "rank": 3,
+            "number": 12,
+            "bracket": 7,
+            "name": "パンジャ",
+            "jockey": "田辺",
+            "time": "3:43.7",
+            "popularity": 8
+          },
+          {
+            "rank": 4,
+            "number": 13,
+            "bracket": 7,
+            "name": "ホーエリート",
+            "jockey": "戸崎圭",
+            "time": "3:43.8",
+            "popularity": 1,
+            "oddsWin": 3.4
+          },
+          {
+            "rank": 5,
+            "number": 11,
+            "bracket": 6,
+            "name": "コーチェラバレー",
+            "jockey": "横山和",
+            "time": "3:43.8",
+            "popularity": 2,
+            "oddsWin": 4.9
+          },
+          {
+            "rank": 6,
+            "number": 2,
+            "bracket": 2,
+            "name": "シルブロン",
+            "jockey": "武藤",
+            "time": "3:44.0",
+            "popularity": 13
+          },
+          {
+            "rank": 7,
+            "number": 1,
+            "bracket": 1,
+            "name": "ゴールデンスナップ",
+            "jockey": "浜中",
+            "time": "3:44.1",
+            "popularity": 7
+          },
+          {
+            "rank": 8,
+            "number": 14,
+            "bracket": 8,
+            "name": "ショウナンラプンタ",
+            "jockey": "プーシャン",
+            "time": "3:44.2",
+            "popularity": 5
+          },
+          {
+            "rank": 9,
+            "number": 4,
+            "bracket": 3,
+            "name": "マイネルカンパーナ",
+            "jockey": "津村",
+            "time": "3:44.3",
+            "popularity": 9
+          },
+          {
+            "rank": 10,
+            "number": 7,
+            "bracket": 4,
+            "name": "メイショウブレゲ",
+            "jockey": "石橋脩",
+            "time": "3:44.4",
+            "popularity": 14
+          },
+          {
+            "rank": 11,
+            "number": 6,
+            "bracket": 4,
+            "name": "ヴェルミセル",
+            "jockey": "菅原明",
+            "time": "3:44.5",
+            "popularity": 11
+          },
+          {
+            "rank": 12,
+            "number": 3,
+            "bracket": 2,
+            "name": "ミラージュナイト",
+            "jockey": "丹内",
+            "time": "3:44.5",
+            "popularity": 3,
+            "oddsWin": 5.1
+          },
+          {
+            "rank": 13,
+            "number": 10,
+            "bracket": 6,
+            "name": "ブレイヴロッカー",
+            "jockey": "荻野極",
+            "time": "3:44.6",
+            "popularity": 10
+          },
+          {
+            "rank": 14,
+            "number": 15,
+            "bracket": 8,
+            "name": "コスモブッドレア",
+            "jockey": "菊沢",
+            "time": "3:46.2",
+            "popularity": 15
+          },
+          {
+            "rank": 15,
+            "number": 5,
+            "bracket": 3,
+            "name": "メリオーレム",
+            "jockey": "杉原",
+            "time": "3:46.5",
+            "popularity": 12
+          }
+        ],
+        "payouts": [
+          {
+            "betType": "win",
+            "selection": "9",
+            "payoutYen": 550,
+            "popularity": 4
+          },
+          {
+            "betType": "place",
+            "selection": "9",
+            "payoutYen": 220,
+            "popularity": 3
+          },
+          {
+            "betType": "place",
+            "selection": "8",
+            "payoutYen": 370,
+            "popularity": 6
+          },
+          {
+            "betType": "place",
+            "selection": "12",
+            "payoutYen": 470,
+            "popularity": 8
+          },
+          {
+            "betType": "bracket_quinella",
+            "selection": "5-5",
+            "payoutYen": 3080,
+            "popularity": 13
+          },
+          {
+            "betType": "quinella",
+            "selection": "8-9",
+            "payoutYen": 3600,
+            "popularity": 16
+          },
+          {
+            "betType": "wide",
+            "selection": "8-9",
+            "payoutYen": 1030,
+            "popularity": 11
+          },
+          {
+            "betType": "wide",
+            "selection": "9-12",
+            "payoutYen": 1710,
+            "popularity": 22
+          },
+          {
+            "betType": "wide",
+            "selection": "8-12",
+            "payoutYen": 4130,
+            "popularity": 44
+          },
+          {
+            "betType": "exacta",
+            "selection": "9-8",
+            "payoutYen": 6540,
+            "popularity": 28
+          },
+          {
+            "betType": "trio",
+            "selection": "8-9-12",
+            "payoutYen": 25120,
+            "popularity": 86
+          },
+          {
+            "betType": "trifecta",
+            "selection": "9-8-12",
+            "payoutYen": 111850,
+            "popularity": 372
+          }
+        ]
+      }
     },
     {
       "id": "nakayama-20261205-12",
@@ -28804,7 +29023,236 @@
         }
       ],
       "oddsUpdatedAt": "2026-12-05 12:16:30",
-      "featured": false
+      "featured": false,
+      "result": {
+        "status": "official",
+        "finishedAt": "2026-12-05T16:09:43.508Z",
+        "finishes": [
+          {
+            "rank": 1,
+            "number": 1,
+            "bracket": 1,
+            "name": "レザンノワール",
+            "jockey": "▲佐藤",
+            "time": "1:07.5",
+            "popularity": 8,
+            "oddsWin": 30.4
+          },
+          {
+            "rank": 2,
+            "number": 2,
+            "bracket": 1,
+            "name": "マキシマムドライブ",
+            "jockey": "菅原明",
+            "time": "1:07.5",
+            "popularity": 6
+          },
+          {
+            "rank": 3,
+            "number": 4,
+            "bracket": 2,
+            "name": "リヴァイ",
+            "jockey": "ルメール",
+            "time": "1:07.6",
+            "popularity": 1,
+            "oddsWin": 3.1
+          },
+          {
+            "rank": 4,
+            "number": 3,
+            "bracket": 2,
+            "name": "ラミアメンテ",
+            "jockey": "ムーア",
+            "time": "1:07.6",
+            "popularity": 2,
+            "oddsWin": 4.2
+          },
+          {
+            "rank": 5,
+            "number": 15,
+            "bracket": 8,
+            "name": "ビービーエフォート",
+            "jockey": "横山武",
+            "time": "1:07.8",
+            "popularity": 11
+          },
+          {
+            "rank": 6,
+            "number": 13,
+            "bracket": 7,
+            "name": "アイムインディ",
+            "jockey": "大野",
+            "time": "1:07.9",
+            "popularity": 10
+          },
+          {
+            "rank": 7,
+            "number": 11,
+            "bracket": 6,
+            "name": "スムースベルベット",
+            "jockey": "嶋田",
+            "time": "1:07.9",
+            "popularity": 12
+          },
+          {
+            "rank": 8,
+            "number": 7,
+            "bracket": 4,
+            "name": "イゾラフェリーチェ",
+            "jockey": "プーシャン",
+            "time": "1:07.9",
+            "popularity": 3,
+            "oddsWin": 5.1
+          },
+          {
+            "rank": 9,
+            "number": 8,
+            "bracket": 4,
+            "name": "ホワイトドラゴン",
+            "jockey": "横山和",
+            "time": "1:08.0",
+            "popularity": 5
+          },
+          {
+            "rank": 10,
+            "number": 6,
+            "bracket": 3,
+            "name": "ヴィヴァクラウン",
+            "jockey": "木幡巧",
+            "time": "1:08.1",
+            "popularity": 13
+          },
+          {
+            "rank": 11,
+            "number": 12,
+            "bracket": 6,
+            "name": "ホウオウブースター",
+            "jockey": "☆長浜",
+            "time": "1:08.2",
+            "popularity": 16
+          },
+          {
+            "rank": 12,
+            "number": 14,
+            "bracket": 7,
+            "name": "トラスコンガーデン",
+            "jockey": "江田照",
+            "time": "1:08.3",
+            "popularity": 14
+          },
+          {
+            "rank": 13,
+            "number": 10,
+            "bracket": 5,
+            "name": "ジャガード",
+            "jockey": "吉田豊",
+            "time": "1:08.4",
+            "popularity": 15
+          },
+          {
+            "rank": 14,
+            "number": 16,
+            "bracket": 8,
+            "name": "ウィングブルー",
+            "jockey": "戸崎圭",
+            "time": "1:08.4",
+            "popularity": 4,
+            "oddsWin": 6.3
+          },
+          {
+            "rank": 15,
+            "number": 5,
+            "bracket": 3,
+            "name": "ハイヤーマーク",
+            "jockey": "丹内",
+            "time": "1:08.4",
+            "popularity": 7
+          },
+          {
+            "rank": 16,
+            "number": 9,
+            "bracket": 5,
+            "name": "スターウェーブ",
+            "jockey": "三浦",
+            "time": "1:09.0",
+            "popularity": 9
+          }
+        ],
+        "payouts": [
+          {
+            "betType": "win",
+            "selection": "1",
+            "payoutYen": 3040,
+            "popularity": 8
+          },
+          {
+            "betType": "place",
+            "selection": "1",
+            "payoutYen": 630,
+            "popularity": 8
+          },
+          {
+            "betType": "place",
+            "selection": "2",
+            "payoutYen": 400,
+            "popularity": 6
+          },
+          {
+            "betType": "place",
+            "selection": "4",
+            "payoutYen": 170,
+            "popularity": 1
+          },
+          {
+            "betType": "bracket_quinella",
+            "selection": "1-1",
+            "payoutYen": 13950,
+            "popularity": 24
+          },
+          {
+            "betType": "quinella",
+            "selection": "1-2",
+            "payoutYen": 9340,
+            "popularity": 26
+          },
+          {
+            "betType": "wide",
+            "selection": "1-2",
+            "payoutYen": 2660,
+            "popularity": 27
+          },
+          {
+            "betType": "wide",
+            "selection": "1-4",
+            "payoutYen": 1720,
+            "popularity": 17
+          },
+          {
+            "betType": "wide",
+            "selection": "2-4",
+            "payoutYen": 640,
+            "popularity": 7
+          },
+          {
+            "betType": "exacta",
+            "selection": "1-2",
+            "payoutYen": 28810,
+            "popularity": 70
+          },
+          {
+            "betType": "trio",
+            "selection": "1-2-4",
+            "payoutYen": 11060,
+            "popularity": 33
+          },
+          {
+            "betType": "trifecta",
+            "selection": "1-2-4",
+            "payoutYen": 65930,
+            "popularity": 205
+          }
+        ]
+      }
     },
     {
       "id": "chukyo-20261205-1",
@@ -61542,7 +61990,254 @@
         }
       ],
       "oddsUpdatedAt": "2026-12-05 12:56:25",
-      "featured": false
+      "featured": false,
+      "result": {
+        "status": "official",
+        "finishedAt": "2026-12-05T16:09:44.321Z",
+        "finishes": [
+          {
+            "rank": 1,
+            "number": 11,
+            "bracket": 6,
+            "name": "チュウワメロディー",
+            "jockey": "小崎",
+            "time": "1:20.4",
+            "popularity": 4,
+            "oddsWin": 5.8
+          },
+          {
+            "rank": 2,
+            "number": 1,
+            "bracket": 1,
+            "name": "フロンティエール",
+            "jockey": "古川吉",
+            "time": "1:20.4",
+            "popularity": 2,
+            "oddsWin": 4.7
+          },
+          {
+            "rank": 3,
+            "number": 14,
+            "bracket": 7,
+            "name": "ホーリーステップ",
+            "jockey": "藤懸",
+            "time": "1:20.4",
+            "popularity": 8
+          },
+          {
+            "rank": 4,
+            "number": 4,
+            "bracket": 2,
+            "name": "ゴッドアイ",
+            "jockey": "斎藤",
+            "time": "1:20.7",
+            "popularity": 1,
+            "oddsWin": 4.2
+          },
+          {
+            "rank": 5,
+            "number": 10,
+            "bracket": 5,
+            "name": "エグジスタンス",
+            "jockey": "田口",
+            "time": "1:20.7",
+            "popularity": 5,
+            "oddsWin": 8.5
+          },
+          {
+            "rank": 6,
+            "number": 17,
+            "bracket": 8,
+            "name": "ザカリナン",
+            "jockey": "松本",
+            "time": "1:20.7",
+            "popularity": 12
+          },
+          {
+            "rank": 7,
+            "number": 16,
+            "bracket": 8,
+            "name": "ミスターマーボー",
+            "jockey": "原",
+            "time": "1:20.8",
+            "popularity": 6
+          },
+          {
+            "rank": 8,
+            "number": 13,
+            "bracket": 7,
+            "name": "ビーチェマーレ",
+            "jockey": "西塚",
+            "time": "1:20.8",
+            "popularity": 10
+          },
+          {
+            "rank": 9,
+            "number": 6,
+            "bracket": 3,
+            "name": "ドーギッド",
+            "jockey": "丸山",
+            "time": "1:20.9",
+            "popularity": 9
+          },
+          {
+            "rank": 10,
+            "number": 15,
+            "bracket": 7,
+            "name": "エナジーショット",
+            "jockey": "小沢",
+            "time": "1:20.9",
+            "popularity": 17
+          },
+          {
+            "rank": 11,
+            "number": 18,
+            "bracket": 8,
+            "name": "サリュエ",
+            "jockey": "高杉",
+            "time": "1:20.9",
+            "popularity": 7
+          },
+          {
+            "rank": 12,
+            "number": 8,
+            "bracket": 4,
+            "name": "ルクスノア",
+            "jockey": "荻野琢",
+            "time": "1:20.9",
+            "popularity": 11
+          },
+          {
+            "rank": 13,
+            "number": 3,
+            "bracket": 2,
+            "name": "フルールジェンヌ",
+            "jockey": "◇今村",
+            "time": "1:21.1",
+            "popularity": 3,
+            "oddsWin": 5.7
+          },
+          {
+            "rank": 14,
+            "number": 9,
+            "bracket": 5,
+            "name": "フクノフィアーノン",
+            "jockey": "富田",
+            "time": "1:21.2",
+            "popularity": 13
+          },
+          {
+            "rank": 15,
+            "number": 2,
+            "bracket": 1,
+            "name": "テルケンレンスキー",
+            "jockey": "野中",
+            "time": "1:21.2",
+            "popularity": 16
+          },
+          {
+            "rank": 16,
+            "number": 12,
+            "bracket": 6,
+            "name": "ルージュミレネール",
+            "jockey": "◇永島",
+            "time": "1:21.2",
+            "popularity": 15
+          },
+          {
+            "rank": 17,
+            "number": 7,
+            "bracket": 4,
+            "name": "スペードギニー",
+            "jockey": "▲河原田",
+            "time": "1:21.2",
+            "popularity": 14
+          },
+          {
+            "rank": 18,
+            "number": 5,
+            "bracket": 3,
+            "name": "ダングラール",
+            "jockey": "▲森田",
+            "time": "1:21.3",
+            "popularity": 18
+          }
+        ],
+        "payouts": [
+          {
+            "betType": "win",
+            "selection": "11",
+            "payoutYen": 580,
+            "popularity": 4
+          },
+          {
+            "betType": "place",
+            "selection": "11",
+            "payoutYen": 200,
+            "popularity": 2
+          },
+          {
+            "betType": "place",
+            "selection": "1",
+            "payoutYen": 190,
+            "popularity": 3
+          },
+          {
+            "betType": "place",
+            "selection": "14",
+            "payoutYen": 700,
+            "popularity": 8
+          },
+          {
+            "betType": "bracket_quinella",
+            "selection": "1-6",
+            "payoutYen": 1650,
+            "popularity": 9
+          },
+          {
+            "betType": "quinella",
+            "selection": "1-11",
+            "payoutYen": 1560,
+            "popularity": 4
+          },
+          {
+            "betType": "wide",
+            "selection": "1-11",
+            "payoutYen": 630,
+            "popularity": 4
+          },
+          {
+            "betType": "wide",
+            "selection": "11-14",
+            "payoutYen": 3760,
+            "popularity": 36
+          },
+          {
+            "betType": "wide",
+            "selection": "1-14",
+            "payoutYen": 1990,
+            "popularity": 21
+          },
+          {
+            "betType": "exacta",
+            "selection": "11-1",
+            "payoutYen": 3780,
+            "popularity": 14
+          },
+          {
+            "betType": "trio",
+            "selection": "1-11-14",
+            "payoutYen": 14660,
+            "popularity": 42
+          },
+          {
+            "betType": "trifecta",
+            "selection": "11-1-14",
+            "payoutYen": 94810,
+            "popularity": 284
+          }
+        ]
+      }
     },
     {
       "id": "hanshin-20261205-1",
@@ -84791,7 +85486,255 @@
         }
       ],
       "oddsUpdatedAt": "2026-12-05 12:25:05",
-      "featured": false
+      "featured": false,
+      "result": {
+        "status": "official",
+        "finishedAt": "2026-12-05T16:09:45.132Z",
+        "finishes": [
+          {
+            "rank": 1,
+            "number": 5,
+            "bracket": 3,
+            "name": "レディネス",
+            "jockey": "横山典",
+            "time": "1:44.1",
+            "popularity": 6,
+            "oddsWin": 9.3
+          },
+          {
+            "rank": 2,
+            "number": 1,
+            "bracket": 1,
+            "name": "ホウオウビスケッツ",
+            "jockey": "岩田康",
+            "time": "1:44.1",
+            "popularity": 4,
+            "oddsWin": 8.3
+          },
+          {
+            "rank": 3,
+            "number": 10,
+            "bracket": 5,
+            "name": "ヤマニンブークリエ",
+            "jockey": "角田和",
+            "time": "1:44.3",
+            "popularity": 15
+          },
+          {
+            "rank": 4,
+            "number": 7,
+            "bracket": 4,
+            "name": "キープカルム",
+            "jockey": "坂井",
+            "time": "1:44.4",
+            "popularity": 11
+          },
+          {
+            "rank": 5,
+            "number": 3,
+            "bracket": 2,
+            "name": "ファーヴェント",
+            "jockey": "Ｃデムーロ",
+            "time": "1:44.5",
+            "popularity": 7
+          },
+          {
+            "rank": 6,
+            "number": 14,
+            "bracket": 7,
+            "name": "ロードデルレイ",
+            "jockey": "マーカンド",
+            "time": "1:44.6",
+            "popularity": 3,
+            "oddsWin": 7.1
+          },
+          {
+            "rank": 7,
+            "number": 15,
+            "bracket": 7,
+            "name": "サトノシャイニング",
+            "jockey": "西村淳",
+            "time": "1:44.6",
+            "popularity": 2,
+            "oddsWin": 5.5
+          },
+          {
+            "rank": 8,
+            "number": 11,
+            "bracket": 6,
+            "name": "ガイアメンテ",
+            "jockey": "武豊",
+            "time": "1:44.7",
+            "popularity": 8
+          },
+          {
+            "rank": 9,
+            "number": 2,
+            "bracket": 1,
+            "name": "センツブラッド",
+            "jockey": "川田",
+            "time": "1:44.8",
+            "popularity": 12
+          },
+          {
+            "rank": 10,
+            "number": 9,
+            "bracket": 5,
+            "name": "デビットバローズ",
+            "jockey": "池添",
+            "time": "1:44.9",
+            "popularity": 5,
+            "oddsWin": 8.4
+          },
+          {
+            "rank": 11,
+            "number": 17,
+            "bracket": 8,
+            "name": "ゴンバデカーブース",
+            "jockey": "飛田愛",
+            "time": "1:44.9",
+            "popularity": 13
+          },
+          {
+            "rank": 12,
+            "number": 6,
+            "bracket": 3,
+            "name": "レガーロデルシエロ",
+            "jockey": "幸",
+            "time": "1:44.9",
+            "popularity": 9
+          },
+          {
+            "rank": 13,
+            "number": 13,
+            "bracket": 7,
+            "name": "ゾロアストロ",
+            "jockey": "岩田望",
+            "time": "1:45.0",
+            "popularity": 1,
+            "oddsWin": 3.3
+          },
+          {
+            "rank": 14,
+            "number": 18,
+            "bracket": 8,
+            "name": "サフィラ",
+            "jockey": "松山",
+            "time": "1:45.1",
+            "popularity": 14
+          },
+          {
+            "rank": 15,
+            "number": 4,
+            "bracket": 2,
+            "name": "メイショウハチコウ",
+            "jockey": "菱田",
+            "time": "1:45.1",
+            "popularity": 10
+          },
+          {
+            "rank": 16,
+            "number": 8,
+            "bracket": 4,
+            "name": "ブエナオンダ",
+            "jockey": "田山",
+            "time": "1:45.2",
+            "popularity": 16
+          },
+          {
+            "rank": 17,
+            "number": 12,
+            "bracket": 6,
+            "name": "ロングラン",
+            "jockey": "高倉",
+            "time": "1:45.4",
+            "popularity": 17
+          },
+          {
+            "rank": 18,
+            "number": 16,
+            "bracket": 8,
+            "name": "ショウナンマグマ",
+            "jockey": "吉村",
+            "time": "1:46.4",
+            "popularity": 18
+          }
+        ],
+        "payouts": [
+          {
+            "betType": "win",
+            "selection": "5",
+            "payoutYen": 930,
+            "popularity": 6
+          },
+          {
+            "betType": "place",
+            "selection": "5",
+            "payoutYen": 340,
+            "popularity": 5
+          },
+          {
+            "betType": "place",
+            "selection": "1",
+            "payoutYen": 330,
+            "popularity": 4
+          },
+          {
+            "betType": "place",
+            "selection": "10",
+            "payoutYen": 3340,
+            "popularity": 15
+          },
+          {
+            "betType": "bracket_quinella",
+            "selection": "1-3",
+            "payoutYen": 2130,
+            "popularity": 7
+          },
+          {
+            "betType": "quinella",
+            "selection": "1-5",
+            "payoutYen": 2930,
+            "popularity": 10
+          },
+          {
+            "betType": "wide",
+            "selection": "1-5",
+            "payoutYen": 880,
+            "popularity": 7
+          },
+          {
+            "betType": "wide",
+            "selection": "5-10",
+            "payoutYen": 18430,
+            "popularity": 89
+          },
+          {
+            "betType": "wide",
+            "selection": "1-10",
+            "payoutYen": 18750,
+            "popularity": 90
+          },
+          {
+            "betType": "exacta",
+            "selection": "5-1",
+            "payoutYen": 6580,
+            "popularity": 21
+          },
+          {
+            "betType": "trio",
+            "selection": "1-5-10",
+            "payoutYen": 133210,
+            "popularity": 265
+          },
+          {
+            "betType": "trifecta",
+            "selection": "5-1-10",
+            "payoutYen": 547600,
+            "popularity": 279
+          }
+        ]
+      }
     },
     {
       "id": "hanshin-20261205-12",
@@ -87211,7 +88154,218 @@
         }
       ],
       "oddsUpdatedAt": "2026-12-05 12:07:20",
-      "featured": false
+      "featured": false,
+      "result": {
+        "status": "official",
+        "finishedAt": "2026-12-05T16:09:46.032Z",
+        "finishes": [
+          {
+            "rank": 1,
+            "number": 6,
+            "bracket": 4,
+            "name": "ソングオブザバード",
+            "jockey": "岩田望",
+            "time": "1:59.4",
+            "popularity": 5,
+            "oddsWin": 11.1
+          },
+          {
+            "rank": 2,
+            "number": 5,
+            "bracket": 4,
+            "name": "オープンザパンドラ",
+            "jockey": "吉村",
+            "time": "1:59.5",
+            "popularity": 7
+          },
+          {
+            "rank": 3,
+            "number": 12,
+            "bracket": 7,
+            "name": "ルクスキャンディ",
+            "jockey": "☆田山",
+            "time": "1:59.8",
+            "popularity": 10
+          },
+          {
+            "rank": 4,
+            "number": 8,
+            "bracket": 5,
+            "name": "コスモフィレンツェ",
+            "jockey": "マーカンド",
+            "time": "1:59.8",
+            "popularity": 4,
+            "oddsWin": 7.8
+          },
+          {
+            "rank": 5,
+            "number": 9,
+            "bracket": 6,
+            "name": "マイリトルヒーロー",
+            "jockey": "幸",
+            "time": "2:00.0",
+            "popularity": 1,
+            "oddsWin": 3.1
+          },
+          {
+            "rank": 6,
+            "number": 3,
+            "bracket": 3,
+            "name": "レイワノキセキ",
+            "jockey": "高倉",
+            "time": "2:00.1",
+            "popularity": 8
+          },
+          {
+            "rank": 7,
+            "number": 1,
+            "bracket": 1,
+            "name": "マカナアネラ",
+            "jockey": "角田和",
+            "time": "2:00.1",
+            "popularity": 6
+          },
+          {
+            "rank": 8,
+            "number": 2,
+            "bracket": 2,
+            "name": "ティタノマキア",
+            "jockey": "Ｃデムーロ",
+            "time": "2:00.2",
+            "popularity": 3,
+            "oddsWin": 4.2
+          },
+          {
+            "rank": 9,
+            "number": 7,
+            "bracket": 5,
+            "name": "ピカキウイ",
+            "jockey": "西村淳",
+            "time": "2:00.4",
+            "popularity": 2,
+            "oddsWin": 3.5
+          },
+          {
+            "rank": 10,
+            "number": 10,
+            "bracket": 6,
+            "name": "サイモンノーブル",
+            "jockey": "△柴田裕",
+            "time": "2:00.5",
+            "popularity": 13
+          },
+          {
+            "rank": 11,
+            "number": 4,
+            "bracket": 3,
+            "name": "アージュドール",
+            "jockey": "菱田",
+            "time": "2:00.6",
+            "popularity": 12
+          },
+          {
+            "rank": 12,
+            "number": 13,
+            "bracket": 8,
+            "name": "ウインキングリー",
+            "jockey": "松若",
+            "time": "2:00.7",
+            "popularity": 11
+          },
+          {
+            "rank": 13,
+            "number": 14,
+            "bracket": 8,
+            "name": "ゴールデンテティス",
+            "jockey": "加藤",
+            "time": "2:01.1",
+            "popularity": 9
+          },
+          {
+            "rank": 14,
+            "number": 11,
+            "bracket": 7,
+            "name": "ウィスピア",
+            "jockey": "▲和田陽",
+            "time": "2:01.1",
+            "popularity": 14
+          }
+        ],
+        "payouts": [
+          {
+            "betType": "win",
+            "selection": "6",
+            "payoutYen": 1110,
+            "popularity": 5
+          },
+          {
+            "betType": "place",
+            "selection": "6",
+            "payoutYen": 300,
+            "popularity": 5
+          },
+          {
+            "betType": "place",
+            "selection": "5",
+            "payoutYen": 440,
+            "popularity": 7
+          },
+          {
+            "betType": "place",
+            "selection": "12",
+            "payoutYen": 1770,
+            "popularity": 10
+          },
+          {
+            "betType": "bracket_quinella",
+            "selection": "4-4",
+            "payoutYen": 7730,
+            "popularity": 20
+          },
+          {
+            "betType": "quinella",
+            "selection": "5-6",
+            "payoutYen": 8050,
+            "popularity": 24
+          },
+          {
+            "betType": "wide",
+            "selection": "5-6",
+            "payoutYen": 2240,
+            "popularity": 24
+          },
+          {
+            "betType": "wide",
+            "selection": "6-12",
+            "payoutYen": 7060,
+            "popularity": 38
+          },
+          {
+            "betType": "wide",
+            "selection": "5-12",
+            "payoutYen": 7710,
+            "popularity": 41
+          },
+          {
+            "betType": "exacta",
+            "selection": "6-5",
+            "payoutYen": 13210,
+            "popularity": 42
+          },
+          {
+            "betType": "trio",
+            "selection": "5-6-12",
+            "payoutYen": 94110,
+            "popularity": 132
+          },
+          {
+            "betType": "trifecta",
+            "selection": "6-5-12",
+            "payoutYen": 352190,
+            "popularity": 572
+          }
+        ]
+      }
     }
   ]
 }
