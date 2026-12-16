@@ -1,12 +1,41 @@
 import type { Race } from "@/domain/types";
+import type { EntryScoreRank } from "@/domain/scoreRank";
 import { displayFinishJockey, formatFinishLine, groupPayouts, payoutLabel } from "@/domain/results";
+import { LongshotMark, ScoreRankMark } from "@/components/LongshotMark";
 
 type Props = {
   race: Race;
   compact?: boolean;
+  scoreRanks?: Map<number, EntryScoreRank>;
+  longshotNumbers?: ReadonlySet<number>;
 };
 
-export function RaceResultPanel({ race, compact = false }: Props) {
+function ResultMarks({
+  number,
+  scoreRanks,
+  longshotNumbers,
+}: {
+  number: number;
+  scoreRanks?: Map<number, EntryScoreRank>;
+  longshotNumbers?: ReadonlySet<number>;
+}) {
+  const rank = scoreRanks?.get(number);
+  const marked = longshotNumbers?.has(number) ?? false;
+  if (!rank && !marked) return null;
+  return (
+    <span className="inline-flex items-center gap-0.5 align-middle">
+      {rank ? <ScoreRankMark rank={rank.axisRank} /> : null}
+      {marked ? <LongshotMark /> : null}
+    </span>
+  );
+}
+
+export function RaceResultPanel({
+  race,
+  compact = false,
+  scoreRanks,
+  longshotNumbers,
+}: Props) {
   const result = race.result;
   if (!result?.finishes?.length) {
     return (
@@ -46,6 +75,11 @@ export function RaceResultPanel({ race, compact = false }: Props) {
                 {f.rank ?? "—"}着
               </span>
               <span className="ml-2 font-semibold tabular-nums">{f.number}</span>
+              <ResultMarks
+                number={f.number}
+                scoreRanks={scoreRanks}
+                longshotNumbers={longshotNumbers}
+              />
               <span className="ml-1.5 font-medium">{f.name}</span>
             </p>
             <p className="mt-0.5 text-[11px] text-ink/55">
@@ -80,7 +114,16 @@ export function RaceResultPanel({ race, compact = false }: Props) {
                   {f.rank ?? "—"}
                 </td>
                 <td className="px-1.5 py-1 font-semibold tabular-nums">{f.number}</td>
-                <td className="px-1.5 py-1 font-medium">{f.name}</td>
+                <td className="px-1.5 py-1 font-medium">
+                  <span className="inline-flex items-center gap-1">
+                    <ResultMarks
+                      number={f.number}
+                      scoreRanks={scoreRanks}
+                      longshotNumbers={longshotNumbers}
+                    />
+                    {f.name}
+                  </span>
+                </td>
                 <td className="px-1.5 py-1 text-ink/60">{displayFinishJockey(race, f)}</td>
                 <td className="px-1.5 py-1">{f.time ?? "—"}</td>
                 <td className="px-1.5 py-1">{f.popularity != null ? `${f.popularity}人` : "—"}</td>

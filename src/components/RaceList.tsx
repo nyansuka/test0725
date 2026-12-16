@@ -12,7 +12,7 @@ import { useSettings } from "@/components/SettingsProvider";
 import { useRaceCatalog } from "@/components/RaceCatalogProvider";
 import { useRaceDay } from "@/components/RaceDayProvider";
 import { filterRacesByDate, groupRacesByVenue } from "@/data/races";
-import { LongshotMark, AxisMark, SuperWatchMark, DangerousFavMark, longshotHorseNumbers } from "@/components/LongshotMark";
+import { LongshotMark, AxisMark, ScoreRankMark, SuperWatchMark, DangerousFavMark, longshotHorseNumbers } from "@/components/LongshotMark";
 import { formatCandidateLabel } from "@/domain/experiment";
 import { formatJstDateLabel } from "@/domain/date";
 import {
@@ -29,6 +29,7 @@ import {
   formatWinOdds,
 } from "@/domain/odds";
 import { axisIndexByNumber, selectAxisHorses } from "@/domain/axis";
+import { entryScoreRanks } from "@/domain/scoreRank";
 import {
   dangerousFavReasonLabels,
   findDangerousFirstFavorite,
@@ -68,6 +69,7 @@ function RaceExpandBody({
   dangerousFav: ReturnType<typeof findDangerousFirstFavorite>;
 }) {
   const pop = displayPopularityMap(race);
+  const scoreRanks = entryScoreRanks(horses);
   const rows = [...horses].sort((a, b) => a.number - b.number);
   const dangReasons =
     dangerousFav?.flagged ? dangerousFavReasonLabels(dangerousFav.reasons) : [];
@@ -94,6 +96,7 @@ function RaceExpandBody({
         {rows.map((horse) => {
           const marked = markedHorses.has(horse.number);
           const axis = axisByNum.get(horse.number);
+          const scoreRank = scoreRanks.get(horse.number);
           return (
             <li
               key={horse.number}
@@ -107,6 +110,7 @@ function RaceExpandBody({
             >
               <div className="flex items-start gap-2">
                 <span className="flex min-w-[2rem] flex-wrap items-center gap-0.5">
+                  {scoreRank ? <ScoreRankMark rank={scoreRank.axisRank} /> : null}
                   {marked ? <LongshotMark /> : null}
                   {axis ? <AxisMark rank={axis.rankInRace} /> : null}
                   {axis?.isSuperWatch ? <SuperWatchMark /> : null}
@@ -157,6 +161,7 @@ function RaceExpandBody({
             {rows.map((horse) => {
               const marked = markedHorses.has(horse.number);
               const axis = axisByNum.get(horse.number);
+              const scoreRank = scoreRanks.get(horse.number);
               return (
                 <tr
                   key={horse.number}
@@ -170,6 +175,7 @@ function RaceExpandBody({
                 >
                   <td className="py-1 pr-2">
                     <span className="flex flex-wrap items-center gap-0.5">
+                      {scoreRank ? <ScoreRankMark rank={scoreRank.axisRank} /> : null}
                       {marked ? <LongshotMark /> : null}
                       {axis ? <AxisMark rank={axis.rankInRace} /> : null}
                       {axis?.isSuperWatch ? <SuperWatchMark /> : null}
@@ -315,7 +321,9 @@ export function RaceList({ races: racesProp }: Props) {
           <div>
             <h2 className="text-lg font-bold text-ink sm:text-xl">開催レース一覧</h2>
             <p className="mt-1 text-xs text-ink/55 sm:text-sm">
-              {formatJstDateLabel(selectedDate)} · 穴
+              {formatJstDateLabel(selectedDate)} · 順
+              <ScoreRankMark rank={1} className="mx-0.5" />
+              · 穴
               <LongshotMark className="mx-0.5" />
               · 超注目
               <SuperWatchMark className="mx-0.5 align-middle" />

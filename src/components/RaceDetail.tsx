@@ -14,7 +14,7 @@ import { useSettings } from "@/components/SettingsProvider";
 import { useRaceCatalog } from "@/components/RaceCatalogProvider";
 import { useRaceDay } from "@/components/RaceDayProvider";
 import { LongshotTable } from "@/components/LongshotTable";
-import { LongshotMark, AxisMark, SuperWatchMark, MidPromotedMark, DangerousFavMark, longshotHorseNumbers } from "@/components/LongshotMark";
+import { LongshotMark, AxisMark, ScoreRankMark, SuperWatchMark, MidPromotedMark, DangerousFavMark, longshotHorseNumbers } from "@/components/LongshotMark";
 import Link from "next/link";
 import { RaceResultPanel } from "@/components/RaceResultPanel";
 import {
@@ -41,6 +41,7 @@ import {
   horseFinishRank,
 } from "@/domain/results";
 import { axisIndexByNumber, selectAxisHorses } from "@/domain/axis";
+import { entryScoreRanks, type EntryScoreRank } from "@/domain/scoreRank";
 import {
   dangerousFavReasonLabels,
   findDangerousFirstFavorite,
@@ -165,6 +166,16 @@ function compareHorses(
   return sort.dir === "asc" ? cmp : -cmp;
 }
 
+function HoleRankNote({ rank }: { rank: EntryScoreRank["holeRank"] }) {
+  if (rank == null) return null;
+  const title = `穴スコア${rank}位（軸上位のうち）`;
+  return (
+    <span className="mr-1 text-[10px] font-semibold text-ink/50" title={title}>
+      {rank}位
+    </span>
+  );
+}
+
 function finishTone(rank: number | null): string {
   if (rank === 1) return "font-semibold text-signal";
   if (rank != null && rank <= 3) return "font-semibold text-turf";
@@ -280,6 +291,18 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
       });
   }, [markedHorses, horses, axisPicks]);
   const axisByNum = useMemo(() => axisIndexByNumber(axisPicks), [axisPicks]);
+  const scoreRankByNum = useMemo(() => entryScoreRanks(horses), [horses]);
+  const scoreRankList = useMemo(
+    () =>
+      [...scoreRankByNum.entries()]
+        .map(([number, rank]) => ({
+          number,
+          ...rank,
+          name: horses.find((horse) => horse.number === number)?.name ?? "",
+        }))
+        .sort((a, b) => a.axisRank - b.axisRank),
+    [scoreRankByNum, horses],
+  );
   const dangerousFav = useMemo(() => findDangerousFirstFavorite(race), [race]);
   const dangerousFavReasons = useMemo(
     () => (dangerousFav?.flagged ? dangerousFavReasonLabels(dangerousFav.reasons) : []),
@@ -373,7 +396,12 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
         </div>
       </div>
 
-      <RaceResultPanel race={race} compact />
+      <RaceResultPanel
+        race={race}
+        compact
+        scoreRanks={scoreRankByNum}
+        longshotNumbers={markedHorses}
+      />
 
       {dangerousFav?.flagged ? (
         <p className="border border-ink/15 bg-ink/5 px-3 py-2 text-xs leading-relaxed text-ink/70">
@@ -465,7 +493,9 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
           <h2 className="text-sm font-semibold text-ink">
             出馬表
             <span className="ml-2 hidden text-[11px] font-normal text-ink/45 sm:inline">
-              穴
+              順
+              <ScoreRankMark rank={1} className="mx-0.5" />
+              · 穴
               <LongshotMark className="mx-0.5" />
               · 軸
               <AxisMark className="mx-0.5" />
@@ -494,6 +524,28 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
             {pinFlash ? "既定を保存しました" : isDefaultPinned ? "既定の並び" : "この並びを既定に固定"}
           </button>
         </div>
+        {scoreRankList.length > 0 ? (
+          <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] leading-relaxed text-ink/60">
+            <span className="text-ink/45">軸スコア順</span>
+            {scoreRankList.map((row) => (
+              <span key={row.number} className="inline-flex items-center gap-1">
+                <ScoreRankMark rank={row.axisRank} />
+                <span className="font-[family-name:var(--font-display)] font-semibold tabular-nums text-ink">
+                  {row.number}
+                </span>
+                <span className="text-ink">{row.name}</span>
+                {row.holeRank != null ? (
+                  <span className="text-turf" title={`穴スコア${row.holeRank}位`}>
+                    穴{row.holeRank}位
+                  </span>
+                ) : null}
+              </span>
+            ))}
+          </p>
+        ) : null}
+        <p className="mt-1 text-[11px] text-ink/45">
+          穴の順位は、軸上位5頭のうち穴スコアも上位5の馬だけ付けます。
+        </p>
 
         <div className="mt-2 flex items-center gap-2 md:hidden">
           <label className="flex min-w-0 flex-1 items-center gap-2 text-xs text-ink/60">
@@ -530,6 +582,7 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
             const open = openId === horse.number;
             const marked = markedHorses.has(horse.number);
             const axis = axisByNum.get(horse.number);
+            const scoreRank = scoreRankByNum.get(horse.number);
             const tip = tipsterByNum.get(horse.number);
             const tipMarked = Boolean(tip?.mark);
             const highlight = marked || Boolean(axis) || tipMarked;
@@ -552,6 +605,7 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
                   aria-expanded={open}
                 >
                   <span className="flex min-w-[1.75rem] flex-wrap items-center gap-0.5 pt-0.5">
+                    {scoreRank ? <ScoreRankMark rank={scoreRank.axisRank} /> : null}
                     {marked ? <LongshotMark /> : null}
                     {axis ? <AxisMark rank={axis.rankInRace} /> : null}
                     {axis?.isSuperWatch ? <SuperWatchMark /> : null}
@@ -560,7 +614,7 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
                       <DangerousFavMark reasons={dangerousFavReasons} />
                     ) : null}
                     {tip ? <TipsterMark mark={tip.mark} /> : null}
-                    {!marked && !axis && !tip && !(dangerousFav?.flagged && horse.number === dangerousFav.horseNumber) ? (
+                    {!scoreRank && !marked && !axis && !tip && !(dangerousFav?.flagged && horse.number === dangerousFav.horseNumber) ? (
                       <span className="text-ink/25">{open ? "−" : "+"}</span>
                     ) : null}
                   </span>
@@ -585,9 +639,12 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
                   </span>
                   <span className="shrink-0 text-right text-[11px]">
                     <span className="block font-[family-name:var(--font-display)] text-sm text-turf">
-                      穴 {horse.placePotential}
+                      穴 <HoleRankNote rank={scoreRank?.holeRank ?? null} />
+                      {horse.placePotential}
                     </span>
-                    <span className="text-ink/55">軸 {horse.winPotential ?? "—"}</span>
+                    <span className={scoreRank ? "font-semibold text-ink" : "text-ink/55"}>
+                      軸 {horse.winPotential ?? "—"}
+                    </span>
                   </span>
                 </button>
                 {open ? (
@@ -646,6 +703,7 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
                 const open = openId === horse.number;
                 const marked = markedHorses.has(horse.number);
                 const axis = axisByNum.get(horse.number);
+                const scoreRank = scoreRankByNum.get(horse.number);
                 const tip = tipsterByNum.get(horse.number);
                 const tipMarked = Boolean(tip?.mark);
                 const highlight = marked || Boolean(axis) || tipMarked;
@@ -671,6 +729,7 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
                           aria-expanded={open}
                           aria-label={`${horse.number}番の因子を${open ? "閉じる" : "開く"}`}
                         >
+                          {scoreRank ? <ScoreRankMark rank={scoreRank.axisRank} /> : null}
                           {marked ? <LongshotMark /> : null}
                           {axis ? <AxisMark rank={axis.rankInRace} /> : null}
                           {axis?.isSuperWatch ? <SuperWatchMark /> : null}
@@ -679,7 +738,7 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
                             <DangerousFavMark reasons={dangerousFavReasons} />
                           ) : null}
                           {tip ? <TipsterMark mark={tip.mark} /> : null}
-                          {!marked && !axis && !tip && !(dangerousFav?.flagged && horse.number === dangerousFav.horseNumber) ? (
+                          {!scoreRank && !marked && !axis && !tip && !(dangerousFav?.flagged && horse.number === dangerousFav.horseNumber) ? (
                             <span className="text-ink/25">{open ? "−" : "+"}</span>
                           ) : null}
                         </button>
@@ -719,9 +778,14 @@ export function RaceDetail({ race, initialTipster = null }: Props) {
                         </td>
                       ) : null}
                       <td className="px-1.5 py-1 font-[family-name:var(--font-display)] text-turf">
+                        <HoleRankNote rank={scoreRank?.holeRank ?? null} />
                         {horse.placePotential}
                       </td>
-                      <td className="px-1.5 py-1 font-[family-name:var(--font-display)] text-ink/70">
+                      <td
+                        className={`px-1.5 py-1 font-[family-name:var(--font-display)] ${
+                          scoreRank ? "font-semibold text-ink" : "text-ink/70"
+                        }`}
+                      >
                         {horse.winPotential ?? "—"}
                       </td>
                     </tr>

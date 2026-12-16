@@ -35,6 +35,39 @@ export function LongshotMark({ className = "" }: { className?: string }) {
   );
 }
 
+const SCORE_RANK_SRC = {
+  1: "/brand/score-rank-1.png",
+  2: "/brand/score-rank-2.png",
+  3: "/brand/score-rank-3.png",
+  4: "/brand/score-rank-4.png",
+  5: "/brand/score-rank-5.png",
+} as const;
+
+/** 軸スコア（winPotential）のレース内順位。軸馬候補の選定とは別 */
+export function ScoreRankMark({
+  rank,
+  className = "",
+}: {
+  rank: 1 | 2 | 3 | 4 | 5;
+  className?: string;
+}) {
+  const title = `軸スコア${rank}位`;
+  return (
+    <span
+      className={`inline-flex h-6 w-6 shrink-0 items-center justify-center align-[-0.25em] ${className}`}
+      title={title}
+    >
+      <Image
+        src={SCORE_RANK_SRC[rank]}
+        alt={title}
+        width={192}
+        height={192}
+        className="h-full w-full object-contain"
+      />
+    </span>
+  );
+}
+
 /** 軸馬候補（winPotential Top3） */
 export function AxisMark({
   rank,
