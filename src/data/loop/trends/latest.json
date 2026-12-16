@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-05T16:16:52.445Z",
+  "builtAt": "2026-12-16T13:36:42.834Z",
   "source": "src/data/loop/evaluations",
   "primaryMetric": "ticketPrecision",
-  "dayCount": 32,
+  "dayCount": 35,
   "dates": [
     "2026-07-25",
     "2026-07-26",
@@ -35,18 +35,21 @@
     "2026-11-21",
     "2026-11-22",
     "2026-11-23",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13"
   ],
   "minSamples": 20,
   "overall": {
-    "candidates": 6964,
-    "hits": 2430,
-    "ticketHits": 89,
+    "candidates": 7397,
+    "hits": 2616,
+    "ticketHits": 93,
     "pending": 0,
-    "settled": 6964,
-    "precision": 0.348937392303274,
-    "placePrecision": 0.348937392303274,
-    "ticketPrecision": 0.012780011487650775
+    "settled": 7397,
+    "precision": 0.3536568879275382,
+    "placePrecision": 0.3536568879275382,
+    "ticketPrecision": 0.012572664593754225
   },
   "byDay": {
     "2026-07-25": {
@@ -368,58 +371,88 @@
       "precision": 0.3597560975609756,
       "placePrecision": 0.3597560975609756,
       "ticketPrecision": 0.036585365853658534
+    },
+    "2026-12-06": {
+      "candidates": 163,
+      "hits": 76,
+      "ticketHits": 1,
+      "pending": 0,
+      "settled": 163,
+      "precision": 0.4662576687116564,
+      "placePrecision": 0.4662576687116564,
+      "ticketPrecision": 0.006134969325153374
+    },
+    "2026-12-12": {
+      "candidates": 148,
+      "hits": 65,
+      "ticketHits": 2,
+      "pending": 0,
+      "settled": 148,
+      "precision": 0.4391891891891892,
+      "placePrecision": 0.4391891891891892,
+      "ticketPrecision": 0.013513513513513514
+    },
+    "2026-12-13": {
+      "candidates": 122,
+      "hits": 45,
+      "ticketHits": 1,
+      "pending": 0,
+      "settled": 122,
+      "precision": 0.36885245901639346,
+      "placePrecision": 0.36885245901639346,
+      "ticketPrecision": 0.00819672131147541
     }
   },
   "byBetType": {
     "win": {
-      "candidates": 1469,
-      "hits": 117,
+      "candidates": 1552,
+      "hits": 137,
       "ticketHits": 24,
       "pending": 0,
-      "settled": 1469,
-      "precision": 0.07964601769911504,
-      "placePrecision": 0.07964601769911504,
-      "ticketPrecision": 0.016337644656228726
+      "settled": 1552,
+      "precision": 0.08827319587628867,
+      "placePrecision": 0.08827319587628867,
+      "ticketPrecision": 0.015463917525773196
     },
     "quinella": {
-      "candidates": 871,
-      "hits": 459,
-      "ticketHits": 9,
+      "candidates": 959,
+      "hits": 518,
+      "ticketHits": 11,
       "pending": 0,
-      "settled": 871,
-      "precision": 0.5269804822043628,
-      "placePrecision": 0.5269804822043628,
-      "ticketPrecision": 0.010332950631458095
+      "settled": 959,
+      "precision": 0.5401459854014599,
+      "placePrecision": 0.5401459854014599,
+      "ticketPrecision": 0.011470281543274244
     },
     "wide": {
-      "candidates": 2513,
-      "hits": 777,
-      "ticketHits": 26,
+      "candidates": 2636,
+      "hits": 833,
+      "ticketHits": 28,
       "pending": 0,
-      "settled": 2513,
-      "precision": 0.30919220055710306,
-      "placePrecision": 0.30919220055710306,
-      "ticketPrecision": 0.010346199761241544
+      "settled": 2636,
+      "precision": 0.3160091047040971,
+      "placePrecision": 0.3160091047040971,
+      "ticketPrecision": 0.010622154779969651
     },
     "exacta": {
-      "candidates": 469,
-      "hits": 244,
+      "candidates": 477,
+      "hits": 250,
       "ticketHits": 1,
       "pending": 0,
-      "settled": 469,
-      "precision": 0.5202558635394456,
-      "placePrecision": 0.5202558635394456,
-      "ticketPrecision": 0.0021321961620469083
+      "settled": 477,
+      "precision": 0.5241090146750524,
+      "placePrecision": 0.5241090146750524,
+      "ticketPrecision": 0.0020964360587002098
     },
     "place": {
-      "candidates": 126,
+      "candidates": 181,
       "hits": 3,
       "ticketHits": 3,
       "pending": 0,
-      "settled": 126,
-      "precision": 0.023809523809523808,
-      "placePrecision": 0.023809523809523808,
-      "ticketPrecision": 0.023809523809523808
+      "settled": 181,
+      "precision": 0.016574585635359115,
+      "placePrecision": 0.016574585635359115,
+      "ticketPrecision": 0.016574585635359115
     },
     "trio": {
       "candidates": 72,
@@ -432,14 +465,14 @@
       "ticketPrecision": 0
     },
     "bracket_quinella": {
-      "candidates": 1431,
-      "hits": 765,
+      "candidates": 1507,
+      "hits": 810,
       "ticketHits": 26,
       "pending": 0,
-      "settled": 1431,
-      "precision": 0.5345911949685535,
-      "placePrecision": 0.5345911949685535,
-      "ticketPrecision": 0.01816911250873515
+      "settled": 1507,
+      "precision": 0.5374917053749171,
+      "placePrecision": 0.5374917053749171,
+      "ticketPrecision": 0.017252820172528202
     },
     "trifecta": {
       "candidates": 13,
@@ -474,34 +507,34 @@
       "ticketPrecision": 0.015131578947368421
     },
     "中京": {
-      "candidates": 1262,
-      "hits": 453,
-      "ticketHits": 17,
+      "candidates": 1417,
+      "hits": 507,
+      "ticketHits": 19,
       "pending": 0,
-      "settled": 1262,
-      "precision": 0.3589540412044374,
-      "placePrecision": 0.3589540412044374,
-      "ticketPrecision": 0.01347068145800317
+      "settled": 1417,
+      "precision": 0.3577981651376147,
+      "placePrecision": 0.3577981651376147,
+      "ticketPrecision": 0.013408609738884969
     },
     "中山": {
-      "candidates": 502,
-      "hits": 184,
+      "candidates": 590,
+      "hits": 218,
       "ticketHits": 12,
       "pending": 0,
-      "settled": 502,
-      "precision": 0.3665338645418327,
-      "placePrecision": 0.3665338645418327,
-      "ticketPrecision": 0.02390438247011952
+      "settled": 590,
+      "precision": 0.3694915254237288,
+      "placePrecision": 0.3694915254237288,
+      "ticketPrecision": 0.020338983050847456
     },
     "阪神": {
-      "candidates": 628,
-      "hits": 236,
-      "ticketHits": 8,
+      "candidates": 818,
+      "hits": 334,
+      "ticketHits": 10,
       "pending": 0,
-      "settled": 628,
-      "precision": 0.37579617834394907,
-      "placePrecision": 0.37579617834394907,
-      "ticketPrecision": 0.012738853503184714
+      "settled": 818,
+      "precision": 0.4083129584352078,
+      "placePrecision": 0.4083129584352078,
+      "ticketPrecision": 0.012224938875305624
     },
     "東京": {
       "candidates": 561,
@@ -536,46 +569,46 @@
   },
   "byTrack": {
     "芝": {
-      "candidates": 4351,
-      "hits": 1591,
-      "ticketHits": 58,
+      "candidates": 4541,
+      "hits": 1669,
+      "ticketHits": 60,
       "pending": 0,
-      "settled": 4351,
-      "precision": 0.36566306596184783,
-      "placePrecision": 0.36566306596184783,
-      "ticketPrecision": 0.0133302689037003
+      "settled": 4541,
+      "precision": 0.3675401893855979,
+      "placePrecision": 0.3675401893855979,
+      "ticketPrecision": 0.013212948689715922
     },
     "ダート": {
-      "candidates": 2613,
-      "hits": 839,
-      "ticketHits": 31,
+      "candidates": 2856,
+      "hits": 947,
+      "ticketHits": 33,
       "pending": 0,
-      "settled": 2613,
-      "precision": 0.3210868733256793,
-      "placePrecision": 0.3210868733256793,
-      "ticketPrecision": 0.011863758132414848
+      "settled": 2856,
+      "precision": 0.3315826330532213,
+      "placePrecision": 0.3315826330532213,
+      "ticketPrecision": 0.011554621848739496
     }
   },
   "byLabel": {
     "注目穴": {
-      "candidates": 4934,
-      "hits": 1723,
-      "ticketHits": 65,
+      "candidates": 5275,
+      "hits": 1876,
+      "ticketHits": 69,
       "pending": 0,
-      "settled": 4934,
-      "precision": 0.34920956627482774,
-      "placePrecision": 0.34920956627482774,
-      "ticketPrecision": 0.0131738954195379
+      "settled": 5275,
+      "precision": 0.3556398104265403,
+      "placePrecision": 0.3556398104265403,
+      "ticketPrecision": 0.013080568720379148
     },
     "抑え候補": {
-      "candidates": 1984,
-      "hits": 683,
+      "candidates": 2076,
+      "hits": 716,
       "ticketHits": 24,
       "pending": 0,
-      "settled": 1984,
-      "precision": 0.3442540322580645,
-      "placePrecision": 0.3442540322580645,
-      "ticketPrecision": 0.012096774193548387
+      "settled": 2076,
+      "precision": 0.3448940269749518,
+      "placePrecision": 0.3448940269749518,
+      "ticketPrecision": 0.011560693641618497
     },
     "検討": {
       "candidates": 46,
@@ -590,14 +623,14 @@
   },
   "byOddsBand": {
     "20-49": {
-      "candidates": 3692,
-      "hits": 1329,
-      "ticketHits": 69,
+      "candidates": 4008,
+      "hits": 1451,
+      "ticketHits": 72,
       "pending": 0,
-      "settled": 3692,
-      "precision": 0.35996749729144095,
-      "placePrecision": 0.35996749729144095,
-      "ticketPrecision": 0.01868905742145179
+      "settled": 4008,
+      "precision": 0.3620259481037924,
+      "placePrecision": 0.3620259481037924,
+      "ticketPrecision": 0.017964071856287425
     },
     "100+": {
       "candidates": 873,
@@ -610,14 +643,14 @@
       "ticketPrecision": 0
     },
     "50-99": {
-      "candidates": 2399,
-      "hits": 855,
-      "ticketHits": 20,
+      "candidates": 2516,
+      "hits": 919,
+      "ticketHits": 21,
       "pending": 0,
-      "settled": 2399,
-      "precision": 0.3563984993747395,
-      "placePrecision": 0.3563984993747395,
-      "ticketPrecision": 0.008336807002917883
+      "settled": 2516,
+      "precision": 0.3652623211446741,
+      "placePrecision": 0.3652623211446741,
+      "ticketPrecision": 0.008346581875993641
     }
   },
   "byVenueTrack": {
@@ -642,24 +675,24 @@
       "ticketPrecision": 0.016786570743405275
     },
     "中京|芝": {
-      "candidates": 839,
-      "hits": 332,
-      "ticketHits": 12,
+      "candidates": 909,
+      "hits": 358,
+      "ticketHits": 13,
       "pending": 0,
-      "settled": 839,
-      "precision": 0.3957091775923719,
-      "placePrecision": 0.3957091775923719,
-      "ticketPrecision": 0.014302741358760428
+      "settled": 909,
+      "precision": 0.39383938393839385,
+      "placePrecision": 0.39383938393839385,
+      "ticketPrecision": 0.014301430143014302
     },
     "中京|ダート": {
-      "candidates": 423,
-      "hits": 121,
-      "ticketHits": 5,
+      "candidates": 508,
+      "hits": 149,
+      "ticketHits": 6,
       "pending": 0,
-      "settled": 423,
-      "precision": 0.2860520094562648,
-      "placePrecision": 0.2860520094562648,
-      "ticketPrecision": 0.01182033096926714
+      "settled": 508,
+      "precision": 0.2933070866141732,
+      "placePrecision": 0.2933070866141732,
+      "ticketPrecision": 0.011811023622047244
     },
     "札幌|ダート": {
       "candidates": 686,
@@ -682,44 +715,44 @@
       "ticketPrecision": 0.00641025641025641
     },
     "中山|芝": {
-      "candidates": 294,
-      "hits": 124,
+      "candidates": 324,
+      "hits": 135,
       "ticketHits": 9,
       "pending": 0,
-      "settled": 294,
-      "precision": 0.4217687074829932,
-      "placePrecision": 0.4217687074829932,
-      "ticketPrecision": 0.030612244897959183
+      "settled": 324,
+      "precision": 0.4166666666666667,
+      "placePrecision": 0.4166666666666667,
+      "ticketPrecision": 0.027777777777777776
     },
     "阪神|ダート": {
-      "candidates": 313,
-      "hits": 123,
-      "ticketHits": 5,
+      "candidates": 413,
+      "hits": 180,
+      "ticketHits": 6,
       "pending": 0,
-      "settled": 313,
-      "precision": 0.3929712460063898,
-      "placePrecision": 0.3929712460063898,
-      "ticketPrecision": 0.01597444089456869
+      "settled": 413,
+      "precision": 0.4358353510895884,
+      "placePrecision": 0.4358353510895884,
+      "ticketPrecision": 0.014527845036319613
     },
     "中山|ダート": {
-      "candidates": 208,
-      "hits": 60,
+      "candidates": 266,
+      "hits": 83,
       "ticketHits": 3,
       "pending": 0,
-      "settled": 208,
-      "precision": 0.28846153846153844,
-      "placePrecision": 0.28846153846153844,
-      "ticketPrecision": 0.014423076923076924
+      "settled": 266,
+      "precision": 0.31203007518796994,
+      "placePrecision": 0.31203007518796994,
+      "ticketPrecision": 0.011278195488721804
     },
     "阪神|芝": {
-      "candidates": 315,
-      "hits": 113,
-      "ticketHits": 3,
+      "candidates": 405,
+      "hits": 154,
+      "ticketHits": 4,
       "pending": 0,
-      "settled": 315,
-      "precision": 0.35873015873015873,
-      "placePrecision": 0.35873015873015873,
-      "ticketPrecision": 0.009523809523809525
+      "settled": 405,
+      "precision": 0.3802469135802469,
+      "placePrecision": 0.3802469135802469,
+      "ticketPrecision": 0.009876543209876543
     },
     "東京|芝": {
       "candidates": 376,
@@ -7877,6 +7910,698 @@
           "settled": 6,
           "precision": 0.16666666666666666,
           "placePrecision": 0.16666666666666666,
+          "ticketPrecision": 0
+        }
+      }
+    },
+    "2026-12-06": {
+      "overall": {
+        "candidates": 163,
+        "hits": 76,
+        "ticketHits": 1,
+        "pending": 0,
+        "settled": 163,
+        "precision": 0.4662576687116564,
+        "placePrecision": 0.4662576687116564,
+        "ticketPrecision": 0.006134969325153374
+      },
+      "byBetType": {
+        "quinella": {
+          "candidates": 30,
+          "hits": 23,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 30,
+          "precision": 0.7666666666666667,
+          "placePrecision": 0.7666666666666667,
+          "ticketPrecision": 0.03333333333333333
+        },
+        "bracket_quinella": {
+          "candidates": 36,
+          "hits": 21,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 36,
+          "precision": 0.5833333333333334,
+          "placePrecision": 0.5833333333333334,
+          "ticketPrecision": 0
+        },
+        "wide": {
+          "candidates": 50,
+          "hits": 23,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 50,
+          "precision": 0.46,
+          "placePrecision": 0.46,
+          "ticketPrecision": 0
+        },
+        "exacta": {
+          "candidates": 3,
+          "hits": 2,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 3,
+          "precision": 0.6666666666666666,
+          "placePrecision": 0.6666666666666666,
+          "ticketPrecision": 0
+        },
+        "win": {
+          "candidates": 27,
+          "hits": 7,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 27,
+          "precision": 0.25925925925925924,
+          "placePrecision": 0.25925925925925924,
+          "ticketPrecision": 0
+        },
+        "place": {
+          "candidates": 17,
+          "hits": 0,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 17,
+          "precision": 0,
+          "placePrecision": 0,
+          "ticketPrecision": 0
+        }
+      },
+      "byVenue": {
+        "中京": {
+          "candidates": 58,
+          "hits": 24,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 58,
+          "precision": 0.41379310344827586,
+          "placePrecision": 0.41379310344827586,
+          "ticketPrecision": 0.017241379310344827
+        },
+        "阪神": {
+          "candidates": 73,
+          "hits": 39,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 73,
+          "precision": 0.5342465753424658,
+          "placePrecision": 0.5342465753424658,
+          "ticketPrecision": 0
+        },
+        "中山": {
+          "candidates": 32,
+          "hits": 13,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 32,
+          "precision": 0.40625,
+          "placePrecision": 0.40625,
+          "ticketPrecision": 0
+        }
+      },
+      "byTrack": {
+        "ダート": {
+          "candidates": 95,
+          "hits": 42,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 95,
+          "precision": 0.4421052631578947,
+          "placePrecision": 0.4421052631578947,
+          "ticketPrecision": 0.010526315789473684
+        },
+        "芝": {
+          "candidates": 68,
+          "hits": 34,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 68,
+          "precision": 0.5,
+          "placePrecision": 0.5,
+          "ticketPrecision": 0
+        }
+      },
+      "byLabel": {
+        "注目穴": {
+          "candidates": 125,
+          "hits": 61,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 125,
+          "precision": 0.488,
+          "placePrecision": 0.488,
+          "ticketPrecision": 0.008
+        },
+        "抑え候補": {
+          "candidates": 38,
+          "hits": 15,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 38,
+          "precision": 0.39473684210526316,
+          "placePrecision": 0.39473684210526316,
+          "ticketPrecision": 0
+        }
+      },
+      "byOddsBand": {
+        "20-49": {
+          "candidates": 118,
+          "hits": 50,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 118,
+          "precision": 0.423728813559322,
+          "placePrecision": 0.423728813559322,
+          "ticketPrecision": 0
+        },
+        "50-99": {
+          "candidates": 45,
+          "hits": 26,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 45,
+          "precision": 0.5777777777777777,
+          "placePrecision": 0.5777777777777777,
+          "ticketPrecision": 0.022222222222222223
+        }
+      },
+      "byVenueTrack": {
+        "中京|ダート": {
+          "candidates": 41,
+          "hits": 15,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 41,
+          "precision": 0.36585365853658536,
+          "placePrecision": 0.36585365853658536,
+          "ticketPrecision": 0.024390243902439025
+        },
+        "中京|芝": {
+          "candidates": 17,
+          "hits": 9,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 17,
+          "precision": 0.5294117647058824,
+          "placePrecision": 0.5294117647058824,
+          "ticketPrecision": 0
+        },
+        "阪神|ダート": {
+          "candidates": 34,
+          "hits": 19,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 34,
+          "precision": 0.5588235294117647,
+          "placePrecision": 0.5588235294117647,
+          "ticketPrecision": 0
+        },
+        "阪神|芝": {
+          "candidates": 39,
+          "hits": 20,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 39,
+          "precision": 0.5128205128205128,
+          "placePrecision": 0.5128205128205128,
+          "ticketPrecision": 0
+        },
+        "中山|ダート": {
+          "candidates": 20,
+          "hits": 8,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 20,
+          "precision": 0.4,
+          "placePrecision": 0.4,
+          "ticketPrecision": 0
+        },
+        "中山|芝": {
+          "candidates": 12,
+          "hits": 5,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 12,
+          "precision": 0.4166666666666667,
+          "placePrecision": 0.4166666666666667,
+          "ticketPrecision": 0
+        }
+      }
+    },
+    "2026-12-12": {
+      "overall": {
+        "candidates": 148,
+        "hits": 65,
+        "ticketHits": 2,
+        "pending": 0,
+        "settled": 148,
+        "precision": 0.4391891891891892,
+        "placePrecision": 0.4391891891891892,
+        "ticketPrecision": 0.013513513513513514
+      },
+      "byBetType": {
+        "bracket_quinella": {
+          "candidates": 21,
+          "hits": 12,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 21,
+          "precision": 0.5714285714285714,
+          "placePrecision": 0.5714285714285714,
+          "ticketPrecision": 0
+        },
+        "quinella": {
+          "candidates": 34,
+          "hits": 21,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 34,
+          "precision": 0.6176470588235294,
+          "placePrecision": 0.6176470588235294,
+          "ticketPrecision": 0
+        },
+        "wide": {
+          "candidates": 39,
+          "hits": 21,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 39,
+          "precision": 0.5384615384615384,
+          "placePrecision": 0.5384615384615384,
+          "ticketPrecision": 0.05128205128205128
+        },
+        "exacta": {
+          "candidates": 5,
+          "hits": 4,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 5,
+          "precision": 0.8,
+          "placePrecision": 0.8,
+          "ticketPrecision": 0
+        },
+        "win": {
+          "candidates": 28,
+          "hits": 7,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 28,
+          "precision": 0.25,
+          "placePrecision": 0.25,
+          "ticketPrecision": 0
+        },
+        "place": {
+          "candidates": 21,
+          "hits": 0,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 21,
+          "precision": 0,
+          "placePrecision": 0,
+          "ticketPrecision": 0
+        }
+      },
+      "byVenue": {
+        "中山": {
+          "candidates": 31,
+          "hits": 13,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 31,
+          "precision": 0.41935483870967744,
+          "placePrecision": 0.41935483870967744,
+          "ticketPrecision": 0
+        },
+        "中京": {
+          "candidates": 52,
+          "hits": 23,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 52,
+          "precision": 0.4423076923076923,
+          "placePrecision": 0.4423076923076923,
+          "ticketPrecision": 0.019230769230769232
+        },
+        "阪神": {
+          "candidates": 65,
+          "hits": 29,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 65,
+          "precision": 0.4461538461538462,
+          "placePrecision": 0.4461538461538462,
+          "ticketPrecision": 0.015384615384615385
+        }
+      },
+      "byTrack": {
+        "ダート": {
+          "candidates": 85,
+          "hits": 41,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 85,
+          "precision": 0.4823529411764706,
+          "placePrecision": 0.4823529411764706,
+          "ticketPrecision": 0.011764705882352941
+        },
+        "芝": {
+          "candidates": 63,
+          "hits": 24,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 63,
+          "precision": 0.38095238095238093,
+          "placePrecision": 0.38095238095238093,
+          "ticketPrecision": 0.015873015873015872
+        }
+      },
+      "byLabel": {
+        "注目穴": {
+          "candidates": 117,
+          "hits": 53,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 117,
+          "precision": 0.452991452991453,
+          "placePrecision": 0.452991452991453,
+          "ticketPrecision": 0.017094017094017096
+        },
+        "抑え候補": {
+          "candidates": 31,
+          "hits": 12,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 31,
+          "precision": 0.3870967741935484,
+          "placePrecision": 0.3870967741935484,
+          "ticketPrecision": 0
+        }
+      },
+      "byOddsBand": {
+        "50-99": {
+          "candidates": 42,
+          "hits": 24,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 42,
+          "precision": 0.5714285714285714,
+          "placePrecision": 0.5714285714285714,
+          "ticketPrecision": 0
+        },
+        "20-49": {
+          "candidates": 106,
+          "hits": 41,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 106,
+          "precision": 0.3867924528301887,
+          "placePrecision": 0.3867924528301887,
+          "ticketPrecision": 0.018867924528301886
+        }
+      },
+      "byVenueTrack": {
+        "中山|ダート": {
+          "candidates": 25,
+          "hits": 13,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 25,
+          "precision": 0.52,
+          "placePrecision": 0.52,
+          "ticketPrecision": 0
+        },
+        "中京|ダート": {
+          "candidates": 24,
+          "hits": 9,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 24,
+          "precision": 0.375,
+          "placePrecision": 0.375,
+          "ticketPrecision": 0
+        },
+        "中京|芝": {
+          "candidates": 28,
+          "hits": 14,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 28,
+          "precision": 0.5,
+          "placePrecision": 0.5,
+          "ticketPrecision": 0.03571428571428571
+        },
+        "阪神|ダート": {
+          "candidates": 36,
+          "hits": 19,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 36,
+          "precision": 0.5277777777777778,
+          "placePrecision": 0.5277777777777778,
+          "ticketPrecision": 0.027777777777777776
+        },
+        "阪神|芝": {
+          "candidates": 29,
+          "hits": 10,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 29,
+          "precision": 0.3448275862068966,
+          "placePrecision": 0.3448275862068966,
+          "ticketPrecision": 0
+        },
+        "中山|芝": {
+          "candidates": 6,
+          "hits": 0,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 6,
+          "precision": 0,
+          "placePrecision": 0,
+          "ticketPrecision": 0
+        }
+      }
+    },
+    "2026-12-13": {
+      "overall": {
+        "candidates": 122,
+        "hits": 45,
+        "ticketHits": 1,
+        "pending": 0,
+        "settled": 122,
+        "precision": 0.36885245901639346,
+        "placePrecision": 0.36885245901639346,
+        "ticketPrecision": 0.00819672131147541
+      },
+      "byBetType": {
+        "quinella": {
+          "candidates": 24,
+          "hits": 15,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 24,
+          "precision": 0.625,
+          "placePrecision": 0.625,
+          "ticketPrecision": 0.041666666666666664
+        },
+        "wide": {
+          "candidates": 34,
+          "hits": 12,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 34,
+          "precision": 0.35294117647058826,
+          "placePrecision": 0.35294117647058826,
+          "ticketPrecision": 0
+        },
+        "bracket_quinella": {
+          "candidates": 19,
+          "hits": 12,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 19,
+          "precision": 0.631578947368421,
+          "placePrecision": 0.631578947368421,
+          "ticketPrecision": 0
+        },
+        "win": {
+          "candidates": 28,
+          "hits": 6,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 28,
+          "precision": 0.21428571428571427,
+          "placePrecision": 0.21428571428571427,
+          "ticketPrecision": 0
+        },
+        "place": {
+          "candidates": 17,
+          "hits": 0,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 17,
+          "precision": 0,
+          "placePrecision": 0,
+          "ticketPrecision": 0
+        }
+      },
+      "byVenue": {
+        "中京": {
+          "candidates": 45,
+          "hits": 7,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 45,
+          "precision": 0.15555555555555556,
+          "placePrecision": 0.15555555555555556,
+          "ticketPrecision": 0
+        },
+        "阪神": {
+          "candidates": 52,
+          "hits": 30,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 52,
+          "precision": 0.5769230769230769,
+          "placePrecision": 0.5769230769230769,
+          "ticketPrecision": 0.019230769230769232
+        },
+        "中山": {
+          "candidates": 25,
+          "hits": 8,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 25,
+          "precision": 0.32,
+          "placePrecision": 0.32,
+          "ticketPrecision": 0
+        }
+      },
+      "byTrack": {
+        "ダート": {
+          "candidates": 63,
+          "hits": 25,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 63,
+          "precision": 0.3968253968253968,
+          "placePrecision": 0.3968253968253968,
+          "ticketPrecision": 0
+        },
+        "芝": {
+          "candidates": 59,
+          "hits": 20,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 59,
+          "precision": 0.3389830508474576,
+          "placePrecision": 0.3389830508474576,
+          "ticketPrecision": 0.01694915254237288
+        }
+      },
+      "byLabel": {
+        "注目穴": {
+          "candidates": 99,
+          "hits": 39,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 99,
+          "precision": 0.3939393939393939,
+          "placePrecision": 0.3939393939393939,
+          "ticketPrecision": 0.010101010101010102
+        },
+        "抑え候補": {
+          "candidates": 23,
+          "hits": 6,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 23,
+          "precision": 0.2608695652173913,
+          "placePrecision": 0.2608695652173913,
+          "ticketPrecision": 0
+        }
+      },
+      "byOddsBand": {
+        "20-49": {
+          "candidates": 92,
+          "hits": 31,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 92,
+          "precision": 0.33695652173913043,
+          "placePrecision": 0.33695652173913043,
+          "ticketPrecision": 0.010869565217391304
+        },
+        "50-99": {
+          "candidates": 30,
+          "hits": 14,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 30,
+          "precision": 0.4666666666666667,
+          "placePrecision": 0.4666666666666667,
+          "ticketPrecision": 0
+        }
+      },
+      "byVenueTrack": {
+        "中京|ダート": {
+          "candidates": 20,
+          "hits": 4,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 20,
+          "precision": 0.2,
+          "placePrecision": 0.2,
+          "ticketPrecision": 0
+        },
+        "阪神|ダート": {
+          "candidates": 30,
+          "hits": 19,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 30,
+          "precision": 0.6333333333333333,
+          "placePrecision": 0.6333333333333333,
+          "ticketPrecision": 0
+        },
+        "阪神|芝": {
+          "candidates": 22,
+          "hits": 11,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 22,
+          "precision": 0.5,
+          "placePrecision": 0.5,
+          "ticketPrecision": 0.045454545454545456
+        },
+        "中山|ダート": {
+          "candidates": 13,
+          "hits": 2,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 13,
+          "precision": 0.15384615384615385,
+          "placePrecision": 0.15384615384615385,
+          "ticketPrecision": 0
+        },
+        "中京|芝": {
+          "candidates": 25,
+          "hits": 3,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 25,
+          "precision": 0.12,
+          "placePrecision": 0.12,
+          "ticketPrecision": 0
+        },
+        "中山|芝": {
+          "candidates": 12,
+          "hits": 6,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 12,
+          "precision": 0.5,
+          "placePrecision": 0.5,
           "ticketPrecision": 0
         }
       }

@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-11-26T12:14:12.523Z",
+  "builtAt": "2026-12-16T13:36:51.161Z",
   "lab": "sanren",
   "lane": "trifecta",
   "source": "src/data/loop/sanren/trifecta/evaluations",
   "primaryMetric": "ticketPrecision",
-  "dayCount": 16,
+  "dayCount": 19,
   "dates": [
     "2026-08-08",
     "2026-08-09",
@@ -21,18 +21,21 @@
     "2026-11-08",
     "2026-11-21",
     "2026-11-22",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13"
   ],
   "minSamples": 20,
   "overall": {
-    "candidates": 7834,
-    "hits": 6273,
-    "ticketHits": 17,
+    "candidates": 9763,
+    "hits": 7843,
+    "ticketHits": 22,
     "pending": 0,
-    "settled": 7834,
-    "placePrecision": 0.8007403625223385,
-    "precision": 0.8007403625223385,
-    "ticketPrecision": 0.0021700280827163646
+    "settled": 9763,
+    "placePrecision": 0.8033391375601762,
+    "precision": 0.8033391375601762,
+    "ticketPrecision": 0.002253405715456315
   },
   "byDay": {
     "2026-08-08": {
@@ -194,86 +197,116 @@
       "placePrecision": 0.8344519015659956,
       "precision": 0.8344519015659956,
       "ticketPrecision": 0
+    },
+    "2026-12-06": {
+      "candidates": 651,
+      "hits": 521,
+      "ticketHits": 2,
+      "pending": 0,
+      "settled": 651,
+      "placePrecision": 0.8003072196620584,
+      "precision": 0.8003072196620584,
+      "ticketPrecision": 0.0030721966205837174
+    },
+    "2026-12-12": {
+      "candidates": 565,
+      "hits": 452,
+      "ticketHits": 2,
+      "pending": 0,
+      "settled": 565,
+      "placePrecision": 0.8,
+      "precision": 0.8,
+      "ticketPrecision": 0.0035398230088495575
+    },
+    "2026-12-13": {
+      "candidates": 713,
+      "hits": 597,
+      "ticketHits": 1,
+      "pending": 0,
+      "settled": 713,
+      "placePrecision": 0.8373071528751753,
+      "precision": 0.8373071528751753,
+      "ticketPrecision": 0.001402524544179523
     }
   },
   "byLabel": {
     "研究所注目": {
-      "candidates": 1275,
-      "hits": 1005,
-      "ticketHits": 3,
+      "candidates": 1584,
+      "hits": 1234,
+      "ticketHits": 4,
       "pending": 0,
-      "settled": 1275,
-      "placePrecision": 0.788235294117647,
-      "precision": 0.788235294117647,
-      "ticketPrecision": 0.002352941176470588
+      "settled": 1584,
+      "placePrecision": 0.7790404040404041,
+      "precision": 0.7790404040404041,
+      "ticketPrecision": 0.0025252525252525255
     },
     "抑え": {
-      "candidates": 6559,
-      "hits": 5268,
-      "ticketHits": 14,
+      "candidates": 8179,
+      "hits": 6609,
+      "ticketHits": 18,
       "pending": 0,
-      "settled": 6559,
-      "placePrecision": 0.8031712151242567,
-      "precision": 0.8031712151242567,
-      "ticketPrecision": 0.0021344717182497333
+      "settled": 8179,
+      "placePrecision": 0.8080449932754615,
+      "precision": 0.8080449932754615,
+      "ticketPrecision": 0.0022007580388800586
     }
   },
   "byPattern": {
     "ordered_axis": {
-      "candidates": 7834,
-      "hits": 6273,
-      "ticketHits": 17,
+      "candidates": 9763,
+      "hits": 7843,
+      "ticketHits": 22,
       "pending": 0,
-      "settled": 7834,
-      "placePrecision": 0.8007403625223385,
-      "precision": 0.8007403625223385,
-      "ticketPrecision": 0.0021700280827163646
+      "settled": 9763,
+      "placePrecision": 0.8033391375601762,
+      "precision": 0.8033391375601762,
+      "ticketPrecision": 0.002253405715456315
     }
   },
   "byOddsBand": {
     "500+": {
-      "candidates": 3025,
-      "hits": 2358,
-      "ticketHits": 3,
+      "candidates": 3744,
+      "hits": 2925,
+      "ticketHits": 4,
       "pending": 0,
-      "settled": 3025,
-      "placePrecision": 0.7795041322314049,
-      "precision": 0.7795041322314049,
-      "ticketPrecision": 0.0009917355371900827
+      "settled": 3744,
+      "placePrecision": 0.78125,
+      "precision": 0.78125,
+      "ticketPrecision": 0.0010683760683760685
     },
     "200-499": {
-      "candidates": 4809,
-      "hits": 3915,
-      "ticketHits": 14,
+      "candidates": 6019,
+      "hits": 4918,
+      "ticketHits": 18,
       "pending": 0,
-      "settled": 4809,
-      "placePrecision": 0.8140985651902682,
-      "precision": 0.8140985651902682,
-      "ticketPrecision": 0.002911208151382824
+      "settled": 6019,
+      "placePrecision": 0.8170792490446918,
+      "precision": 0.8170792490446918,
+      "ticketPrecision": 0.0029905299883701613
     }
   },
   "funnel": {
-    "payouts": 474,
-    "onBoard": 160,
-    "gated": 128,
-    "generated": 33,
-    "scorePass": 17,
-    "topN": 17,
-    "watch": 3,
+    "payouts": 582,
+    "onBoard": 205,
+    "gated": 166,
+    "generated": 45,
+    "scorePass": 22,
+    "topN": 22,
+    "watch": 4,
     "rates": {
-      "boardRate": 0.33755274261603374,
-      "gateRate": 0.8,
-      "generatedRate": 0.2578125,
-      "scorePassRate": 0.5151515151515151,
+      "boardRate": 0.35223367697594504,
+      "gateRate": 0.8097560975609757,
+      "generatedRate": 0.2710843373493976,
+      "scorePassRate": 0.4888888888888889,
       "topNRate": 1,
-      "watchRate": 0.17647058823529413,
-      "catchRate": 0.1328125
+      "watchRate": 0.18181818181818182,
+      "catchRate": 0.13253012048192772
     },
     "missCounts": {
-      "板なし": 314,
-      "ゲート落ち": 32,
-      "未生成": 95,
-      "scoreMin落ち": 16,
+      "板なし": 377,
+      "ゲート落ち": 39,
+      "未生成": 121,
+      "scoreMin落ち": 23,
       "topN落ち": 0
     }
   },
@@ -677,13 +710,88 @@
         "scoreMin落ち": 0,
         "topN落ち": 0
       }
+    },
+    "2026-12-06": {
+      "payouts": 36,
+      "onBoard": 12,
+      "gated": 11,
+      "generated": 4,
+      "scorePass": 2,
+      "topN": 2,
+      "watch": 0,
+      "rates": {
+        "boardRate": 0.3333333333333333,
+        "gateRate": 0.9166666666666666,
+        "generatedRate": 0.36363636363636365,
+        "scorePassRate": 0.5,
+        "topNRate": 1,
+        "watchRate": 0,
+        "catchRate": 0.18181818181818182
+      },
+      "missCounts": {
+        "板なし": 24,
+        "ゲート落ち": 1,
+        "未生成": 7,
+        "scoreMin落ち": 2,
+        "topN落ち": 0
+      }
+    },
+    "2026-12-12": {
+      "payouts": 36,
+      "onBoard": 18,
+      "gated": 16,
+      "generated": 4,
+      "scorePass": 2,
+      "topN": 2,
+      "watch": 1,
+      "rates": {
+        "boardRate": 0.5,
+        "gateRate": 0.8888888888888888,
+        "generatedRate": 0.25,
+        "scorePassRate": 0.5,
+        "topNRate": 1,
+        "watchRate": 0.5,
+        "catchRate": 0.125
+      },
+      "missCounts": {
+        "板なし": 18,
+        "ゲート落ち": 2,
+        "未生成": 12,
+        "scoreMin落ち": 2,
+        "topN落ち": 0
+      }
+    },
+    "2026-12-13": {
+      "payouts": 36,
+      "onBoard": 15,
+      "gated": 11,
+      "generated": 4,
+      "scorePass": 1,
+      "topN": 1,
+      "watch": 0,
+      "rates": {
+        "boardRate": 0.4166666666666667,
+        "gateRate": 0.7333333333333333,
+        "generatedRate": 0.36363636363636365,
+        "scorePassRate": 0.25,
+        "topNRate": 1,
+        "watchRate": 0,
+        "catchRate": 0.09090909090909091
+      },
+      "missCounts": {
+        "板なし": 21,
+        "ゲート落ち": 4,
+        "未生成": 7,
+        "scoreMin落ち": 3,
+        "topN落ち": 0
+      }
     }
   },
   "missCounts": {
-    "板なし": 314,
-    "ゲート落ち": 32,
-    "未生成": 95,
-    "scoreMin落ち": 16,
+    "板なし": 377,
+    "ゲート落ち": 39,
+    "未生成": 121,
+    "scoreMin落ち": 23,
     "topN落ち": 0
   },
   "daySlices": {
@@ -2151,6 +2259,285 @@
           "ゲート落ち": 1,
           "未生成": 11,
           "scoreMin落ち": 0,
+          "topN落ち": 0
+        }
+      }
+    },
+    "2026-12-06": {
+      "overall": {
+        "candidates": 651,
+        "hits": 521,
+        "ticketHits": 2,
+        "pending": 0,
+        "settled": 651,
+        "placePrecision": 0.8003072196620584,
+        "precision": 0.8003072196620584,
+        "ticketPrecision": 0.0030721966205837174
+      },
+      "byLabel": {
+        "研究所注目": {
+          "candidates": 98,
+          "hits": 76,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 98,
+          "placePrecision": 0.7755102040816326,
+          "precision": 0.7755102040816326,
+          "ticketPrecision": 0
+        },
+        "抑え": {
+          "candidates": 553,
+          "hits": 445,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 553,
+          "placePrecision": 0.8047016274864376,
+          "precision": 0.8047016274864376,
+          "ticketPrecision": 0.003616636528028933
+        }
+      },
+      "byPattern": {
+        "ordered_axis": {
+          "candidates": 651,
+          "hits": 521,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 651,
+          "placePrecision": 0.8003072196620584,
+          "precision": 0.8003072196620584,
+          "ticketPrecision": 0.0030721966205837174
+        }
+      },
+      "byOddsBand": {
+        "500+": {
+          "candidates": 252,
+          "hits": 196,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 252,
+          "placePrecision": 0.7777777777777778,
+          "precision": 0.7777777777777778,
+          "ticketPrecision": 0
+        },
+        "200-499": {
+          "candidates": 399,
+          "hits": 325,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 399,
+          "placePrecision": 0.8145363408521303,
+          "precision": 0.8145363408521303,
+          "ticketPrecision": 0.005012531328320802
+        }
+      },
+      "funnel": {
+        "payouts": 36,
+        "onBoard": 12,
+        "gated": 11,
+        "generated": 4,
+        "scorePass": 2,
+        "topN": 2,
+        "watch": 0,
+        "rates": {
+          "boardRate": 0.3333333333333333,
+          "gateRate": 0.9166666666666666,
+          "generatedRate": 0.36363636363636365,
+          "scorePassRate": 0.5,
+          "topNRate": 1,
+          "watchRate": 0,
+          "catchRate": 0.18181818181818182
+        },
+        "missCounts": {
+          "板なし": 24,
+          "ゲート落ち": 1,
+          "未生成": 7,
+          "scoreMin落ち": 2,
+          "topN落ち": 0
+        }
+      }
+    },
+    "2026-12-12": {
+      "overall": {
+        "candidates": 565,
+        "hits": 452,
+        "ticketHits": 2,
+        "pending": 0,
+        "settled": 565,
+        "placePrecision": 0.8,
+        "precision": 0.8,
+        "ticketPrecision": 0.0035398230088495575
+      },
+      "byLabel": {
+        "研究所注目": {
+          "candidates": 106,
+          "hits": 77,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 106,
+          "placePrecision": 0.7264150943396226,
+          "precision": 0.7264150943396226,
+          "ticketPrecision": 0.009433962264150943
+        },
+        "抑え": {
+          "candidates": 459,
+          "hits": 375,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 459,
+          "placePrecision": 0.8169934640522876,
+          "precision": 0.8169934640522876,
+          "ticketPrecision": 0.002178649237472767
+        }
+      },
+      "byPattern": {
+        "ordered_axis": {
+          "candidates": 565,
+          "hits": 452,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 565,
+          "placePrecision": 0.8,
+          "precision": 0.8,
+          "ticketPrecision": 0.0035398230088495575
+        }
+      },
+      "byOddsBand": {
+        "500+": {
+          "candidates": 228,
+          "hits": 177,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 228,
+          "placePrecision": 0.7763157894736842,
+          "precision": 0.7763157894736842,
+          "ticketPrecision": 0
+        },
+        "200-499": {
+          "candidates": 337,
+          "hits": 275,
+          "ticketHits": 2,
+          "pending": 0,
+          "settled": 337,
+          "placePrecision": 0.8160237388724035,
+          "precision": 0.8160237388724035,
+          "ticketPrecision": 0.005934718100890208
+        }
+      },
+      "funnel": {
+        "payouts": 36,
+        "onBoard": 18,
+        "gated": 16,
+        "generated": 4,
+        "scorePass": 2,
+        "topN": 2,
+        "watch": 1,
+        "rates": {
+          "boardRate": 0.5,
+          "gateRate": 0.8888888888888888,
+          "generatedRate": 0.25,
+          "scorePassRate": 0.5,
+          "topNRate": 1,
+          "watchRate": 0.5,
+          "catchRate": 0.125
+        },
+        "missCounts": {
+          "板なし": 18,
+          "ゲート落ち": 2,
+          "未生成": 12,
+          "scoreMin落ち": 2,
+          "topN落ち": 0
+        }
+      }
+    },
+    "2026-12-13": {
+      "overall": {
+        "candidates": 713,
+        "hits": 597,
+        "ticketHits": 1,
+        "pending": 0,
+        "settled": 713,
+        "placePrecision": 0.8373071528751753,
+        "precision": 0.8373071528751753,
+        "ticketPrecision": 0.001402524544179523
+      },
+      "byLabel": {
+        "研究所注目": {
+          "candidates": 105,
+          "hits": 76,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 105,
+          "placePrecision": 0.7238095238095238,
+          "precision": 0.7238095238095238,
+          "ticketPrecision": 0
+        },
+        "抑え": {
+          "candidates": 608,
+          "hits": 521,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 608,
+          "placePrecision": 0.8569078947368421,
+          "precision": 0.8569078947368421,
+          "ticketPrecision": 0.001644736842105263
+        }
+      },
+      "byPattern": {
+        "ordered_axis": {
+          "candidates": 713,
+          "hits": 597,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 713,
+          "placePrecision": 0.8373071528751753,
+          "precision": 0.8373071528751753,
+          "ticketPrecision": 0.001402524544179523
+        }
+      },
+      "byOddsBand": {
+        "500+": {
+          "candidates": 239,
+          "hits": 194,
+          "ticketHits": 1,
+          "pending": 0,
+          "settled": 239,
+          "placePrecision": 0.8117154811715481,
+          "precision": 0.8117154811715481,
+          "ticketPrecision": 0.0041841004184100415
+        },
+        "200-499": {
+          "candidates": 474,
+          "hits": 403,
+          "ticketHits": 0,
+          "pending": 0,
+          "settled": 474,
+          "placePrecision": 0.8502109704641351,
+          "precision": 0.8502109704641351,
+          "ticketPrecision": 0
+        }
+      },
+      "funnel": {
+        "payouts": 36,
+        "onBoard": 15,
+        "gated": 11,
+        "generated": 4,
+        "scorePass": 1,
+        "topN": 1,
+        "watch": 0,
+        "rates": {
+          "boardRate": 0.4166666666666667,
+          "gateRate": 0.7333333333333333,
+          "generatedRate": 0.36363636363636365,
+          "scorePassRate": 0.25,
+          "topNRate": 1,
+          "watchRate": 0,
+          "catchRate": 0.09090909090909091
+        },
+        "missCounts": {
+          "板なし": 21,
+          "ゲート落ち": 4,
+          "未生成": 7,
+          "scoreMin落ち": 3,
           "topN落ち": 0
         }
       }

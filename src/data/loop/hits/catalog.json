@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T16:16:53.581Z",
+  "builtAt": "2026-12-16T13:36:54.611Z",
   "kind": "gated-ticket-hits",
   "note": "Freeze odds met that day's settings and the payout hit. Main = non-sanren bet types at board settings. Trio/trifecta are separate. Do not merge KPI.",
   "scannedDates": [
@@ -35,7 +35,10 @@
     "2026-11-21",
     "2026-11-22",
     "2026-11-23",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13"
   ],
   "dates": [
     "2026-07-25",
@@ -69,9 +72,12 @@
     "2026-11-21",
     "2026-11-22",
     "2026-11-23",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13"
   ],
-  "hitCount": 795,
+  "hitCount": 888,
   "hits": [
     {
       "id": "main|2026-07-25|chukyo-20260725-4|place:9",
@@ -41336,6 +41342,4890 @@
       "axisHorseNumber": null,
       "picked": false,
       "pickKnown": false,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "main|2026-12-06|chukyo-20261206-1|quinella:5-6",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-1",
+      "venue": "中京",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "10:00",
+      "betType": "quinella",
+      "selection": "5-6",
+      "horses": [
+        {
+          "number": 5,
+          "name": "キフクマル",
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "name": "テムスターオー",
+          "popularity": 6
+        }
+      ],
+      "odds": 60.3,
+      "oddsBand": "50-79",
+      "payoutYen": 6030,
+      "score": 63,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|chukyo-20261206-10|bracket_quinella:1-3",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-10",
+      "venue": "中京",
+      "raceNumber": 10,
+      "title": "志摩特別",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "特別他",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "15:01",
+      "betType": "bracket_quinella",
+      "selection": "1-3",
+      "horses": [
+        {
+          "number": 1,
+          "name": "オーシャントライブ",
+          "popularity": 8
+        },
+        {
+          "number": 3,
+          "name": "クールデイトナ",
+          "popularity": 4
+        }
+      ],
+      "odds": 58.4,
+      "oddsBand": "50-79",
+      "payoutYen": 3220,
+      "score": 61,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|chukyo-20261206-2|wide:3-5",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-2",
+      "venue": "中京",
+      "raceNumber": 2,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "1勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "10:30",
+      "betType": "wide",
+      "selection": "3-5",
+      "horses": [
+        {
+          "number": 3,
+          "name": "グレイトソン",
+          "popularity": 4
+        },
+        {
+          "number": 5,
+          "name": "タイセイドゥマーニ",
+          "popularity": 9
+        }
+      ],
+      "odds": 45.7,
+      "oddsBand": "25-49",
+      "payoutYen": 4700,
+      "score": 60,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|chukyo-20261206-3|bracket_quinella:1-8",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-3",
+      "venue": "中京",
+      "raceNumber": 3,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "11:00",
+      "betType": "bracket_quinella",
+      "selection": "1-8",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ギンケイ",
+          "popularity": 7
+        },
+        {
+          "number": 10,
+          "name": "ブラックドレス",
+          "popularity": 3
+        },
+        {
+          "number": 11,
+          "name": "ミティリーニ",
+          "popularity": 4
+        }
+      ],
+      "odds": 25.9,
+      "oddsBand": "25-49",
+      "payoutYen": 2590,
+      "score": 59,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|chukyo-20261206-3|quinella:1-10",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-3",
+      "venue": "中京",
+      "raceNumber": 3,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "11:00",
+      "betType": "quinella",
+      "selection": "1-10",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ギンケイ",
+          "popularity": 7
+        },
+        {
+          "number": 10,
+          "name": "ブラックドレス",
+          "popularity": 3
+        }
+      ],
+      "odds": 59.1,
+      "oddsBand": "50-79",
+      "payoutYen": 5910,
+      "score": 68,
+      "label": "注目穴",
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "candidate",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|chukyo-20261206-4|bracket_quinella:1-2",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-4",
+      "venue": "中京",
+      "raceNumber": 4,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "11:30",
+      "betType": "bracket_quinella",
+      "selection": "1-2",
+      "horses": [
+        {
+          "number": 1,
+          "name": "コパノアクション",
+          "popularity": 16
+        },
+        {
+          "number": 2,
+          "name": "ベルジャンブ",
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "name": "メジェグレイス",
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "name": "ポッドトリガー",
+          "popularity": 5
+        }
+      ],
+      "odds": 27.2,
+      "oddsBand": "25-49",
+      "payoutYen": 2720,
+      "score": 59,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|chukyo-20261206-7|bracket_quinella:2-8",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-7",
+      "venue": "中京",
+      "raceNumber": 7,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "1勝",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "雨",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "13:20",
+      "betType": "bracket_quinella",
+      "selection": "2-8",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ラヴィニール",
+          "popularity": 12
+        },
+        {
+          "number": 4,
+          "name": "シャオママル",
+          "popularity": 10
+        },
+        {
+          "number": 15,
+          "name": "ダーコ",
+          "popularity": 3
+        },
+        {
+          "number": 16,
+          "name": "ムーンライトダイヤ",
+          "popularity": 4
+        }
+      ],
+      "odds": 28.1,
+      "oddsBand": "25-49",
+      "payoutYen": 1520,
+      "score": 60,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|hanshin-20261206-12|bracket_quinella:3-8",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "hanshin-20261206-12",
+      "venue": "阪神",
+      "raceNumber": 12,
+      "title": "3歳以上2勝クラス",
+      "track": "芝",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "2勝",
+      "fieldSize": 17,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "16:01",
+      "betType": "bracket_quinella",
+      "selection": "3-8",
+      "horses": [
+        {
+          "number": 5,
+          "name": "トウカイエルデ",
+          "popularity": 10
+        },
+        {
+          "number": 6,
+          "name": "ワインクーラー",
+          "popularity": 9
+        },
+        {
+          "number": 15,
+          "name": "エイヨーアメジスト",
+          "popularity": 17
+        },
+        {
+          "number": 16,
+          "name": "タナスーペルノーバ",
+          "popularity": 11
+        },
+        {
+          "number": 17,
+          "name": "チムグクル",
+          "popularity": 6
+        }
+      ],
+      "odds": 27.8,
+      "oddsBand": "25-49",
+      "payoutYen": 3250,
+      "score": 59,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|nakayama-20261206-1|bracket_quinella:6-8",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-1",
+      "venue": "中山",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "09:50",
+      "betType": "bracket_quinella",
+      "selection": "6-8",
+      "horses": [
+        {
+          "number": 11,
+          "name": "ポッドエステラ",
+          "popularity": 3
+        },
+        {
+          "number": 12,
+          "name": "ブルドッグドン",
+          "popularity": 7
+        },
+        {
+          "number": 15,
+          "name": "パルセノスミハ",
+          "popularity": 11
+        },
+        {
+          "number": 16,
+          "name": "モリノヤマセミ",
+          "popularity": 5
+        }
+      ],
+      "odds": 25.4,
+      "oddsBand": "25-49",
+      "payoutYen": 2540,
+      "score": 61,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|nakayama-20261206-10|win:4",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-10",
+      "venue": "中山",
+      "raceNumber": 10,
+      "title": "市川S",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "14:45",
+      "betType": "win",
+      "selection": "4",
+      "horses": [
+        {
+          "number": 4,
+          "name": "ハッスルダンク",
+          "popularity": 13
+        }
+      ],
+      "odds": 38.8,
+      "oddsBand": "25-49",
+      "payoutYen": 4680,
+      "score": 64,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-06|nakayama-20261206-11|bracket_quinella:1-1",
+      "lane": "main",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-11",
+      "venue": "中山",
+      "raceNumber": 11,
+      "title": "ラピスラズリS",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "15:20",
+      "betType": "bracket_quinella",
+      "selection": "1-1",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ロードフォアエース",
+          "popularity": 3
+        },
+        {
+          "number": 2,
+          "name": "カンシン",
+          "popularity": 5
+        }
+      ],
+      "odds": 35,
+      "oddsBand": "25-49",
+      "payoutYen": 2510,
+      "score": 59,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|chukyo-20261206-1|trifecta:6-5-3",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-1",
+      "venue": "中京",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "10:00",
+      "betType": "trifecta",
+      "selection": "6-5-3",
+      "horses": [
+        {
+          "number": 6,
+          "name": "テムスターオー",
+          "popularity": 6
+        },
+        {
+          "number": 5,
+          "name": "キフクマル",
+          "popularity": 3
+        },
+        {
+          "number": 3,
+          "name": "カフジカニステル",
+          "popularity": 5
+        }
+      ],
+      "odds": 753.5,
+      "oddsBand": "500-999",
+      "payoutYen": 75350,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|chukyo-20261206-10|trifecta:3-1-9",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-10",
+      "venue": "中京",
+      "raceNumber": 10,
+      "title": "志摩特別",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "特別他",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "15:01",
+      "betType": "trifecta",
+      "selection": "3-1-9",
+      "horses": [
+        {
+          "number": 3,
+          "name": "クールデイトナ",
+          "popularity": 4
+        },
+        {
+          "number": 1,
+          "name": "オーシャントライブ",
+          "popularity": 8
+        },
+        {
+          "number": 9,
+          "name": "イージーライダー",
+          "popularity": 1
+        }
+      ],
+      "odds": 678,
+      "oddsBand": "500-999",
+      "payoutYen": 38120,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|chukyo-20261206-12|trifecta:3-12-5",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-12",
+      "venue": "中京",
+      "raceNumber": 12,
+      "title": "鳴海特別",
+      "track": "ダート",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "16:25",
+      "betType": "trifecta",
+      "selection": "3-12-5",
+      "horses": [
+        {
+          "number": 3,
+          "name": "マーゴットサンズ",
+          "popularity": 5
+        },
+        {
+          "number": 12,
+          "name": "ルビドゥソレイユ",
+          "popularity": 1
+        },
+        {
+          "number": 5,
+          "name": "ワイズギャング",
+          "popularity": 10
+        }
+      ],
+      "odds": 301,
+      "oddsBand": "200-499",
+      "payoutYen": 23200,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|chukyo-20261206-6|trifecta:7-11-1",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-6",
+      "venue": "中京",
+      "raceNumber": 6,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "1勝",
+      "fieldSize": 13,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "12:50",
+      "betType": "trifecta",
+      "selection": "7-11-1",
+      "horses": [
+        {
+          "number": 7,
+          "name": "ナムラティアラ",
+          "popularity": 2
+        },
+        {
+          "number": 11,
+          "name": "メイショウナナユキ",
+          "popularity": 1
+        },
+        {
+          "number": 1,
+          "name": "ショウナンラウール",
+          "popularity": 10
+        }
+      ],
+      "odds": 274.6,
+      "oddsBand": "200-499",
+      "payoutYen": 19800,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|hanshin-20261206-1|trifecta:3-2-7",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "hanshin-20261206-1",
+      "venue": "阪神",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "09:40",
+      "betType": "trifecta",
+      "selection": "3-2-7",
+      "horses": [
+        {
+          "number": 3,
+          "name": "バケットリズム",
+          "popularity": 3
+        },
+        {
+          "number": 2,
+          "name": "ヒガンバナ",
+          "popularity": 8
+        },
+        {
+          "number": 7,
+          "name": "マンノアルテミス",
+          "popularity": 2
+        }
+      ],
+      "odds": 640.4,
+      "oddsBand": "500-999",
+      "payoutYen": 64040,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|hanshin-20261206-11|trifecta:9-6-12",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "hanshin-20261206-11",
+      "venue": "阪神",
+      "raceNumber": 11,
+      "title": "りんくうS",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "15:11",
+      "betType": "trifecta",
+      "selection": "9-6-12",
+      "horses": [
+        {
+          "number": 9,
+          "name": "ジョーメッドヴィン",
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "name": "ファムエレガンテ",
+          "popularity": 2
+        },
+        {
+          "number": 12,
+          "name": "ポールセン",
+          "popularity": 6
+        }
+      ],
+      "odds": 229.1,
+      "oddsBand": "200-499",
+      "payoutYen": 23280,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|hanshin-20261206-3|trifecta:10-14-15",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "hanshin-20261206-3",
+      "venue": "阪神",
+      "raceNumber": 3,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "雨",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "10:40",
+      "betType": "trifecta",
+      "selection": "10-14-15",
+      "horses": [
+        {
+          "number": 10,
+          "name": "タントスペランツァ",
+          "popularity": 5
+        },
+        {
+          "number": 14,
+          "name": "アルジャンレオ",
+          "popularity": 1
+        },
+        {
+          "number": 15,
+          "name": "シュプレヒコール",
+          "popularity": 6
+        }
+      ],
+      "odds": 350.5,
+      "oddsBand": "200-499",
+      "payoutYen": 35050,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|hanshin-20261206-6|trifecta:10-3-1",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "hanshin-20261206-6",
+      "venue": "阪神",
+      "raceNumber": 6,
+      "title": "2歳新馬",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "新馬",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "12:30",
+      "betType": "trifecta",
+      "selection": "10-3-1",
+      "horses": [
+        {
+          "number": 10,
+          "name": "サンライズレガシー",
+          "popularity": 1
+        },
+        {
+          "number": 3,
+          "name": "ラッシャー",
+          "popularity": 6
+        },
+        {
+          "number": 1,
+          "name": "キタノライコウ",
+          "popularity": 8
+        }
+      ],
+      "odds": 325,
+      "oddsBand": "200-499",
+      "payoutYen": 32500,
+      "score": 62,
+      "label": "抑え",
+      "pattern": "ordered_axis",
+      "axisHorseNumber": 10,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|nakayama-20261206-11|trifecta:1-2-10",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-11",
+      "venue": "中山",
+      "raceNumber": 11,
+      "title": "ラピスラズリS",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "15:20",
+      "betType": "trifecta",
+      "selection": "1-2-10",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ロードフォアエース",
+          "popularity": 3
+        },
+        {
+          "number": 2,
+          "name": "カンシン",
+          "popularity": 5
+        },
+        {
+          "number": 10,
+          "name": "ロジケープ",
+          "popularity": 1
+        }
+      ],
+      "odds": 415.3,
+      "oddsBand": "200-499",
+      "payoutYen": 20150,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|nakayama-20261206-12|trifecta:1-11-9",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-12",
+      "venue": "中山",
+      "raceNumber": 12,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 15,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "16:15",
+      "betType": "trifecta",
+      "selection": "1-11-9",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ルシャルムール",
+          "popularity": 1
+        },
+        {
+          "number": 11,
+          "name": "レボルシオン",
+          "popularity": 2
+        },
+        {
+          "number": 9,
+          "name": "ロードフロリゼル",
+          "popularity": 10
+        }
+      ],
+      "odds": 357.3,
+      "oddsBand": "200-499",
+      "payoutYen": 14310,
+      "score": 60,
+      "label": "抑え",
+      "pattern": "ordered_axis",
+      "axisHorseNumber": 1,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-06|nakayama-20261206-9|trifecta:7-9-3",
+      "lane": "trifecta",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-9",
+      "venue": "中山",
+      "raceNumber": 9,
+      "title": "南総S",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 14,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "14:10",
+      "betType": "trifecta",
+      "selection": "7-9-3",
+      "horses": [
+        {
+          "number": 7,
+          "name": "カーヌスティ",
+          "popularity": 2
+        },
+        {
+          "number": 9,
+          "name": "サトノワーグナー",
+          "popularity": 1
+        },
+        {
+          "number": 3,
+          "name": "クリエープキー",
+          "popularity": 12
+        }
+      ],
+      "odds": 355.6,
+      "oddsBand": "200-499",
+      "payoutYen": 22910,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|chukyo-20261206-1|trio:3-5-6",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-1",
+      "venue": "中京",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "10:00",
+      "betType": "trio",
+      "selection": "3-5-6",
+      "horses": [
+        {
+          "number": 3,
+          "name": "カフジカニステル",
+          "popularity": 5
+        },
+        {
+          "number": 5,
+          "name": "キフクマル",
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "name": "テムスターオー",
+          "popularity": 6
+        }
+      ],
+      "odds": 151,
+      "oddsBand": "150-299",
+      "payoutYen": 15100,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|chukyo-20261206-2|trio:3-5-11",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-2",
+      "venue": "中京",
+      "raceNumber": 2,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "1勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "10:30",
+      "betType": "trio",
+      "selection": "3-5-11",
+      "horses": [
+        {
+          "number": 3,
+          "name": "グレイトソン",
+          "popularity": 4
+        },
+        {
+          "number": 5,
+          "name": "タイセイドゥマーニ",
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "name": "ヒッグスボソン",
+          "popularity": 3
+        }
+      ],
+      "odds": 242.4,
+      "oddsBand": "150-299",
+      "payoutYen": 24240,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|chukyo-20261206-3|trio:1-5-10",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-3",
+      "venue": "中京",
+      "raceNumber": 3,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "11:00",
+      "betType": "trio",
+      "selection": "1-5-10",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ギンケイ",
+          "popularity": 7
+        },
+        {
+          "number": 5,
+          "name": "グランコネクシオン",
+          "popularity": 8
+        },
+        {
+          "number": 10,
+          "name": "ブラックドレス",
+          "popularity": 3
+        }
+      ],
+      "odds": 228.2,
+      "oddsBand": "150-299",
+      "payoutYen": 22820,
+      "score": 75.3,
+      "label": "検討",
+      "pattern": "fav_hole_hole",
+      "axisHorseNumber": 10,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|chukyo-20261206-4|trio:2-3-8",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-4",
+      "venue": "中京",
+      "raceNumber": 4,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "雨",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "11:30",
+      "betType": "trio",
+      "selection": "2-3-8",
+      "horses": [
+        {
+          "number": 2,
+          "name": "ベルジャンブ",
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "name": "メジェグレイス",
+          "popularity": 7
+        },
+        {
+          "number": 8,
+          "name": "スターオブザイヤー",
+          "popularity": 10
+        }
+      ],
+      "odds": 389.6,
+      "oddsBand": "300-499",
+      "payoutYen": 38960,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|chukyo-20261206-7|trio:4-15-16",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-7",
+      "venue": "中京",
+      "raceNumber": 7,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "1勝",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "雨",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "13:20",
+      "betType": "trio",
+      "selection": "4-15-16",
+      "horses": [
+        {
+          "number": 4,
+          "name": "シャオママル",
+          "popularity": 10
+        },
+        {
+          "number": 15,
+          "name": "ダーコ",
+          "popularity": 3
+        },
+        {
+          "number": 16,
+          "name": "ムーンライトダイヤ",
+          "popularity": 4
+        }
+      ],
+      "odds": 103,
+      "oddsBand": "100-149",
+      "payoutYen": 7690,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|chukyo-20261206-9|trio:2-5-8",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "chukyo-20261206-9",
+      "venue": "中京",
+      "raceNumber": 9,
+      "title": "栄特別",
+      "track": "芝",
+      "distanceM": 2200,
+      "distanceBand": "2200+",
+      "classBand": "特別他",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "日",
+      "startTime": "14:20",
+      "betType": "trio",
+      "selection": "2-5-8",
+      "horses": [
+        {
+          "number": 2,
+          "name": "オプレントジュエル",
+          "popularity": 5
+        },
+        {
+          "number": 5,
+          "name": "マジックファイヤー",
+          "popularity": 15
+        },
+        {
+          "number": 8,
+          "name": "エイシンイグニース",
+          "popularity": 2
+        }
+      ],
+      "odds": 249.7,
+      "oddsBand": "150-299",
+      "payoutYen": 29900,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|nakayama-20261206-10|trio:4-10-16",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-10",
+      "venue": "中山",
+      "raceNumber": 10,
+      "title": "市川S",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "14:45",
+      "betType": "trio",
+      "selection": "4-10-16",
+      "horses": [
+        {
+          "number": 4,
+          "name": "ハッスルダンク",
+          "popularity": 13
+        },
+        {
+          "number": 10,
+          "name": "リアライズグリント",
+          "popularity": 4
+        },
+        {
+          "number": 16,
+          "name": "チャーリー",
+          "popularity": 1
+        }
+      ],
+      "odds": 171.8,
+      "oddsBand": "150-299",
+      "payoutYen": 7100,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-06|nakayama-20261206-5|trio:7-9-10",
+      "lane": "trio",
+      "raceDate": "2026-12-06",
+      "raceId": "nakayama-20261206-5",
+      "venue": "中山",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "新馬",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "12:10",
+      "betType": "trio",
+      "selection": "7-9-10",
+      "horses": [
+        {
+          "number": 7,
+          "name": "カリーナネビュラ",
+          "popularity": 6
+        },
+        {
+          "number": 9,
+          "name": "オーナイロマンシー",
+          "popularity": 7
+        },
+        {
+          "number": 10,
+          "name": "ソーンブッシュ",
+          "popularity": 5
+        }
+      ],
+      "odds": 180,
+      "oddsBand": "150-299",
+      "payoutYen": 18000,
+      "score": 69.7,
+      "label": "検討",
+      "pattern": "fav_hole_hole",
+      "axisHorseNumber": 10,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "main|2026-12-12|chukyo-20261212-11|bracket_quinella:5-6",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-11",
+      "venue": "中京",
+      "raceNumber": 11,
+      "title": "中日新聞杯",
+      "track": "芝",
+      "distanceM": 2000,
+      "distanceBand": "1800-2000",
+      "classBand": "特別他",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "15:45",
+      "betType": "bracket_quinella",
+      "selection": "5-6",
+      "horses": [
+        {
+          "number": 9,
+          "name": "キングスコール",
+          "popularity": 15
+        },
+        {
+          "number": 10,
+          "name": "キングズパレス",
+          "popularity": 16
+        },
+        {
+          "number": 11,
+          "name": "セキトバイースト",
+          "popularity": 8
+        },
+        {
+          "number": 12,
+          "name": "ライヒスアドラー",
+          "popularity": 2
+        }
+      ],
+      "odds": 70.5,
+      "oddsBand": "50-79",
+      "payoutYen": 7050,
+      "score": 55,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|chukyo-20261212-3|wide:3-4",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-3",
+      "venue": "中京",
+      "raceNumber": 3,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "11:05",
+      "betType": "wide",
+      "selection": "3-4",
+      "horses": [
+        {
+          "number": 3,
+          "name": "メイショウソウテン",
+          "popularity": 3
+        },
+        {
+          "number": 4,
+          "name": "レイサンソク",
+          "popularity": 9
+        }
+      ],
+      "odds": 36,
+      "oddsBand": "25-49",
+      "payoutYen": 3600,
+      "score": 59,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|chukyo-20261212-5|wide:2-9",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-5",
+      "venue": "中京",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "芝",
+      "distanceM": 2000,
+      "distanceBand": "1800-2000",
+      "classBand": "新馬",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "12:25",
+      "betType": "wide",
+      "selection": "2-9",
+      "horses": [
+        {
+          "number": 2,
+          "name": "ベルノアール",
+          "popularity": 4
+        },
+        {
+          "number": 9,
+          "name": "ガブロ",
+          "popularity": 9
+        }
+      ],
+      "odds": 39.4,
+      "oddsBand": "25-49",
+      "payoutYen": 3940,
+      "score": 69,
+      "label": "注目穴",
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "candidate",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|chukyo-20261212-6|bracket_quinella:7-8",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-6",
+      "venue": "中京",
+      "raceNumber": 6,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "12:55",
+      "betType": "bracket_quinella",
+      "selection": "7-8",
+      "horses": [
+        {
+          "number": 9,
+          "name": "クラリティー",
+          "popularity": 11
+        },
+        {
+          "number": 10,
+          "name": "バレンシア",
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "name": "クラテロス",
+          "popularity": 6
+        },
+        {
+          "number": 12,
+          "name": "アレーティア",
+          "popularity": 12
+        }
+      ],
+      "odds": 72.7,
+      "oddsBand": "50-79",
+      "payoutYen": 7270,
+      "score": 62,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|chukyo-20261212-6|wide:10-11",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-6",
+      "venue": "中京",
+      "raceNumber": 6,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "12:55",
+      "betType": "wide",
+      "selection": "10-11",
+      "horses": [
+        {
+          "number": 10,
+          "name": "バレンシア",
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "name": "クラテロス",
+          "popularity": 6
+        }
+      ],
+      "odds": 38.9,
+      "oddsBand": "25-49",
+      "payoutYen": 3890,
+      "score": 62,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|hanshin-20261212-11|bracket_quinella:5-6",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-11",
+      "venue": "阪神",
+      "raceNumber": 11,
+      "title": "リゲルS",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "15:15",
+      "betType": "bracket_quinella",
+      "selection": "5-6",
+      "horses": [
+        {
+          "number": 9,
+          "name": "ラケマーダ",
+          "popularity": 14
+        },
+        {
+          "number": 10,
+          "name": "ヤマニンサンパ",
+          "popularity": 7
+        },
+        {
+          "number": 11,
+          "name": "アルテヴェローチェ",
+          "popularity": 8
+        },
+        {
+          "number": 12,
+          "name": "アスミル",
+          "popularity": 5
+        }
+      ],
+      "odds": 33.9,
+      "oddsBand": "25-49",
+      "payoutYen": 3390,
+      "score": 58,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|hanshin-20261212-2|bracket_quinella:3-6",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-2",
+      "venue": "阪神",
+      "raceNumber": 2,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "未勝利",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "10:15",
+      "betType": "bracket_quinella",
+      "selection": "3-6",
+      "horses": [
+        {
+          "number": 5,
+          "name": "タナコクシテンホウ",
+          "popularity": 10
+        },
+        {
+          "number": 6,
+          "name": "ジャスパーレビン",
+          "popularity": 6
+        },
+        {
+          "number": 11,
+          "name": "スマートソラーレ",
+          "popularity": 2
+        },
+        {
+          "number": 12,
+          "name": "ゼットリバティ",
+          "popularity": 13
+        }
+      ],
+      "odds": 31.1,
+      "oddsBand": "25-49",
+      "payoutYen": 3110,
+      "score": 60,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|hanshin-20261212-3|quinella:3-10",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-3",
+      "venue": "阪神",
+      "raceNumber": 3,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "10:45",
+      "betType": "quinella",
+      "selection": "3-10",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ジルドール",
+          "popularity": 4
+        },
+        {
+          "number": 10,
+          "name": "サンライズビッグ",
+          "popularity": 3
+        }
+      ],
+      "odds": 39.7,
+      "oddsBand": "25-49",
+      "payoutYen": 3970,
+      "score": 60,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|hanshin-20261212-5|place:10",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-5",
+      "venue": "阪神",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "芝",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "新馬",
+      "fieldSize": 15,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "12:05",
+      "betType": "place",
+      "selection": "10",
+      "horses": [
+        {
+          "number": 10,
+          "name": "ミルトムーン",
+          "popularity": 14
+        }
+      ],
+      "odds": 26.5,
+      "oddsBand": "25-49",
+      "payoutYen": 2460,
+      "score": 54,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|hanshin-20261212-6|wide:2-10",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-6",
+      "venue": "阪神",
+      "raceNumber": 6,
+      "title": "2歳新馬",
+      "track": "ダート",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "新馬",
+      "fieldSize": 10,
+      "fieldBand": "〜10頭",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "12:35",
+      "betType": "wide",
+      "selection": "2-10",
+      "horses": [
+        {
+          "number": 2,
+          "name": "ブルースプリング",
+          "popularity": 2
+        },
+        {
+          "number": 10,
+          "name": "シーオーツー",
+          "popularity": 9
+        }
+      ],
+      "odds": 39.5,
+      "oddsBand": "25-49",
+      "payoutYen": 3950,
+      "score": 69,
+      "label": "注目穴",
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "candidate",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|nakayama-20261212-1|bracket_quinella:2-6",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-1",
+      "venue": "中山",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "09:55",
+      "betType": "bracket_quinella",
+      "selection": "2-6",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ウォークレイズ",
+          "popularity": 6
+        },
+        {
+          "number": 4,
+          "name": "アドバンスアゲイン",
+          "popularity": 14
+        },
+        {
+          "number": 11,
+          "name": "ダンシングリリー",
+          "popularity": 15
+        },
+        {
+          "number": 12,
+          "name": "ペアレンツハート",
+          "popularity": 2
+        }
+      ],
+      "odds": 62.3,
+      "oddsBand": "50-79",
+      "payoutYen": 6230,
+      "score": 61,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|nakayama-20261212-1|quinella:3-12",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-1",
+      "venue": "中山",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "09:55",
+      "betType": "quinella",
+      "selection": "3-12",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ウォークレイズ",
+          "popularity": 6
+        },
+        {
+          "number": 12,
+          "name": "ペアレンツハート",
+          "popularity": 2
+        }
+      ],
+      "odds": 71.8,
+      "oddsBand": "50-79",
+      "payoutYen": 7180,
+      "score": 63,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|nakayama-20261212-8|bracket_quinella:5-8",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-8",
+      "venue": "中山",
+      "raceNumber": 8,
+      "title": "3歳以上2勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "2勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "13:45",
+      "betType": "bracket_quinella",
+      "selection": "5-8",
+      "horses": [
+        {
+          "number": 5,
+          "name": "ホウオウフェイント",
+          "popularity": 12
+        },
+        {
+          "number": 6,
+          "name": "ユイノマチブセ",
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "name": "ユアフェリシティ",
+          "popularity": 1
+        },
+        {
+          "number": 12,
+          "name": "ピコシー",
+          "popularity": 6
+        }
+      ],
+      "odds": 46.6,
+      "oddsBand": "25-49",
+      "payoutYen": 4660,
+      "score": 57,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|nakayama-20261212-8|quinella:6-11",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-8",
+      "venue": "中山",
+      "raceNumber": 8,
+      "title": "3歳以上2勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "2勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "13:45",
+      "betType": "quinella",
+      "selection": "6-11",
+      "horses": [
+        {
+          "number": 6,
+          "name": "ユイノマチブセ",
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "name": "ユアフェリシティ",
+          "popularity": 1
+        }
+      ],
+      "odds": 66.1,
+      "oddsBand": "50-79",
+      "payoutYen": 6610,
+      "score": 57,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-12|nakayama-20261212-8|wide:6-11",
+      "lane": "main",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-8",
+      "venue": "中山",
+      "raceNumber": 8,
+      "title": "3歳以上2勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "2勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "13:45",
+      "betType": "wide",
+      "selection": "6-11",
+      "horses": [
+        {
+          "number": 6,
+          "name": "ユイノマチブセ",
+          "popularity": 9
+        },
+        {
+          "number": 11,
+          "name": "ユアフェリシティ",
+          "popularity": 1
+        }
+      ],
+      "odds": 27.4,
+      "oddsBand": "25-49",
+      "payoutYen": 2950,
+      "score": 57,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|chukyo-20261212-12|trifecta:14-3-8",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-12",
+      "venue": "中京",
+      "raceNumber": 12,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "1勝",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "16:25",
+      "betType": "trifecta",
+      "selection": "14-3-8",
+      "horses": [
+        {
+          "number": 14,
+          "name": "ワイドグンサ",
+          "popularity": 4
+        },
+        {
+          "number": 3,
+          "name": "セッシュウ",
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "name": "メイショウサトノヒ",
+          "popularity": 11
+        }
+      ],
+      "odds": 537.6,
+      "oddsBand": "500-999",
+      "payoutYen": 53760,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|chukyo-20261212-2|trifecta:12-9-5",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-2",
+      "venue": "中京",
+      "raceNumber": 2,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "1勝",
+      "fieldSize": 13,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "10:35",
+      "betType": "trifecta",
+      "selection": "12-9-5",
+      "horses": [
+        {
+          "number": 12,
+          "name": "カンレイスター",
+          "popularity": 3
+        },
+        {
+          "number": 9,
+          "name": "セヴェンヌ",
+          "popularity": 6
+        },
+        {
+          "number": 5,
+          "name": "ミエスタ",
+          "popularity": 4
+        }
+      ],
+      "odds": 267.3,
+      "oddsBand": "200-499",
+      "payoutYen": 26730,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|chukyo-20261212-3|trifecta:2-3-4",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-3",
+      "venue": "中京",
+      "raceNumber": 3,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "11:05",
+      "betType": "trifecta",
+      "selection": "2-3-4",
+      "horses": [
+        {
+          "number": 2,
+          "name": "ブームバップビート",
+          "popularity": 2
+        },
+        {
+          "number": 3,
+          "name": "メイショウソウテン",
+          "popularity": 3
+        },
+        {
+          "number": 4,
+          "name": "レイサンソク",
+          "popularity": 9
+        }
+      ],
+      "odds": 360.4,
+      "oddsBand": "200-499",
+      "payoutYen": 36040,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|chukyo-20261212-4|trifecta:7-9-12",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-4",
+      "venue": "中京",
+      "raceNumber": 4,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "11:35",
+      "betType": "trifecta",
+      "selection": "7-9-12",
+      "horses": [
+        {
+          "number": 7,
+          "name": "ペプチドヘドウィグ",
+          "popularity": 1
+        },
+        {
+          "number": 9,
+          "name": "サウンドソーナイス",
+          "popularity": 5
+        },
+        {
+          "number": 12,
+          "name": "オーケーファイター",
+          "popularity": 7
+        }
+      ],
+      "odds": 330.1,
+      "oddsBand": "200-499",
+      "payoutYen": 33010,
+      "score": 60,
+      "label": "抑え",
+      "pattern": "ordered_axis",
+      "axisHorseNumber": 7,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|chukyo-20261212-7|trifecta:6-12-8",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-7",
+      "venue": "中京",
+      "raceNumber": 7,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "1勝",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "13:25",
+      "betType": "trifecta",
+      "selection": "6-12-8",
+      "horses": [
+        {
+          "number": 6,
+          "name": "マイケルバローズ",
+          "popularity": 2
+        },
+        {
+          "number": 12,
+          "name": "マテンロウカナロア",
+          "popularity": 7
+        },
+        {
+          "number": 8,
+          "name": "ヤマニンフェイエル",
+          "popularity": 6
+        }
+      ],
+      "odds": 665.6,
+      "oddsBand": "500-999",
+      "payoutYen": 66560,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|hanshin-20261212-1|trifecta:13-1-12",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-1",
+      "venue": "阪神",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 14,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "09:45",
+      "betType": "trifecta",
+      "selection": "13-1-12",
+      "horses": [
+        {
+          "number": 13,
+          "name": "イーサンマリーン",
+          "popularity": 4
+        },
+        {
+          "number": 1,
+          "name": "ベルコート",
+          "popularity": 1
+        },
+        {
+          "number": 12,
+          "name": "ヒノトリ",
+          "popularity": 10
+        }
+      ],
+      "odds": 780,
+      "oddsBand": "500-999",
+      "payoutYen": 78000,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|hanshin-20261212-2|trifecta:11-6-10",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-2",
+      "venue": "阪神",
+      "raceNumber": 2,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "未勝利",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "10:15",
+      "betType": "trifecta",
+      "selection": "11-6-10",
+      "horses": [
+        {
+          "number": 11,
+          "name": "スマートソラーレ",
+          "popularity": 2
+        },
+        {
+          "number": 6,
+          "name": "ジャスパーレビン",
+          "popularity": 6
+        },
+        {
+          "number": 10,
+          "name": "インティサール",
+          "popularity": 1
+        }
+      ],
+      "odds": 219.7,
+      "oddsBand": "200-499",
+      "payoutYen": 10990,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|hanshin-20261212-3|trifecta:3-10-9",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-3",
+      "venue": "阪神",
+      "raceNumber": 3,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "10:45",
+      "betType": "trifecta",
+      "selection": "3-10-9",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ジルドール",
+          "popularity": 4
+        },
+        {
+          "number": 10,
+          "name": "サンライズビッグ",
+          "popularity": 3
+        },
+        {
+          "number": 9,
+          "name": "スタニスラス",
+          "popularity": 1
+        }
+      ],
+      "odds": 256.4,
+      "oddsBand": "200-499",
+      "payoutYen": 25640,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|hanshin-20261212-4|trifecta:2-1-5",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-4",
+      "venue": "阪神",
+      "raceNumber": 4,
+      "title": "3歳以上障害未勝利",
+      "track": "芝",
+      "distanceM": 2970,
+      "distanceBand": "2200+",
+      "classBand": "障害",
+      "fieldSize": 10,
+      "fieldBand": "〜10頭",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "11:15",
+      "betType": "trifecta",
+      "selection": "2-1-5",
+      "horses": [
+        {
+          "number": 2,
+          "name": "クリアクォーツ",
+          "popularity": 8
+        },
+        {
+          "number": 1,
+          "name": "インターステラ",
+          "popularity": 6
+        },
+        {
+          "number": 5,
+          "name": "バトラーズワーフ",
+          "popularity": 1
+        }
+      ],
+      "odds": 651.7,
+      "oddsBand": "500-999",
+      "payoutYen": 65170,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|hanshin-20261212-6|trifecta:2-3-10",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-6",
+      "venue": "阪神",
+      "raceNumber": 6,
+      "title": "2歳新馬",
+      "track": "ダート",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "新馬",
+      "fieldSize": 10,
+      "fieldBand": "〜10頭",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "12:35",
+      "betType": "trifecta",
+      "selection": "2-3-10",
+      "horses": [
+        {
+          "number": 2,
+          "name": "ブルースプリング",
+          "popularity": 2
+        },
+        {
+          "number": 3,
+          "name": "ジーティーイーリス",
+          "popularity": 1
+        },
+        {
+          "number": 10,
+          "name": "シーオーツー",
+          "popularity": 9
+        }
+      ],
+      "odds": 417.1,
+      "oddsBand": "200-499",
+      "payoutYen": 41710,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|hanshin-20261212-9|trifecta:11-5-10",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-9",
+      "venue": "阪神",
+      "raceNumber": 9,
+      "title": "エリカ賞",
+      "track": "芝",
+      "distanceM": 2000,
+      "distanceBand": "1800-2000",
+      "classBand": "特別他",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "14:05",
+      "betType": "trifecta",
+      "selection": "11-5-10",
+      "horses": [
+        {
+          "number": 11,
+          "name": "ガリアルダ",
+          "popularity": 2
+        },
+        {
+          "number": 5,
+          "name": "メイショウジェード",
+          "popularity": 3
+        },
+        {
+          "number": 10,
+          "name": "アーケントレイル",
+          "popularity": 7
+        }
+      ],
+      "odds": 296.6,
+      "oddsBand": "200-499",
+      "payoutYen": 29660,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|nakayama-20261212-1|trifecta:12-3-15",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-1",
+      "venue": "中山",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "09:55",
+      "betType": "trifecta",
+      "selection": "12-3-15",
+      "horses": [
+        {
+          "number": 12,
+          "name": "ペアレンツハート",
+          "popularity": 2
+        },
+        {
+          "number": 3,
+          "name": "ウォークレイズ",
+          "popularity": 6
+        },
+        {
+          "number": 15,
+          "name": "アオイスミレ",
+          "popularity": 4
+        }
+      ],
+      "odds": 789.6,
+      "oddsBand": "500-999",
+      "payoutYen": 78960,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|nakayama-20261212-10|trifecta:5-8-3",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-10",
+      "venue": "中山",
+      "raceNumber": 10,
+      "title": "アクアラインS",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 14,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "14:50",
+      "betType": "trifecta",
+      "selection": "5-8-3",
+      "horses": [
+        {
+          "number": 5,
+          "name": "モーゲンセン",
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "name": "ポッドソル",
+          "popularity": 6
+        },
+        {
+          "number": 3,
+          "name": "ラインジーク",
+          "popularity": 3
+        }
+      ],
+      "odds": 386.3,
+      "oddsBand": "200-499",
+      "payoutYen": 38630,
+      "score": 60,
+      "label": "研究所注目",
+      "pattern": "ordered_axis",
+      "axisHorseNumber": 5,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|nakayama-20261212-12|trifecta:16-10-5",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-12",
+      "venue": "中山",
+      "raceNumber": 12,
+      "title": "3歳以上2勝クラス",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "2勝",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "16:15",
+      "betType": "trifecta",
+      "selection": "16-10-5",
+      "horses": [
+        {
+          "number": 16,
+          "name": "ルクスレイモンド",
+          "popularity": 3
+        },
+        {
+          "number": 10,
+          "name": "タカスタカスタカス",
+          "popularity": 1
+        },
+        {
+          "number": 5,
+          "name": "ジャンシ",
+          "popularity": 11
+        }
+      ],
+      "odds": 396,
+      "oddsBand": "200-499",
+      "payoutYen": 39600,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|nakayama-20261212-2|trifecta:13-15-10",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-2",
+      "venue": "中山",
+      "raceNumber": 2,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "10:25",
+      "betType": "trifecta",
+      "selection": "13-15-10",
+      "horses": [
+        {
+          "number": 13,
+          "name": "ゼノスフィア",
+          "popularity": 3
+        },
+        {
+          "number": 15,
+          "name": "ファウナード",
+          "popularity": 2
+        },
+        {
+          "number": 10,
+          "name": "ホワイトフレアー",
+          "popularity": 10
+        }
+      ],
+      "odds": 230.8,
+      "oddsBand": "200-499",
+      "payoutYen": 23080,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-12|nakayama-20261212-5|trifecta:6-11-2",
+      "lane": "trifecta",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-5",
+      "venue": "中山",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "新馬",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "12:15",
+      "betType": "trifecta",
+      "selection": "6-11-2",
+      "horses": [
+        {
+          "number": 6,
+          "name": "ベラジオレガリア",
+          "popularity": 4
+        },
+        {
+          "number": 11,
+          "name": "ギフトオブゴールド",
+          "popularity": 8
+        },
+        {
+          "number": 2,
+          "name": "アルデニクス",
+          "popularity": 2
+        }
+      ],
+      "odds": 733.3,
+      "oddsBand": "500-999",
+      "payoutYen": 73330,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-12|chukyo-20261212-12|trio:3-8-14",
+      "lane": "trio",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-12",
+      "venue": "中京",
+      "raceNumber": 12,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "1勝",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "16:25",
+      "betType": "trio",
+      "selection": "3-8-14",
+      "horses": [
+        {
+          "number": 3,
+          "name": "セッシュウ",
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "name": "メイショウサトノヒ",
+          "popularity": 11
+        },
+        {
+          "number": 14,
+          "name": "ワイドグンサ",
+          "popularity": 4
+        }
+      ],
+      "odds": 145.4,
+      "oddsBand": "100-149",
+      "payoutYen": 14540,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-12|chukyo-20261212-4|trio:7-9-12",
+      "lane": "trio",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-4",
+      "venue": "中京",
+      "raceNumber": 4,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "11:35",
+      "betType": "trio",
+      "selection": "7-9-12",
+      "horses": [
+        {
+          "number": 7,
+          "name": "ペプチドヘドウィグ",
+          "popularity": 1
+        },
+        {
+          "number": 9,
+          "name": "サウンドソーナイス",
+          "popularity": 5
+        },
+        {
+          "number": 12,
+          "name": "オーケーファイター",
+          "popularity": 7
+        }
+      ],
+      "odds": 102.4,
+      "oddsBand": "100-149",
+      "payoutYen": 10240,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-12|chukyo-20261212-7|trio:6-8-12",
+      "lane": "trio",
+      "raceDate": "2026-12-12",
+      "raceId": "chukyo-20261212-7",
+      "venue": "中京",
+      "raceNumber": 7,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "1勝",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "—",
+      "weekday": "土",
+      "startTime": "13:25",
+      "betType": "trio",
+      "selection": "6-8-12",
+      "horses": [
+        {
+          "number": 6,
+          "name": "マイケルバローズ",
+          "popularity": 2
+        },
+        {
+          "number": 8,
+          "name": "ヤマニンフェイエル",
+          "popularity": 6
+        },
+        {
+          "number": 12,
+          "name": "マテンロウカナロア",
+          "popularity": 7
+        }
+      ],
+      "odds": 127.3,
+      "oddsBand": "100-149",
+      "payoutYen": 12730,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-12|hanshin-20261212-1|trio:1-12-13",
+      "lane": "trio",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-1",
+      "venue": "阪神",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 14,
+      "fieldBand": "11-14頭",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "09:45",
+      "betType": "trio",
+      "selection": "1-12-13",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ベルコート",
+          "popularity": 1
+        },
+        {
+          "number": 12,
+          "name": "ヒノトリ",
+          "popularity": 10
+        },
+        {
+          "number": 13,
+          "name": "イーサンマリーン",
+          "popularity": 4
+        }
+      ],
+      "odds": 147.2,
+      "oddsBand": "100-149",
+      "payoutYen": 14720,
+      "score": 72.3,
+      "label": "抑え",
+      "pattern": "fav_fav_hole",
+      "axisHorseNumber": 13,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-12|hanshin-20261212-11|trio:10-12-15",
+      "lane": "trio",
+      "raceDate": "2026-12-12",
+      "raceId": "hanshin-20261212-11",
+      "venue": "阪神",
+      "raceNumber": 11,
+      "title": "リゲルS",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "15:15",
+      "betType": "trio",
+      "selection": "10-12-15",
+      "horses": [
+        {
+          "number": 10,
+          "name": "ヤマニンサンパ",
+          "popularity": 7
+        },
+        {
+          "number": 12,
+          "name": "アスミル",
+          "popularity": 5
+        },
+        {
+          "number": 15,
+          "name": "チェルビアット",
+          "popularity": 4
+        }
+      ],
+      "odds": 158.4,
+      "oddsBand": "150-299",
+      "payoutYen": 15840,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-12|nakayama-20261212-1|trio:3-12-15",
+      "lane": "trio",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-1",
+      "venue": "中山",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "重",
+      "weekday": "土",
+      "startTime": "09:55",
+      "betType": "trio",
+      "selection": "3-12-15",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ウォークレイズ",
+          "popularity": 6
+        },
+        {
+          "number": 12,
+          "name": "ペアレンツハート",
+          "popularity": 2
+        },
+        {
+          "number": 15,
+          "name": "アオイスミレ",
+          "popularity": 4
+        }
+      ],
+      "odds": 184.1,
+      "oddsBand": "150-299",
+      "payoutYen": 18410,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-12|nakayama-20261212-5|trio:2-6-11",
+      "lane": "trio",
+      "raceDate": "2026-12-12",
+      "raceId": "nakayama-20261212-5",
+      "venue": "中山",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "新馬",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "晴",
+      "condition": "良",
+      "weekday": "土",
+      "startTime": "12:15",
+      "betType": "trio",
+      "selection": "2-6-11",
+      "horses": [
+        {
+          "number": 2,
+          "name": "アルデニクス",
+          "popularity": 2
+        },
+        {
+          "number": 6,
+          "name": "ベラジオレガリア",
+          "popularity": 4
+        },
+        {
+          "number": 11,
+          "name": "ギフトオブゴールド",
+          "popularity": 8
+        }
+      ],
+      "odds": 124.7,
+      "oddsBand": "100-149",
+      "payoutYen": 12470,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "main|2026-12-13|chukyo-20261213-11|quinella:7-8",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-11",
+      "venue": "中京",
+      "raceNumber": 11,
+      "title": "知立S",
+      "track": "芝",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "15:11",
+      "betType": "quinella",
+      "selection": "7-8",
+      "horses": [
+        {
+          "number": 7,
+          "name": "クロナ",
+          "popularity": 10
+        },
+        {
+          "number": 8,
+          "name": "ノクナレア",
+          "popularity": 2
+        }
+      ],
+      "odds": 71,
+      "oddsBand": "50-79",
+      "payoutYen": 7100,
+      "score": 60,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|chukyo-20261213-2|bracket_quinella:6-8",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-2",
+      "venue": "中京",
+      "raceNumber": 2,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "未勝利",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "10:10",
+      "betType": "bracket_quinella",
+      "selection": "6-8",
+      "horses": [
+        {
+          "number": 11,
+          "name": "ウィナーズクロノ",
+          "popularity": 11
+        },
+        {
+          "number": 12,
+          "name": "ソットマツモト",
+          "popularity": 6
+        },
+        {
+          "number": 15,
+          "name": "クレセンティア",
+          "popularity": 5
+        },
+        {
+          "number": 16,
+          "name": "ウィアレギア",
+          "popularity": 14
+        }
+      ],
+      "odds": 60.8,
+      "oddsBand": "50-79",
+      "payoutYen": 6080,
+      "score": 62,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|chukyo-20261213-5|wide:3-4",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-5",
+      "venue": "中京",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "新馬",
+      "fieldSize": 8,
+      "fieldBand": "〜10頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "12:00",
+      "betType": "wide",
+      "selection": "3-4",
+      "horses": [
+        {
+          "number": 3,
+          "name": "アマブレ",
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "name": "ソウルレガシー",
+          "popularity": 8
+        }
+      ],
+      "odds": 33.9,
+      "oddsBand": "25-49",
+      "payoutYen": 3470,
+      "score": 60,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|chukyo-20261213-6|quinella:3-5",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-6",
+      "venue": "中京",
+      "raceNumber": 6,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "1勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "12:30",
+      "betType": "quinella",
+      "selection": "3-5",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ウェイヨー",
+          "popularity": 7
+        },
+        {
+          "number": 5,
+          "name": "ビスケットアソート",
+          "popularity": 2
+        }
+      ],
+      "odds": 58.9,
+      "oddsBand": "50-79",
+      "payoutYen": 5890,
+      "score": 63,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|chukyo-20261213-8|bracket_quinella:1-7",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-8",
+      "venue": "中京",
+      "raceNumber": 8,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 2200,
+      "distanceBand": "2200+",
+      "classBand": "1勝",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "13:30",
+      "betType": "bracket_quinella",
+      "selection": "1-7",
+      "horses": [
+        {
+          "number": 1,
+          "name": "シャリキモン",
+          "popularity": 15
+        },
+        {
+          "number": 2,
+          "name": "エバーシャンティ",
+          "popularity": 4
+        },
+        {
+          "number": 13,
+          "name": "ハートチャン",
+          "popularity": 18
+        },
+        {
+          "number": 14,
+          "name": "オーサムユニバンス",
+          "popularity": 3
+        },
+        {
+          "number": 15,
+          "name": "タイキジパング",
+          "popularity": 13
+        }
+      ],
+      "odds": 25.9,
+      "oddsBand": "25-49",
+      "payoutYen": 2590,
+      "score": 59,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|hanshin-20261213-4|quinella:1-6",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "hanshin-20261213-4",
+      "venue": "阪神",
+      "raceNumber": 4,
+      "title": "2歳未勝利",
+      "track": "芝",
+      "distanceM": 2000,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "11:30",
+      "betType": "quinella",
+      "selection": "1-6",
+      "horses": [
+        {
+          "number": 1,
+          "name": "ウンメイ",
+          "popularity": 4
+        },
+        {
+          "number": 6,
+          "name": "ヒロノリホープ",
+          "popularity": 3
+        }
+      ],
+      "odds": 26.6,
+      "oddsBand": "25-49",
+      "payoutYen": 2660,
+      "score": 66,
+      "label": "注目穴",
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "candidate",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|hanshin-20261213-8|bracket_quinella:6-8",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "hanshin-20261213-8",
+      "venue": "阪神",
+      "raceNumber": 8,
+      "title": "3歳以上2勝クラス",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "2勝",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "13:50",
+      "betType": "bracket_quinella",
+      "selection": "6-8",
+      "horses": [
+        {
+          "number": 11,
+          "name": "ペルセポネ",
+          "popularity": 10
+        },
+        {
+          "number": 12,
+          "name": "マキシマムビスタ",
+          "popularity": 9
+        },
+        {
+          "number": 15,
+          "name": "ダノンステート",
+          "popularity": 3
+        },
+        {
+          "number": 16,
+          "name": "ヴェントインコーダ",
+          "popularity": 12
+        }
+      ],
+      "odds": 32.8,
+      "oddsBand": "25-49",
+      "payoutYen": 3280,
+      "score": 61,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|nakayama-20261213-8|place:11",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-8",
+      "venue": "中山",
+      "raceNumber": 8,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 2500,
+      "distanceBand": "2200+",
+      "classBand": "1勝",
+      "fieldSize": 13,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "13:40",
+      "betType": "place",
+      "selection": "11",
+      "horses": [
+        {
+          "number": 11,
+          "name": "リアルショット",
+          "popularity": 13
+        }
+      ],
+      "odds": 37.7,
+      "oddsBand": "25-49",
+      "payoutYen": 3480,
+      "score": 59,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "main|2026-12-13|nakayama-20261213-9|bracket_quinella:4-4",
+      "lane": "main",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-9",
+      "venue": "中山",
+      "raceNumber": 9,
+      "title": "霞ケ浦特別",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "特別他",
+      "fieldSize": 15,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "14:10",
+      "betType": "bracket_quinella",
+      "selection": "4-4",
+      "horses": [
+        {
+          "number": 6,
+          "name": "カクウチ",
+          "popularity": 4
+        },
+        {
+          "number": 7,
+          "name": "ミッドセンチュリー",
+          "popularity": 6
+        }
+      ],
+      "odds": 45.3,
+      "oddsBand": "25-49",
+      "payoutYen": 4530,
+      "score": 55,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "pass",
+      "settings": {
+        "oddsThreshold": 25,
+        "oddsMax": 80,
+        "scoreMin": 65
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|chukyo-20261213-1|trifecta:7-12-6",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-1",
+      "venue": "中京",
+      "raceNumber": 1,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "未勝利",
+      "fieldSize": 13,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "09:40",
+      "betType": "trifecta",
+      "selection": "7-12-6",
+      "horses": [
+        {
+          "number": 7,
+          "name": "パクスフェリーチェ",
+          "popularity": 1
+        },
+        {
+          "number": 12,
+          "name": "ミール",
+          "popularity": 3
+        },
+        {
+          "number": 6,
+          "name": "ハタシロサクラ",
+          "popularity": 4
+        }
+      ],
+      "odds": 213,
+      "oddsBand": "200-499",
+      "payoutYen": 21300,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|chukyo-20261213-6|trifecta:3-5-12",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-6",
+      "venue": "中京",
+      "raceNumber": 6,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "1勝",
+      "fieldSize": 12,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "12:30",
+      "betType": "trifecta",
+      "selection": "3-5-12",
+      "horses": [
+        {
+          "number": 3,
+          "name": "ウェイヨー",
+          "popularity": 7
+        },
+        {
+          "number": 5,
+          "name": "ビスケットアソート",
+          "popularity": 2
+        },
+        {
+          "number": 12,
+          "name": "サンライズジュピタ",
+          "popularity": 3
+        }
+      ],
+      "odds": 637.3,
+      "oddsBand": "500-999",
+      "payoutYen": 63730,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|chukyo-20261213-7|trifecta:10-8-5",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-7",
+      "venue": "中京",
+      "raceNumber": 7,
+      "title": "3歳以上1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "13:00",
+      "betType": "trifecta",
+      "selection": "10-8-5",
+      "horses": [
+        {
+          "number": 10,
+          "name": "ルシタニア",
+          "popularity": 3
+        },
+        {
+          "number": 8,
+          "name": "タイセイレグノ",
+          "popularity": 2
+        },
+        {
+          "number": 5,
+          "name": "スターエンブレム",
+          "popularity": 4
+        }
+      ],
+      "odds": 229.4,
+      "oddsBand": "200-499",
+      "payoutYen": 22940,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|chukyo-20261213-8|trifecta:14-2-6",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-8",
+      "venue": "中京",
+      "raceNumber": 8,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 2200,
+      "distanceBand": "2200+",
+      "classBand": "1勝",
+      "fieldSize": 18,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "13:30",
+      "betType": "trifecta",
+      "selection": "14-2-6",
+      "horses": [
+        {
+          "number": 14,
+          "name": "オーサムユニバンス",
+          "popularity": 3
+        },
+        {
+          "number": 2,
+          "name": "エバーシャンティ",
+          "popularity": 4
+        },
+        {
+          "number": 6,
+          "name": "カリドーラ",
+          "popularity": 6
+        }
+      ],
+      "odds": 502.1,
+      "oddsBand": "500-999",
+      "payoutYen": 50210,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|chukyo-20261213-9|trifecta:2-5-13",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-9",
+      "venue": "中京",
+      "raceNumber": 9,
+      "title": "西尾特別",
+      "track": "芝",
+      "distanceM": 2000,
+      "distanceBand": "1800-2000",
+      "classBand": "特別他",
+      "fieldSize": 17,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "14:00",
+      "betType": "trifecta",
+      "selection": "2-5-13",
+      "horses": [
+        {
+          "number": 2,
+          "name": "ダイチノナポリ",
+          "popularity": 1
+        },
+        {
+          "number": 5,
+          "name": "ウィンターガーデン",
+          "popularity": 3
+        },
+        {
+          "number": 13,
+          "name": "ストロベリーツリー",
+          "popularity": 8
+        }
+      ],
+      "odds": 312.7,
+      "oddsBand": "200-499",
+      "payoutYen": 31270,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|hanshin-20261213-3|trifecta:5-7-13",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "hanshin-20261213-3",
+      "venue": "阪神",
+      "raceNumber": 3,
+      "title": "2歳未勝利",
+      "track": "ダート",
+      "distanceM": 1400,
+      "distanceBand": "1400-1600",
+      "classBand": "未勝利",
+      "fieldSize": 14,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "11:00",
+      "betType": "trifecta",
+      "selection": "5-7-13",
+      "horses": [
+        {
+          "number": 5,
+          "name": "ダディーズレガリア",
+          "popularity": 4
+        },
+        {
+          "number": 7,
+          "name": "モンテカルロ",
+          "popularity": 1
+        },
+        {
+          "number": 13,
+          "name": "ウブラヴ",
+          "popularity": 8
+        }
+      ],
+      "odds": 576.4,
+      "oddsBand": "500-999",
+      "payoutYen": 57640,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|hanshin-20261213-5|trifecta:3-11-5",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "hanshin-20261213-5",
+      "venue": "阪神",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "新馬",
+      "fieldSize": 11,
+      "fieldBand": "11-14頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "12:20",
+      "betType": "trifecta",
+      "selection": "3-11-5",
+      "horses": [
+        {
+          "number": 3,
+          "name": "エルヴォヤージュ",
+          "popularity": 1
+        },
+        {
+          "number": 11,
+          "name": "ジュディスクイーン",
+          "popularity": 7
+        },
+        {
+          "number": 5,
+          "name": "レッドパセオ",
+          "popularity": 4
+        }
+      ],
+      "odds": 221.3,
+      "oddsBand": "200-499",
+      "payoutYen": 22130,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|hanshin-20261213-7|trifecta:12-17-7",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "hanshin-20261213-7",
+      "venue": "阪神",
+      "raceNumber": 7,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "1勝",
+      "fieldSize": 17,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "13:20",
+      "betType": "trifecta",
+      "selection": "12-17-7",
+      "horses": [
+        {
+          "number": 12,
+          "name": "ロードレジェロ",
+          "popularity": 2
+        },
+        {
+          "number": 17,
+          "name": "パラディオン",
+          "popularity": 8
+        },
+        {
+          "number": 7,
+          "name": "ペイジャー",
+          "popularity": 1
+        }
+      ],
+      "odds": 551.6,
+      "oddsBand": "500-999",
+      "payoutYen": 55160,
+      "score": 61,
+      "label": "抑え",
+      "pattern": "ordered_axis",
+      "axisHorseNumber": 12,
+      "picked": true,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|hanshin-20261213-9|trifecta:5-6-1",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "hanshin-20261213-9",
+      "venue": "阪神",
+      "raceNumber": 9,
+      "title": "オリオンS",
+      "track": "芝",
+      "distanceM": 2200,
+      "distanceBand": "2200+",
+      "classBand": "特別他",
+      "fieldSize": 9,
+      "fieldBand": "〜10頭",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "14:20",
+      "betType": "trifecta",
+      "selection": "5-6-1",
+      "horses": [
+        {
+          "number": 5,
+          "name": "カエルム",
+          "popularity": 8
+        },
+        {
+          "number": 6,
+          "name": "ブラックオリンピア",
+          "popularity": 2
+        },
+        {
+          "number": 1,
+          "name": "チェルヴァーラ",
+          "popularity": 1
+        }
+      ],
+      "odds": 619.7,
+      "oddsBand": "500-999",
+      "payoutYen": 61970,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|nakayama-20261213-11|trifecta:10-9-16",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-11",
+      "venue": "中山",
+      "raceNumber": 11,
+      "title": "カペラS",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "15:20",
+      "betType": "trifecta",
+      "selection": "10-9-16",
+      "horses": [
+        {
+          "number": 10,
+          "name": "エコロレーヴ",
+          "popularity": 2
+        },
+        {
+          "number": 9,
+          "name": "マーゴットゲイン",
+          "popularity": 4
+        },
+        {
+          "number": 16,
+          "name": "ドンアミティエ",
+          "popularity": 8
+        }
+      ],
+      "odds": 392.7,
+      "oddsBand": "200-499",
+      "payoutYen": 39270,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trifecta|2026-12-13|nakayama-20261213-12|trifecta:4-13-6",
+      "lane": "trifecta",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-12",
+      "venue": "中山",
+      "raceNumber": 12,
+      "title": "3歳以上1勝クラス",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "16:15",
+      "betType": "trifecta",
+      "selection": "4-13-6",
+      "horses": [
+        {
+          "number": 4,
+          "name": "ホールドザデイ",
+          "popularity": 1
+        },
+        {
+          "number": 13,
+          "name": "マカレイ",
+          "popularity": 4
+        },
+        {
+          "number": 6,
+          "name": "リスレジャンデール",
+          "popularity": 5
+        }
+      ],
+      "odds": 246.8,
+      "oddsBand": "200-499",
+      "payoutYen": 24680,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 200,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-13|chukyo-20261213-5|trio:3-4-7",
+      "lane": "trio",
+      "raceDate": "2026-12-13",
+      "raceId": "chukyo-20261213-5",
+      "venue": "中京",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "新馬",
+      "fieldSize": 8,
+      "fieldBand": "〜10頭",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "12:00",
+      "betType": "trio",
+      "selection": "3-4-7",
+      "horses": [
+        {
+          "number": 3,
+          "name": "アマブレ",
+          "popularity": 7
+        },
+        {
+          "number": 4,
+          "name": "ソウルレガシー",
+          "popularity": 8
+        },
+        {
+          "number": 7,
+          "name": "マノアヴァレー",
+          "popularity": 3
+        }
+      ],
+      "odds": 226.3,
+      "oddsBand": "150-299",
+      "payoutYen": 22630,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-13|nakayama-20261213-11|trio:9-10-16",
+      "lane": "trio",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-11",
+      "venue": "中山",
+      "raceNumber": 11,
+      "title": "カペラS",
+      "track": "ダート",
+      "distanceM": 1200,
+      "distanceBand": "〜1200",
+      "classBand": "特別他",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "15:20",
+      "betType": "trio",
+      "selection": "9-10-16",
+      "horses": [
+        {
+          "number": 9,
+          "name": "マーゴットゲイン",
+          "popularity": 4
+        },
+        {
+          "number": 10,
+          "name": "エコロレーヴ",
+          "popularity": 2
+        },
+        {
+          "number": 16,
+          "name": "ドンアミティエ",
+          "popularity": 8
+        }
+      ],
+      "odds": 113.7,
+      "oddsBand": "100-149",
+      "payoutYen": 11370,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-13|nakayama-20261213-5|trio:1-8-16",
+      "lane": "trio",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-5",
+      "venue": "中山",
+      "raceNumber": 5,
+      "title": "2歳新馬",
+      "track": "芝",
+      "distanceM": 1600,
+      "distanceBand": "1400-1600",
+      "classBand": "新馬",
+      "fieldSize": 16,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "12:10",
+      "betType": "trio",
+      "selection": "1-8-16",
+      "horses": [
+        {
+          "number": 1,
+          "name": "レジュイサンス",
+          "popularity": 7
+        },
+        {
+          "number": 8,
+          "name": "スリールドゥジョワ",
+          "popularity": 6
+        },
+        {
+          "number": 16,
+          "name": "コールドケース",
+          "popularity": 4
+        }
+      ],
+      "odds": 398.9,
+      "oddsBand": "300-499",
+      "payoutYen": 39890,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-13|nakayama-20261213-7|trio:4-6-9",
+      "lane": "trio",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-7",
+      "venue": "中山",
+      "raceNumber": 7,
+      "title": "2歳1勝クラス",
+      "track": "ダート",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "1勝",
+      "fieldSize": 15,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "—",
+      "weekday": "日",
+      "startTime": "13:10",
+      "betType": "trio",
+      "selection": "4-6-9",
+      "horses": [
+        {
+          "number": 4,
+          "name": "ガヤーズサムライ",
+          "popularity": 11
+        },
+        {
+          "number": 6,
+          "name": "モルスリール",
+          "popularity": 2
+        },
+        {
+          "number": 9,
+          "name": "デミアン",
+          "popularity": 4
+        }
+      ],
+      "odds": 341.5,
+      "oddsBand": "300-499",
+      "payoutYen": 34150,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
+      "gateStatus": "lab",
+      "settings": {
+        "oddsThreshold": 100,
+        "oddsMax": null,
+        "scoreMin": 60
+      }
+    },
+    {
+      "id": "trio|2026-12-13|nakayama-20261213-9|trio:6-7-9",
+      "lane": "trio",
+      "raceDate": "2026-12-13",
+      "raceId": "nakayama-20261213-9",
+      "venue": "中山",
+      "raceNumber": 9,
+      "title": "霞ケ浦特別",
+      "track": "芝",
+      "distanceM": 1800,
+      "distanceBand": "1800-2000",
+      "classBand": "特別他",
+      "fieldSize": 15,
+      "fieldBand": "15頭+",
+      "weather": "曇",
+      "condition": "良",
+      "weekday": "日",
+      "startTime": "14:10",
+      "betType": "trio",
+      "selection": "6-7-9",
+      "horses": [
+        {
+          "number": 6,
+          "name": "カクウチ",
+          "popularity": 4
+        },
+        {
+          "number": 7,
+          "name": "ミッドセンチュリー",
+          "popularity": 6
+        },
+        {
+          "number": 9,
+          "name": "ワザモノ",
+          "popularity": 7
+        }
+      ],
+      "odds": 261,
+      "oddsBand": "150-299",
+      "payoutYen": 26100,
+      "score": null,
+      "label": null,
+      "pattern": null,
+      "axisHorseNumber": null,
+      "picked": false,
+      "pickKnown": true,
       "gateStatus": "lab",
       "settings": {
         "oddsThreshold": 100,

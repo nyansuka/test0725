@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T16:16:53.581Z",
+  "builtAt": "2026-12-16T13:36:54.611Z",
   "kind": "gated-hit-conditions",
   "note": "Freeze odds met that day's settings and the payout hit. Main = non-sanren bet types at board settings. Trio/trifecta are separate. Do not merge KPI.",
   "scannedDates": [
@@ -35,7 +35,10 @@
     "2026-11-21",
     "2026-11-22",
     "2026-11-23",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13"
   ],
   "dates": [
     "2026-07-25",
@@ -69,7 +72,10 @@
     "2026-11-21",
     "2026-11-22",
     "2026-11-23",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13"
   ],
   "byLane": {
     "main": {
@@ -79,27 +85,27 @@
         "oddsMax": 80,
         "scoreMin": 65
       },
-      "n": 392,
-      "picked": 80,
-      "missed": 312,
-      "catchRate": 0.20408163265306123,
-      "payoutYen": 2708170,
+      "n": 427,
+      "picked": 84,
+      "missed": 343,
+      "catchRate": 0.19672131147540983,
+      "payoutYen": 2857180,
       "coverage": {
-        "payouts": 9846,
-        "onBoard": 5152,
-        "gated": 392,
-        "knownGated": 392,
-        "picked": 80,
-        "boardRate": 0.5232581759089986,
-        "gateRate": 0.07608695652173914,
-        "catchRate": 0.20408163265306123
+        "payouts": 10922,
+        "onBoard": 5720,
+        "gated": 427,
+        "knownGated": 427,
+        "picked": 84,
+        "boardRate": 0.5237136055667461,
+        "gateRate": 0.07465034965034965,
+        "catchRate": 0.19672131147540983
       },
       "byVenue": {
         "中京": {
-          "n": 72,
-          "picked": 16,
-          "payoutYen": 431690,
-          "catchRate": 0.2222222222222222
+          "n": 89,
+          "picked": 18,
+          "payoutYen": 509260,
+          "catchRate": 0.20224719101123595
         },
         "新潟": {
           "n": 74,
@@ -114,16 +120,16 @@
           "catchRate": 0.20224719101123595
         },
         "阪神": {
-          "n": 41,
-          "picked": 7,
-          "payoutYen": 184690,
-          "catchRate": 0.17073170731707318
+          "n": 49,
+          "picked": 9,
+          "payoutYen": 210760,
+          "catchRate": 0.1836734693877551
         },
         "中山": {
-          "n": 30,
+          "n": 40,
           "picked": 11,
-          "payoutYen": 163730,
-          "catchRate": 0.36666666666666664
+          "payoutYen": 209100,
+          "catchRate": 0.275
         },
         "京都": {
           "n": 44,
@@ -146,36 +152,36 @@
       },
       "byTrack": {
         "ダート": {
-          "n": 159,
-          "picked": 31,
-          "payoutYen": 789570,
-          "catchRate": 0.1949685534591195
+          "n": 180,
+          "picked": 33,
+          "payoutYen": 888530,
+          "catchRate": 0.18333333333333332
         },
         "芝": {
-          "n": 233,
-          "picked": 49,
-          "payoutYen": 1918600,
-          "catchRate": 0.21030042918454936
+          "n": 247,
+          "picked": 51,
+          "payoutYen": 1968650,
+          "catchRate": 0.20647773279352227
         }
       },
       "byBetType": {
         "place": {
-          "n": 3,
+          "n": 5,
           "picked": 3,
-          "payoutYen": 5620,
-          "catchRate": 1
+          "payoutYen": 11560,
+          "catchRate": 0.6
         },
         "bracket_quinella": {
-          "n": 199,
+          "n": 216,
           "picked": 26,
-          "payoutYen": 1057770,
-          "catchRate": 0.1306532663316583
+          "payoutYen": 1124310,
+          "catchRate": 0.12037037037037036
         },
         "quinella": {
-          "n": 54,
-          "picked": 9,
-          "payoutYen": 589230,
-          "catchRate": 0.16666666666666666
+          "n": 62,
+          "picked": 11,
+          "payoutYen": 634580,
+          "catchRate": 0.1774193548387097
         },
         "exacta": {
           "n": 22,
@@ -184,30 +190,30 @@
           "catchRate": 0.045454545454545456
         },
         "win": {
-          "n": 38,
+          "n": 39,
           "picked": 20,
-          "payoutYen": 162280,
-          "catchRate": 0.5263157894736842
+          "payoutYen": 166960,
+          "catchRate": 0.5128205128205128
         },
         "wide": {
-          "n": 76,
-          "picked": 21,
-          "payoutYen": 329140,
-          "catchRate": 0.27631578947368424
+          "n": 83,
+          "picked": 23,
+          "payoutYen": 355640,
+          "catchRate": 0.27710843373493976
         }
       },
       "byOddsBand": {
         "25-49": {
-          "n": 299,
-          "picked": 66,
-          "payoutYen": 1175930,
-          "catchRate": 0.22073578595317725
+          "n": 323,
+          "picked": 69,
+          "payoutYen": 1256370,
+          "catchRate": 0.21362229102167182
         },
         "50-79": {
-          "n": 65,
-          "picked": 14,
-          "payoutYen": 487750,
-          "catchRate": 0.2153846153846154
+          "n": 76,
+          "picked": 15,
+          "payoutYen": 556320,
+          "catchRate": 0.19736842105263158
         },
         "80+": {
           "n": 28,
@@ -218,22 +224,22 @@
       },
       "byClass": {
         "未勝利": {
-          "n": 101,
-          "picked": 15,
-          "payoutYen": 859240,
-          "catchRate": 0.1485148514851485
+          "n": 110,
+          "picked": 16,
+          "payoutYen": 899760,
+          "catchRate": 0.14545454545454545
         },
         "1勝": {
-          "n": 107,
-          "picked": 24,
-          "payoutYen": 838090,
-          "catchRate": 0.22429906542056074
+          "n": 117,
+          "picked": 25,
+          "payoutYen": 879530,
+          "catchRate": 0.21367521367521367
         },
         "新馬": {
-          "n": 43,
-          "picked": 9,
-          "payoutYen": 221640,
-          "catchRate": 0.20930232558139536
+          "n": 47,
+          "picked": 11,
+          "payoutYen": 235460,
+          "catchRate": 0.23404255319148937
         },
         "障害": {
           "n": 14,
@@ -242,76 +248,76 @@
           "catchRate": 0.14285714285714285
         },
         "特別他": {
-          "n": 117,
+          "n": 124,
           "picked": 29,
-          "payoutYen": 693900,
-          "catchRate": 0.24786324786324787
+          "payoutYen": 726380,
+          "catchRate": 0.23387096774193547
         },
         "2勝": {
-          "n": 10,
+          "n": 15,
           "picked": 1,
-          "payoutYen": 37630,
-          "catchRate": 0.1
+          "payoutYen": 58380,
+          "catchRate": 0.06666666666666667
         }
       },
       "byDistance": {
         "1800-2000": {
-          "n": 148,
-          "picked": 27,
-          "payoutYen": 1162370,
-          "catchRate": 0.18243243243243243
+          "n": 164,
+          "picked": 30,
+          "payoutYen": 1236180,
+          "catchRate": 0.18292682926829268
         },
         "1400-1600": {
-          "n": 124,
-          "picked": 24,
-          "payoutYen": 878780,
-          "catchRate": 0.1935483870967742
+          "n": 131,
+          "picked": 25,
+          "payoutYen": 899680,
+          "catchRate": 0.19083969465648856
         },
         "〜1200": {
-          "n": 86,
+          "n": 96,
           "picked": 20,
-          "payoutYen": 515710,
-          "catchRate": 0.23255813953488372
+          "payoutYen": 563940,
+          "catchRate": 0.20833333333333334
         },
         "2200+": {
-          "n": 34,
+          "n": 36,
           "picked": 9,
-          "payoutYen": 151310,
-          "catchRate": 0.2647058823529412
+          "payoutYen": 157380,
+          "catchRate": 0.25
         }
       },
       "byField": {
         "15頭+": {
-          "n": 126,
+          "n": 142,
           "picked": 16,
-          "payoutYen": 1110350,
-          "catchRate": 0.12698412698412698
+          "payoutYen": 1173470,
+          "catchRate": 0.11267605633802817
         },
         "11-14頭": {
-          "n": 185,
-          "picked": 52,
-          "payoutYen": 948140,
-          "catchRate": 0.2810810810810811
+          "n": 202,
+          "picked": 55,
+          "payoutYen": 1026610,
+          "catchRate": 0.2722772277227723
         },
         "〜10頭": {
-          "n": 81,
-          "picked": 12,
-          "payoutYen": 649680,
-          "catchRate": 0.14814814814814814
+          "n": 83,
+          "picked": 13,
+          "payoutYen": 657100,
+          "catchRate": 0.1566265060240964
         }
       },
       "byWeekday": {
         "土": {
-          "n": 195,
-          "picked": 46,
-          "payoutYen": 1386800,
-          "catchRate": 0.2358974358974359
+          "n": 210,
+          "picked": 48,
+          "payoutYen": 1457060,
+          "catchRate": 0.22857142857142856
         },
         "日": {
-          "n": 181,
-          "picked": 32,
-          "payoutYen": 1260590,
-          "catchRate": 0.17679558011049723
+          "n": 201,
+          "picked": 34,
+          "payoutYen": 1339340,
+          "catchRate": 0.1691542288557214
         },
         "月": {
           "n": 16,
@@ -322,22 +328,22 @@
       },
       "byWeather": {
         "晴": {
-          "n": 216,
-          "picked": 44,
-          "payoutYen": 1388840,
-          "catchRate": 0.2037037037037037
+          "n": 225,
+          "picked": 46,
+          "payoutYen": 1424420,
+          "catchRate": 0.20444444444444446
         },
         "曇": {
-          "n": 95,
-          "picked": 21,
-          "payoutYen": 890230,
-          "catchRate": 0.22105263157894736
+          "n": 115,
+          "picked": 22,
+          "payoutYen": 980190,
+          "catchRate": 0.19130434782608696
         },
         "雨": {
-          "n": 29,
-          "picked": 5,
-          "payoutYen": 194610,
-          "catchRate": 0.1724137931034483
+          "n": 35,
+          "picked": 6,
+          "payoutYen": 218080,
+          "catchRate": 0.17142857142857143
         },
         "小雨": {
           "n": 22,
@@ -354,15 +360,15 @@
       },
       "byLabel": {
         "注目穴": {
-          "n": 60,
-          "picked": 60,
-          "payoutYen": 281910,
+          "n": 64,
+          "picked": 64,
+          "payoutYen": 298370,
           "catchRate": 1
         },
         "未捕捉": {
-          "n": 312,
+          "n": 343,
           "picked": 0,
-          "payoutYen": 2349190,
+          "payoutYen": 2481740,
           "catchRate": 0
         },
         "抑え候補": {
@@ -564,68 +570,86 @@
           "picked": 6,
           "payoutYen": 73750,
           "catchRate": 0.3333333333333333
+        },
+        "2026-12-06": {
+          "n": 11,
+          "picked": 1,
+          "payoutYen": 39670,
+          "catchRate": 0.09090909090909091
+        },
+        "2026-12-12": {
+          "n": 15,
+          "picked": 2,
+          "payoutYen": 70260,
+          "catchRate": 0.13333333333333333
+        },
+        "2026-12-13": {
+          "n": 9,
+          "picked": 1,
+          "payoutYen": 39080,
+          "catchRate": 0.1111111111111111
         }
       },
       "coverageByBetType": {
         "win": {
-          "payouts": 1008,
-          "onBoard": 1008,
-          "gated": 38,
-          "knownGated": 38,
+          "payouts": 1116,
+          "onBoard": 1116,
+          "gated": 39,
+          "knownGated": 39,
           "picked": 20,
           "boardRate": 1,
-          "gateRate": 0.037698412698412696,
-          "catchRate": 0.5263157894736842
+          "gateRate": 0.03494623655913978,
+          "catchRate": 0.5128205128205128
         },
         "place": {
-          "payouts": 2950,
-          "onBoard": 2950,
-          "gated": 3,
-          "knownGated": 3,
+          "payouts": 3273,
+          "onBoard": 3273,
+          "gated": 5,
+          "knownGated": 5,
           "picked": 3,
           "boardRate": 1,
-          "gateRate": 0.001016949152542373,
-          "catchRate": 1
+          "gateRate": 0.0015276504735716467,
+          "catchRate": 0.6
         },
         "quinella": {
-          "payouts": 994,
-          "onBoard": 156,
-          "gated": 54,
-          "knownGated": 54,
-          "picked": 9,
-          "boardRate": 0.15694164989939638,
-          "gateRate": 0.34615384615384615,
-          "catchRate": 0.16666666666666666
+          "payouts": 1102,
+          "onBoard": 178,
+          "gated": 62,
+          "knownGated": 62,
+          "picked": 11,
+          "boardRate": 0.16152450090744103,
+          "gateRate": 0.34831460674157305,
+          "catchRate": 0.1774193548387097
         },
         "wide": {
-          "payouts": 2988,
-          "onBoard": 335,
-          "gated": 76,
-          "knownGated": 76,
-          "picked": 21,
-          "boardRate": 0.11211512717536815,
-          "gateRate": 0.22686567164179106,
-          "catchRate": 0.27631578947368424
+          "payouts": 3314,
+          "onBoard": 379,
+          "gated": 83,
+          "knownGated": 83,
+          "picked": 23,
+          "boardRate": 0.11436330718165359,
+          "gateRate": 0.21899736147757257,
+          "catchRate": 0.27710843373493976
         },
         "exacta": {
-          "payouts": 994,
-          "onBoard": 70,
+          "payouts": 1102,
+          "onBoard": 79,
           "gated": 22,
           "knownGated": 22,
           "picked": 1,
-          "boardRate": 0.07042253521126761,
-          "gateRate": 0.3142857142857143,
+          "boardRate": 0.07168784029038112,
+          "gateRate": 0.27848101265822783,
           "catchRate": 0.045454545454545456
         },
         "bracket_quinella": {
-          "payouts": 912,
-          "onBoard": 633,
-          "gated": 199,
-          "knownGated": 199,
+          "payouts": 1015,
+          "onBoard": 695,
+          "gated": 216,
+          "knownGated": 216,
           "picked": 26,
-          "boardRate": 0.694078947368421,
-          "gateRate": 0.31437598736176936,
-          "catchRate": 0.1306532663316583
+          "boardRate": 0.6847290640394089,
+          "gateRate": 0.3107913669064748,
+          "catchRate": 0.12037037037037036
         }
       },
       "byBetTypeDetail": {
@@ -636,20 +660,20 @@
             "oddsMax": 80,
             "scoreMin": 65
           },
-          "n": 38,
+          "n": 39,
           "picked": 20,
-          "missed": 18,
-          "catchRate": 0.5263157894736842,
-          "payoutYen": 162280,
+          "missed": 19,
+          "catchRate": 0.5128205128205128,
+          "payoutYen": 166960,
           "coverage": {
-            "payouts": 1008,
-            "onBoard": 1008,
-            "gated": 38,
-            "knownGated": 38,
+            "payouts": 1116,
+            "onBoard": 1116,
+            "gated": 39,
+            "knownGated": 39,
             "picked": 20,
             "boardRate": 1,
-            "gateRate": 0.037698412698412696,
-            "catchRate": 0.5263157894736842
+            "gateRate": 0.03494623655913978,
+            "catchRate": 0.5128205128205128
           },
           "byVenue": {
             "新潟": {
@@ -671,10 +695,10 @@
               "catchRate": 0.5714285714285714
             },
             "中山": {
-              "n": 4,
+              "n": 5,
               "picked": 3,
-              "payoutYen": 17360,
-              "catchRate": 0.75
+              "payoutYen": 22040,
+              "catchRate": 0.6
             },
             "阪神": {
               "n": 1,
@@ -703,26 +727,26 @@
               "catchRate": 0.6111111111111112
             },
             "ダート": {
-              "n": 20,
+              "n": 21,
               "picked": 9,
-              "payoutYen": 95370,
-              "catchRate": 0.45
+              "payoutYen": 100050,
+              "catchRate": 0.42857142857142855
             }
           },
           "byBetType": {
             "win": {
-              "n": 38,
+              "n": 39,
               "picked": 20,
-              "payoutYen": 162280,
-              "catchRate": 0.5263157894736842
+              "payoutYen": 166960,
+              "catchRate": 0.5128205128205128
             }
           },
           "byOddsBand": {
             "25-49": {
-              "n": 38,
+              "n": 39,
               "picked": 20,
-              "payoutYen": 162280,
-              "catchRate": 0.5263157894736842
+              "payoutYen": 166960,
+              "catchRate": 0.5128205128205128
             }
           },
           "byClass": {
@@ -745,10 +769,10 @@
               "catchRate": 0.7
             },
             "特別他": {
-              "n": 10,
+              "n": 11,
               "picked": 4,
-              "payoutYen": 46270,
-              "catchRate": 0.4
+              "payoutYen": 50950,
+              "catchRate": 0.36363636363636365
             },
             "2勝": {
               "n": 1,
@@ -771,10 +795,10 @@
               "catchRate": 0.5
             },
             "1800-2000": {
-              "n": 10,
+              "n": 11,
               "picked": 5,
-              "payoutYen": 51420,
-              "catchRate": 0.5
+              "payoutYen": 56100,
+              "catchRate": 0.45454545454545453
             },
             "2200+": {
               "n": 1,
@@ -785,10 +809,10 @@
           },
           "byField": {
             "15頭+": {
-              "n": 21,
+              "n": 22,
               "picked": 10,
-              "payoutYen": 81280,
-              "catchRate": 0.47619047619047616
+              "payoutYen": 85960,
+              "catchRate": 0.45454545454545453
             },
             "11-14頭": {
               "n": 17,
@@ -805,10 +829,10 @@
               "catchRate": 0.5714285714285714
             },
             "日": {
-              "n": 22,
+              "n": 23,
               "picked": 12,
-              "payoutYen": 96140,
-              "catchRate": 0.5454545454545454
+              "payoutYen": 100820,
+              "catchRate": 0.5217391304347826
             },
             "月": {
               "n": 2,
@@ -825,10 +849,10 @@
               "catchRate": 0.5789473684210527
             },
             "曇": {
-              "n": 11,
+              "n": 12,
               "picked": 8,
-              "payoutYen": 42440,
-              "catchRate": 0.7272727272727273
+              "payoutYen": 47120,
+              "catchRate": 0.6666666666666666
             },
             "小雨": {
               "n": 1,
@@ -851,9 +875,9 @@
           },
           "byLabel": {
             "未捕捉": {
-              "n": 18,
+              "n": 19,
               "picked": 0,
-              "payoutYen": 71360,
+              "payoutYen": 76040,
               "catchRate": 0
             },
             "注目穴": {
@@ -1007,6 +1031,12 @@
               "picked": 1,
               "payoutYen": 6880,
               "catchRate": 1
+            },
+            "2026-12-06": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 4680,
+              "catchRate": 0
             }
           }
         },
@@ -1017,20 +1047,20 @@
             "oddsMax": 80,
             "scoreMin": 65
           },
-          "n": 3,
+          "n": 5,
           "picked": 3,
-          "missed": 0,
-          "catchRate": 1,
-          "payoutYen": 5620,
+          "missed": 2,
+          "catchRate": 0.6,
+          "payoutYen": 11560,
           "coverage": {
-            "payouts": 2950,
-            "onBoard": 2950,
-            "gated": 3,
-            "knownGated": 3,
+            "payouts": 3273,
+            "onBoard": 3273,
+            "gated": 5,
+            "knownGated": 5,
             "picked": 3,
             "boardRate": 1,
-            "gateRate": 0.001016949152542373,
-            "catchRate": 1
+            "gateRate": 0.0015276504735716467,
+            "catchRate": 0.6
           },
           "byVenue": {
             "中京": {
@@ -1044,30 +1074,48 @@
               "picked": 1,
               "payoutYen": 470,
               "catchRate": 1
+            },
+            "阪神": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 2460,
+              "catchRate": 0
+            },
+            "中山": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 3480,
+              "catchRate": 0
             }
           },
           "byTrack": {
             "ダート": {
-              "n": 3,
+              "n": 4,
               "picked": 3,
-              "payoutYen": 5620,
-              "catchRate": 1
+              "payoutYen": 9100,
+              "catchRate": 0.75
+            },
+            "芝": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 2460,
+              "catchRate": 0
             }
           },
           "byBetType": {
             "place": {
-              "n": 3,
+              "n": 5,
               "picked": 3,
-              "payoutYen": 5620,
-              "catchRate": 1
+              "payoutYen": 11560,
+              "catchRate": 0.6
             }
           },
           "byOddsBand": {
             "25-49": {
-              "n": 3,
+              "n": 5,
               "picked": 3,
-              "payoutYen": 5620,
-              "catchRate": 1
+              "payoutYen": 11560,
+              "catchRate": 0.6
             }
           },
           "byClass": {
@@ -1078,10 +1126,16 @@
               "catchRate": 1
             },
             "1勝": {
-              "n": 1,
+              "n": 2,
               "picked": 1,
-              "payoutYen": 2170,
-              "catchRate": 1
+              "payoutYen": 5650,
+              "catchRate": 0.5
+            },
+            "新馬": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 2460,
+              "catchRate": 0
             }
           },
           "byDistance": {
@@ -1092,52 +1146,64 @@
               "catchRate": 1
             },
             "1400-1600": {
-              "n": 2,
+              "n": 3,
               "picked": 2,
-              "payoutYen": 2640,
-              "catchRate": 1
+              "payoutYen": 5100,
+              "catchRate": 0.6666666666666666
+            },
+            "2200+": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 3480,
+              "catchRate": 0
             }
           },
           "byField": {
             "15頭+": {
-              "n": 2,
+              "n": 3,
               "picked": 2,
-              "payoutYen": 5150,
-              "catchRate": 1
+              "payoutYen": 7610,
+              "catchRate": 0.6666666666666666
             },
             "11-14頭": {
-              "n": 1,
+              "n": 2,
               "picked": 1,
-              "payoutYen": 470,
-              "catchRate": 1
+              "payoutYen": 3950,
+              "catchRate": 0.5
             }
           },
           "byWeekday": {
             "土": {
-              "n": 2,
+              "n": 3,
               "picked": 2,
-              "payoutYen": 5150,
-              "catchRate": 1
+              "payoutYen": 7610,
+              "catchRate": 0.6666666666666666
             },
             "日": {
-              "n": 1,
+              "n": 2,
               "picked": 1,
-              "payoutYen": 470,
-              "catchRate": 1
+              "payoutYen": 3950,
+              "catchRate": 0.5
             }
           },
           "byWeather": {
             "晴": {
-              "n": 2,
+              "n": 3,
               "picked": 2,
-              "payoutYen": 5150,
-              "catchRate": 1
+              "payoutYen": 7610,
+              "catchRate": 0.6666666666666666
             },
             "—": {
               "n": 1,
               "picked": 1,
               "payoutYen": 470,
               "catchRate": 1
+            },
+            "曇": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 3480,
+              "catchRate": 0
             }
           },
           "byLabel": {
@@ -1152,6 +1218,12 @@
               "picked": 1,
               "payoutYen": 470,
               "catchRate": 1
+            },
+            "未捕捉": {
+              "n": 2,
+              "picked": 0,
+              "payoutYen": 5940,
+              "catchRate": 0
             }
           },
           "byDay": {
@@ -1166,6 +1238,18 @@
               "picked": 1,
               "payoutYen": 470,
               "catchRate": 1
+            },
+            "2026-12-12": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 2460,
+              "catchRate": 0
+            },
+            "2026-12-13": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 3480,
+              "catchRate": 0
             }
           }
         },
@@ -1176,27 +1260,27 @@
             "oddsMax": 80,
             "scoreMin": 65
           },
-          "n": 199,
+          "n": 216,
           "picked": 26,
-          "missed": 173,
-          "catchRate": 0.1306532663316583,
-          "payoutYen": 1057770,
+          "missed": 190,
+          "catchRate": 0.12037037037037036,
+          "payoutYen": 1124310,
           "coverage": {
-            "payouts": 912,
-            "onBoard": 633,
-            "gated": 199,
-            "knownGated": 199,
+            "payouts": 1015,
+            "onBoard": 695,
+            "gated": 216,
+            "knownGated": 216,
             "picked": 26,
-            "boardRate": 0.694078947368421,
-            "gateRate": 0.31437598736176936,
-            "catchRate": 0.1306532663316583
+            "boardRate": 0.6847290640394089,
+            "gateRate": 0.3107913669064748,
+            "catchRate": 0.12037037037037036
           },
           "byVenue": {
             "中京": {
-              "n": 33,
+              "n": 41,
               "picked": 6,
-              "payoutYen": 170210,
-              "catchRate": 0.18181818181818182
+              "payoutYen": 203250,
+              "catchRate": 0.14634146341463414
             },
             "新潟": {
               "n": 41,
@@ -1211,16 +1295,16 @@
               "catchRate": 0.15384615384615385
             },
             "阪神": {
-              "n": 18,
+              "n": 22,
               "picked": 3,
-              "payoutYen": 82880,
-              "catchRate": 0.16666666666666666
+              "payoutYen": 95910,
+              "catchRate": 0.13636363636363635
             },
             "中山": {
-              "n": 18,
+              "n": 23,
               "picked": 4,
-              "payoutYen": 104230,
-              "catchRate": 0.2222222222222222
+              "payoutYen": 124700,
+              "catchRate": 0.17391304347826086
             },
             "京都": {
               "n": 22,
@@ -1243,32 +1327,32 @@
           },
           "byTrack": {
             "ダート": {
-              "n": 87,
+              "n": 94,
               "picked": 9,
-              "payoutYen": 412530,
-              "catchRate": 0.10344827586206896
+              "payoutYen": 445180,
+              "catchRate": 0.09574468085106383
             },
             "芝": {
-              "n": 112,
+              "n": 122,
               "picked": 17,
-              "payoutYen": 645240,
-              "catchRate": 0.15178571428571427
+              "payoutYen": 679130,
+              "catchRate": 0.13934426229508196
             }
           },
           "byBetType": {
             "bracket_quinella": {
-              "n": 199,
+              "n": 216,
               "picked": 26,
-              "payoutYen": 1057770,
-              "catchRate": 0.1306532663316583
+              "payoutYen": 1124310,
+              "catchRate": 0.12037037037037036
             }
           },
           "byOddsBand": {
             "50-79": {
-              "n": 48,
+              "n": 53,
               "picked": 9,
-              "payoutYen": 378800,
-              "catchRate": 0.1875
+              "payoutYen": 408650,
+              "catchRate": 0.16981132075471697
             },
             "80+": {
               "n": 5,
@@ -1277,24 +1361,24 @@
               "catchRate": 0
             },
             "25-49": {
-              "n": 146,
+              "n": 158,
               "picked": 17,
-              "payoutYen": 543730,
-              "catchRate": 0.11643835616438356
+              "payoutYen": 580420,
+              "catchRate": 0.10759493670886076
             }
           },
           "byClass": {
             "1勝": {
-              "n": 55,
+              "n": 59,
               "picked": 7,
-              "payoutYen": 258480,
-              "catchRate": 0.12727272727272726
+              "payoutYen": 272450,
+              "catchRate": 0.11864406779661017
             },
             "未勝利": {
-              "n": 54,
+              "n": 59,
               "picked": 3,
-              "payoutYen": 341410,
-              "catchRate": 0.05555555555555555
+              "payoutYen": 362090,
+              "catchRate": 0.05084745762711865
             },
             "新馬": {
               "n": 21,
@@ -1303,10 +1387,10 @@
               "catchRate": 0.19047619047619047
             },
             "特別他": {
-              "n": 58,
+              "n": 63,
               "picked": 10,
-              "payoutYen": 312240,
-              "catchRate": 0.1724137931034483
+              "payoutYen": 332940,
+              "catchRate": 0.15873015873015872
             },
             "障害": {
               "n": 5,
@@ -1315,50 +1399,50 @@
               "catchRate": 0.4
             },
             "2勝": {
-              "n": 6,
+              "n": 9,
               "picked": 0,
-              "payoutYen": 22710,
+              "payoutYen": 33900,
               "catchRate": 0
             }
           },
           "byDistance": {
             "1400-1600": {
-              "n": 66,
+              "n": 71,
               "picked": 7,
-              "payoutYen": 304140,
-              "catchRate": 0.10606060606060606
+              "payoutYen": 318630,
+              "catchRate": 0.09859154929577464
             },
             "〜1200": {
-              "n": 48,
+              "n": 54,
               "picked": 6,
-              "payoutYen": 236380,
-              "catchRate": 0.125
+              "payoutYen": 259740,
+              "catchRate": 0.1111111111111111
             },
             "1800-2000": {
-              "n": 71,
+              "n": 76,
               "picked": 8,
-              "payoutYen": 453650,
-              "catchRate": 0.11267605633802817
+              "payoutYen": 479750,
+              "catchRate": 0.10526315789473684
             },
             "2200+": {
-              "n": 14,
+              "n": 15,
               "picked": 5,
-              "payoutYen": 63600,
-              "catchRate": 0.35714285714285715
+              "payoutYen": 66190,
+              "catchRate": 0.3333333333333333
             }
           },
           "byField": {
             "15頭+": {
-              "n": 96,
+              "n": 109,
               "picked": 4,
-              "payoutYen": 544420,
-              "catchRate": 0.041666666666666664
+              "payoutYen": 593220,
+              "catchRate": 0.03669724770642202
             },
             "11-14頭": {
-              "n": 82,
+              "n": 86,
               "picked": 16,
-              "payoutYen": 400500,
-              "catchRate": 0.1951219512195122
+              "payoutYen": 418240,
+              "catchRate": 0.18604651162790697
             },
             "〜10頭": {
               "n": 21,
@@ -1369,16 +1453,16 @@
           },
           "byWeekday": {
             "土": {
-              "n": 104,
+              "n": 110,
               "picked": 19,
-              "payoutYen": 497730,
-              "catchRate": 0.18269230769230768
+              "payoutYen": 529440,
+              "catchRate": 0.17272727272727273
             },
             "日": {
-              "n": 86,
+              "n": 97,
               "picked": 7,
-              "payoutYen": 523440,
-              "catchRate": 0.08139534883720931
+              "payoutYen": 558270,
+              "catchRate": 0.07216494845360824
             },
             "月": {
               "n": 9,
@@ -1389,16 +1473,16 @@
           },
           "byWeather": {
             "晴": {
-              "n": 109,
+              "n": 112,
               "picked": 16,
-              "payoutYen": 554830,
-              "catchRate": 0.14678899082568808
+              "payoutYen": 568600,
+              "catchRate": 0.14285714285714285
             },
             "曇": {
-              "n": 46,
+              "n": 57,
               "picked": 6,
-              "payoutYen": 292270,
-              "catchRate": 0.13043478260869565
+              "payoutYen": 338210,
+              "catchRate": 0.10526315789473684
             },
             "小雨": {
               "n": 10,
@@ -1407,10 +1491,10 @@
               "catchRate": 0.2
             },
             "雨": {
-              "n": 17,
+              "n": 20,
               "picked": 2,
-              "payoutYen": 92540,
-              "catchRate": 0.11764705882352941
+              "payoutYen": 99370,
+              "catchRate": 0.1
             },
             "—": {
               "n": 17,
@@ -1421,9 +1505,9 @@
           },
           "byLabel": {
             "未捕捉": {
-              "n": 173,
+              "n": 190,
               "picked": 0,
-              "payoutYen": 934720,
+              "payoutYen": 1001260,
               "catchRate": 0
             },
             "抑え候補": {
@@ -1631,6 +1715,24 @@
               "picked": 3,
               "payoutYen": 41710,
               "catchRate": 0.2727272727272727
+            },
+            "2026-12-06": {
+              "n": 7,
+              "picked": 0,
+              "payoutYen": 18350,
+              "catchRate": 0
+            },
+            "2026-12-12": {
+              "n": 6,
+              "picked": 0,
+              "payoutYen": 31710,
+              "catchRate": 0
+            },
+            "2026-12-13": {
+              "n": 4,
+              "picked": 0,
+              "payoutYen": 16480,
+              "catchRate": 0
             }
           }
         },
@@ -1675,27 +1777,27 @@
             "oddsMax": 80,
             "scoreMin": 65
           },
-          "n": 54,
-          "picked": 9,
-          "missed": 45,
-          "catchRate": 0.16666666666666666,
-          "payoutYen": 589230,
+          "n": 62,
+          "picked": 11,
+          "missed": 51,
+          "catchRate": 0.1774193548387097,
+          "payoutYen": 634580,
           "coverage": {
-            "payouts": 994,
-            "onBoard": 156,
-            "gated": 54,
-            "knownGated": 54,
-            "picked": 9,
-            "boardRate": 0.15694164989939638,
-            "gateRate": 0.34615384615384615,
-            "catchRate": 0.16666666666666666
+            "payouts": 1102,
+            "onBoard": 178,
+            "gated": 62,
+            "knownGated": 62,
+            "picked": 11,
+            "boardRate": 0.16152450090744103,
+            "gateRate": 0.34831460674157305,
+            "catchRate": 0.1774193548387097
           },
           "byVenue": {
             "中京": {
-              "n": 13,
-              "picked": 0,
-              "payoutYen": 90280,
-              "catchRate": 0
+              "n": 17,
+              "picked": 1,
+              "payoutYen": 115210,
+              "catchRate": 0.058823529411764705
             },
             "新潟": {
               "n": 5,
@@ -1710,16 +1812,16 @@
               "catchRate": 0
             },
             "阪神": {
-              "n": 9,
-              "picked": 2,
-              "payoutYen": 43750,
-              "catchRate": 0.2222222222222222
+              "n": 11,
+              "picked": 3,
+              "payoutYen": 50380,
+              "catchRate": 0.2727272727272727
             },
             "中山": {
-              "n": 4,
+              "n": 6,
               "picked": 2,
-              "payoutYen": 24050,
-              "catchRate": 0.5
+              "payoutYen": 37840,
+              "catchRate": 0.3333333333333333
             },
             "京都": {
               "n": 7,
@@ -1742,24 +1844,24 @@
           },
           "byTrack": {
             "ダート": {
-              "n": 14,
-              "picked": 1,
-              "payoutYen": 118600,
-              "catchRate": 0.07142857142857142
+              "n": 20,
+              "picked": 2,
+              "payoutYen": 154190,
+              "catchRate": 0.1
             },
             "芝": {
-              "n": 40,
-              "picked": 8,
-              "payoutYen": 470630,
-              "catchRate": 0.2
+              "n": 42,
+              "picked": 9,
+              "payoutYen": 480390,
+              "catchRate": 0.21428571428571427
             }
           },
           "byBetType": {
             "quinella": {
-              "n": 54,
-              "picked": 9,
-              "payoutYen": 589230,
-              "catchRate": 0.16666666666666666
+              "n": 62,
+              "picked": 11,
+              "payoutYen": 634580,
+              "catchRate": 0.1774193548387097
             }
           },
           "byOddsBand": {
@@ -1770,30 +1872,30 @@
               "catchRate": 0
             },
             "25-49": {
-              "n": 27,
-              "picked": 5,
-              "payoutYen": 95640,
-              "catchRate": 0.18518518518518517
+              "n": 29,
+              "picked": 6,
+              "payoutYen": 102270,
+              "catchRate": 0.20689655172413793
             },
             "50-79": {
-              "n": 15,
-              "picked": 4,
-              "payoutYen": 96120,
-              "catchRate": 0.26666666666666666
+              "n": 21,
+              "picked": 5,
+              "payoutYen": 134840,
+              "catchRate": 0.23809523809523808
             }
           },
           "byClass": {
             "1勝": {
-              "n": 11,
-              "picked": 3,
-              "payoutYen": 192210,
-              "catchRate": 0.2727272727272727
+              "n": 13,
+              "picked": 4,
+              "payoutYen": 204010,
+              "catchRate": 0.3076923076923077
             },
             "未勝利": {
-              "n": 14,
-              "picked": 0,
-              "payoutYen": 235870,
-              "catchRate": 0
+              "n": 18,
+              "picked": 1,
+              "payoutYen": 255710,
+              "catchRate": 0.05555555555555555
             },
             "新馬": {
               "n": 6,
@@ -1802,10 +1904,10 @@
               "catchRate": 0.16666666666666666
             },
             "特別他": {
-              "n": 18,
+              "n": 19,
               "picked": 5,
-              "payoutYen": 112070,
-              "catchRate": 0.2777777777777778
+              "payoutYen": 119170,
+              "catchRate": 0.2631578947368421
             },
             "障害": {
               "n": 3,
@@ -1814,9 +1916,9 @@
               "catchRate": 0
             },
             "2勝": {
-              "n": 2,
+              "n": 3,
               "picked": 0,
-              "payoutYen": 6220,
+              "payoutYen": 12830,
               "catchRate": 0
             }
           },
@@ -1828,16 +1930,16 @@
               "catchRate": 0.07142857142857142
             },
             "〜1200": {
-              "n": 4,
+              "n": 7,
               "picked": 2,
-              "payoutYen": 58750,
-              "catchRate": 0.5
+              "payoutYen": 78920,
+              "catchRate": 0.2857142857142857
             },
             "1800-2000": {
-              "n": 30,
-              "picked": 5,
-              "payoutYen": 325950,
-              "catchRate": 0.16666666666666666
+              "n": 35,
+              "picked": 7,
+              "payoutYen": 351130,
+              "catchRate": 0.2
             },
             "2200+": {
               "n": 6,
@@ -1848,9 +1950,9 @@
           },
           "byField": {
             "15頭+": {
-              "n": 4,
+              "n": 5,
               "picked": 0,
-              "payoutYen": 242700,
+              "payoutYen": 249880,
               "catchRate": 0
             },
             "〜10頭": {
@@ -1860,24 +1962,24 @@
               "catchRate": 0.14285714285714285
             },
             "11-14頭": {
-              "n": 15,
-              "picked": 4,
-              "payoutYen": 110220,
-              "catchRate": 0.26666666666666666
+              "n": 22,
+              "picked": 6,
+              "payoutYen": 148390,
+              "catchRate": 0.2727272727272727
             }
           },
           "byWeekday": {
             "土": {
-              "n": 26,
+              "n": 29,
               "picked": 5,
-              "payoutYen": 306380,
-              "catchRate": 0.19230769230769232
+              "payoutYen": 324140,
+              "catchRate": 0.1724137931034483
             },
             "日": {
-              "n": 25,
-              "picked": 3,
-              "payoutYen": 267570,
-              "catchRate": 0.12
+              "n": 30,
+              "picked": 5,
+              "payoutYen": 295160,
+              "catchRate": 0.16666666666666666
             },
             "月": {
               "n": 3,
@@ -1888,15 +1990,15 @@
           },
           "byWeather": {
             "晴": {
-              "n": 35,
+              "n": 36,
               "picked": 4,
-              "payoutYen": 297890,
-              "catchRate": 0.11428571428571428
+              "payoutYen": 301860,
+              "catchRate": 0.1111111111111111
             },
             "曇": {
-              "n": 10,
-              "picked": 2,
-              "payoutYen": 250330,
+              "n": 15,
+              "picked": 3,
+              "payoutYen": 279770,
               "catchRate": 0.2
             },
             "小雨": {
@@ -1906,9 +2008,9 @@
               "catchRate": 0
             },
             "雨": {
-              "n": 2,
-              "picked": 1,
-              "payoutYen": 13880,
+              "n": 4,
+              "picked": 2,
+              "payoutYen": 25820,
               "catchRate": 0.5
             },
             "—": {
@@ -1920,15 +2022,15 @@
           },
           "byLabel": {
             "未捕捉": {
-              "n": 45,
+              "n": 51,
               "picked": 0,
-              "payoutYen": 550680,
+              "payoutYen": 587460,
               "catchRate": 0
             },
             "注目穴": {
-              "n": 9,
-              "picked": 9,
-              "payoutYen": 38550,
+              "n": 11,
+              "picked": 11,
+              "payoutYen": 47120,
               "catchRate": 1
             }
           },
@@ -2088,6 +2190,24 @@
               "picked": 1,
               "payoutYen": 9550,
               "catchRate": 0.5
+            },
+            "2026-12-06": {
+              "n": 2,
+              "picked": 1,
+              "payoutYen": 11940,
+              "catchRate": 0.5
+            },
+            "2026-12-12": {
+              "n": 3,
+              "picked": 0,
+              "payoutYen": 17760,
+              "catchRate": 0
+            },
+            "2026-12-13": {
+              "n": 3,
+              "picked": 1,
+              "payoutYen": 15650,
+              "catchRate": 0.3333333333333333
             }
           }
         },
@@ -2098,20 +2218,20 @@
             "oddsMax": 80,
             "scoreMin": 65
           },
-          "n": 76,
-          "picked": 21,
-          "missed": 55,
-          "catchRate": 0.27631578947368424,
-          "payoutYen": 329140,
+          "n": 83,
+          "picked": 23,
+          "missed": 60,
+          "catchRate": 0.27710843373493976,
+          "payoutYen": 355640,
           "coverage": {
-            "payouts": 2988,
-            "onBoard": 335,
-            "gated": 76,
-            "knownGated": 76,
-            "picked": 21,
-            "boardRate": 0.11211512717536815,
-            "gateRate": 0.22686567164179106,
-            "catchRate": 0.27631578947368424
+            "payouts": 3314,
+            "onBoard": 379,
+            "gated": 83,
+            "knownGated": 83,
+            "picked": 23,
+            "boardRate": 0.11436330718165359,
+            "gateRate": 0.21899736147757257,
+            "catchRate": 0.27710843373493976
           },
           "byVenue": {
             "新潟": {
@@ -2127,22 +2247,22 @@
               "catchRate": 0.2962962962962963
             },
             "中京": {
-              "n": 10,
-              "picked": 4,
-              "payoutYen": 54930,
-              "catchRate": 0.4
+              "n": 15,
+              "picked": 5,
+              "payoutYen": 74530,
+              "catchRate": 0.3333333333333333
             },
             "阪神": {
-              "n": 10,
-              "picked": 1,
-              "payoutYen": 40090,
-              "catchRate": 0.1
+              "n": 11,
+              "picked": 2,
+              "payoutYen": 44040,
+              "catchRate": 0.18181818181818182
             },
             "中山": {
-              "n": 3,
+              "n": 4,
               "picked": 2,
-              "payoutYen": 15250,
-              "catchRate": 0.6666666666666666
+              "payoutYen": 18200,
+              "catchRate": 0.5
             },
             "京都": {
               "n": 8,
@@ -2159,32 +2279,32 @@
           },
           "byTrack": {
             "芝": {
-              "n": 45,
-              "picked": 12,
-              "payoutYen": 209520,
-              "catchRate": 0.26666666666666666
+              "n": 46,
+              "picked": 13,
+              "payoutYen": 213460,
+              "catchRate": 0.2826086956521739
             },
             "ダート": {
-              "n": 31,
-              "picked": 9,
-              "payoutYen": 119620,
-              "catchRate": 0.2903225806451613
+              "n": 37,
+              "picked": 10,
+              "payoutYen": 142180,
+              "catchRate": 0.2702702702702703
             }
           },
           "byBetType": {
             "wide": {
-              "n": 76,
-              "picked": 21,
-              "payoutYen": 329140,
-              "catchRate": 0.27631578947368424
+              "n": 83,
+              "picked": 23,
+              "payoutYen": 355640,
+              "catchRate": 0.27710843373493976
             }
           },
           "byOddsBand": {
             "25-49": {
-              "n": 76,
-              "picked": 21,
-              "payoutYen": 329140,
-              "catchRate": 0.27631578947368424
+              "n": 83,
+              "picked": 23,
+              "payoutYen": 355640,
+              "catchRate": 0.27710843373493976
             }
           },
           "byClass": {
@@ -2207,22 +2327,22 @@
               "catchRate": 0.17647058823529413
             },
             "1勝": {
-              "n": 22,
+              "n": 25,
               "picked": 7,
-              "payoutYen": 98950,
-              "catchRate": 0.3181818181818182
+              "payoutYen": 111140,
+              "catchRate": 0.28
             },
             "2勝": {
-              "n": 1,
+              "n": 2,
               "picked": 0,
-              "payoutYen": 4670,
+              "payoutYen": 7620,
               "catchRate": 0
             },
             "新馬": {
-              "n": 7,
-              "picked": 2,
-              "payoutYen": 34050,
-              "catchRate": 0.2857142857142857
+              "n": 10,
+              "picked": 4,
+              "payoutYen": 45410,
+              "catchRate": 0.4
             }
           },
           "byDistance": {
@@ -2233,50 +2353,50 @@
               "catchRate": 0.18181818181818182
             },
             "〜1200": {
-              "n": 18,
+              "n": 19,
               "picked": 5,
-              "payoutYen": 75530,
-              "catchRate": 0.2777777777777778
+              "payoutYen": 80230,
+              "catchRate": 0.2631578947368421
             },
             "1400-1600": {
-              "n": 21,
-              "picked": 6,
-              "payoutYen": 83940,
-              "catchRate": 0.2857142857142857
+              "n": 22,
+              "picked": 7,
+              "payoutYen": 87890,
+              "catchRate": 0.3181818181818182
             },
             "1800-2000": {
-              "n": 26,
-              "picked": 8,
-              "payoutYen": 121810,
-              "catchRate": 0.3076923076923077
+              "n": 31,
+              "picked": 9,
+              "payoutYen": 139660,
+              "catchRate": 0.2903225806451613
             }
           },
           "byField": {
             "〜10頭": {
-              "n": 9,
-              "picked": 0,
-              "payoutYen": 38250,
-              "catchRate": 0
+              "n": 11,
+              "picked": 1,
+              "payoutYen": 45670,
+              "catchRate": 0.09090909090909091
             },
             "11-14頭": {
-              "n": 67,
-              "picked": 21,
-              "payoutYen": 290890,
-              "catchRate": 0.31343283582089554
+              "n": 72,
+              "picked": 22,
+              "payoutYen": 309970,
+              "catchRate": 0.3055555555555556
             }
           },
           "byWeekday": {
             "土": {
-              "n": 38,
-              "picked": 12,
-              "payoutYen": 171020,
-              "catchRate": 0.3157894736842105
+              "n": 43,
+              "picked": 14,
+              "payoutYen": 189350,
+              "catchRate": 0.32558139534883723
             },
             "日": {
-              "n": 36,
+              "n": 38,
               "picked": 8,
-              "payoutYen": 154960,
-              "catchRate": 0.2222222222222222
+              "payoutYen": 163130,
+              "catchRate": 0.21052631578947367
             },
             "月": {
               "n": 2,
@@ -2287,16 +2407,16 @@
           },
           "byWeather": {
             "曇": {
-              "n": 22,
+              "n": 24,
               "picked": 4,
-              "payoutYen": 91010,
-              "catchRate": 0.18181818181818182
+              "payoutYen": 97430,
+              "catchRate": 0.16666666666666666
             },
             "晴": {
-              "n": 37,
-              "picked": 11,
-              "payoutYen": 152850,
-              "catchRate": 0.2972972972972973
+              "n": 41,
+              "picked": 13,
+              "payoutYen": 168230,
+              "catchRate": 0.3170731707317073
             },
             "小雨": {
               "n": 8,
@@ -2305,10 +2425,10 @@
               "catchRate": 0.375
             },
             "雨": {
-              "n": 6,
+              "n": 7,
               "picked": 2,
-              "payoutYen": 28950,
-              "catchRate": 0.3333333333333333
+              "payoutYen": 33650,
+              "catchRate": 0.2857142857142857
             },
             "—": {
               "n": 3,
@@ -2319,9 +2439,9 @@
           },
           "byLabel": {
             "未捕捉": {
-              "n": 55,
+              "n": 60,
               "picked": 0,
-              "payoutYen": 235480,
+              "payoutYen": 254090,
               "catchRate": 0
             },
             "抑え候補": {
@@ -2331,9 +2451,9 @@
               "catchRate": 1
             },
             "注目穴": {
-              "n": 16,
-              "picked": 16,
-              "payoutYen": 75760,
+              "n": 18,
+              "picked": 18,
+              "payoutYen": 83650,
               "catchRate": 1
             }
           },
@@ -2493,6 +2613,24 @@
               "picked": 1,
               "payoutYen": 13290,
               "catchRate": 0.3333333333333333
+            },
+            "2026-12-06": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 4700,
+              "catchRate": 0
+            },
+            "2026-12-12": {
+              "n": 5,
+              "picked": 2,
+              "payoutYen": 18330,
+              "catchRate": 0.4
+            },
+            "2026-12-13": {
+              "n": 1,
+              "picked": 0,
+              "payoutYen": 3470,
+              "catchRate": 0
             }
           }
         },
@@ -2509,13 +2647,13 @@
           "catchRate": 0.045454545454545456,
           "payoutYen": 564130,
           "coverage": {
-            "payouts": 994,
-            "onBoard": 70,
+            "payouts": 1102,
+            "onBoard": 79,
             "gated": 22,
             "knownGated": 22,
             "picked": 1,
-            "boardRate": 0.07042253521126761,
-            "gateRate": 0.3142857142857143,
+            "boardRate": 0.07168784029038112,
+            "gateRate": 0.27848101265822783,
             "catchRate": 0.045454545454545456
           },
           "byVenue": {
@@ -2802,20 +2940,20 @@
         "oddsMax": null,
         "scoreMin": 60
       },
-      "n": 175,
-      "picked": 13,
-      "missed": 80,
-      "catchRate": 0.13978494623655913,
-      "payoutYen": 3410900,
+      "n": 195,
+      "picked": 16,
+      "missed": 97,
+      "catchRate": 0.1415929203539823,
+      "payoutYen": 3807800,
       "coverage": {
-        "payouts": 994,
-        "onBoard": 232,
-        "gated": 175,
-        "knownGated": 93,
-        "picked": 13,
-        "boardRate": 0.23340040241448692,
-        "gateRate": 0.7543103448275862,
-        "catchRate": 0.13978494623655913
+        "payouts": 1102,
+        "onBoard": 261,
+        "gated": 195,
+        "knownGated": 113,
+        "picked": 16,
+        "boardRate": 0.23684210526315788,
+        "gateRate": 0.7471264367816092,
+        "catchRate": 0.1415929203539823
       },
       "byVenue": {
         "札幌": {
@@ -2831,22 +2969,22 @@
           "catchRate": 0
         },
         "中京": {
-          "n": 22,
-          "picked": 2,
-          "payoutYen": 459330,
-          "catchRate": 0.125
+          "n": 32,
+          "picked": 3,
+          "payoutYen": 658180,
+          "catchRate": 0.11538461538461539
         },
         "阪神": {
-          "n": 22,
-          "picked": 5,
-          "payoutYen": 414080,
-          "catchRate": 0.3125
+          "n": 24,
+          "picked": 6,
+          "payoutYen": 444640,
+          "catchRate": 0.3333333333333333
         },
         "中山": {
-          "n": 24,
-          "picked": 2,
-          "payoutYen": 432850,
-          "catchRate": 0.18181818181818182
+          "n": 32,
+          "picked": 3,
+          "payoutYen": 600340,
+          "catchRate": 0.15789473684210525
         },
         "京都": {
           "n": 15,
@@ -2869,32 +3007,32 @@
       },
       "byTrack": {
         "芝": {
-          "n": 99,
-          "picked": 8,
-          "payoutYen": 1966080,
-          "catchRate": 0.1568627450980392
+          "n": 110,
+          "picked": 10,
+          "payoutYen": 2192620,
+          "catchRate": 0.16129032258064516
         },
         "ダート": {
-          "n": 76,
-          "picked": 5,
-          "payoutYen": 1444820,
-          "catchRate": 0.11904761904761904
+          "n": 85,
+          "picked": 6,
+          "payoutYen": 1615180,
+          "catchRate": 0.11764705882352941
         }
       },
       "byBetType": {
         "trio": {
-          "n": 175,
-          "picked": 13,
-          "payoutYen": 3410900,
-          "catchRate": 0.13978494623655913
+          "n": 195,
+          "picked": 16,
+          "payoutYen": 3807800,
+          "catchRate": 0.1415929203539823
         }
       },
       "byOddsBand": {
         "100-149": {
-          "n": 69,
-          "picked": 1,
-          "payoutYen": 786350,
-          "catchRate": 0.027777777777777776
+          "n": 76,
+          "picked": 2,
+          "payoutYen": 870110,
+          "catchRate": 0.046511627906976744
         },
         "500+": {
           "n": 5,
@@ -2903,42 +3041,42 @@
           "catchRate": null
         },
         "150-299": {
-          "n": 72,
-          "picked": 9,
-          "payoutYen": 1394490,
-          "catchRate": 0.225
+          "n": 82,
+          "picked": 11,
+          "payoutYen": 1594630,
+          "catchRate": 0.22
         },
         "300-499": {
-          "n": 29,
+          "n": 32,
           "picked": 3,
-          "payoutYen": 840390,
-          "catchRate": 0.17647058823529413
+          "payoutYen": 953390,
+          "catchRate": 0.15
         }
       },
       "byClass": {
         "未勝利": {
-          "n": 48,
-          "picked": 6,
-          "payoutYen": 1192090,
-          "catchRate": 0.21428571428571427
+          "n": 53,
+          "picked": 7,
+          "payoutYen": 1289520,
+          "catchRate": 0.21212121212121213
         },
         "特別他": {
-          "n": 45,
+          "n": 50,
           "picked": 4,
-          "payoutYen": 820760,
-          "catchRate": 0.19047619047619047
+          "payoutYen": 911070,
+          "catchRate": 0.15384615384615385
         },
         "新馬": {
-          "n": 25,
-          "picked": 1,
-          "payoutYen": 453560,
-          "catchRate": 0.08333333333333333
+          "n": 29,
+          "picked": 2,
+          "payoutYen": 546550,
+          "catchRate": 0.125
         },
         "1勝": {
-          "n": 50,
-          "picked": 2,
-          "payoutYen": 771550,
-          "catchRate": 0.06896551724137931
+          "n": 56,
+          "picked": 3,
+          "payoutYen": 887720,
+          "catchRate": 0.08571428571428572
         },
         "障害": {
           "n": 2,
@@ -2955,62 +3093,62 @@
       },
       "byDistance": {
         "〜1200": {
-          "n": 42,
-          "picked": 3,
-          "payoutYen": 880000,
-          "catchRate": 0.13043478260869565
+          "n": 48,
+          "picked": 4,
+          "payoutYen": 1003710,
+          "catchRate": 0.13793103448275862
         },
         "1400-1600": {
-          "n": 68,
+          "n": 73,
           "picked": 3,
-          "payoutYen": 1274940,
-          "catchRate": 0.08333333333333333
+          "payoutYen": 1363140,
+          "catchRate": 0.07317073170731707
         },
         "1800-2000": {
-          "n": 49,
-          "picked": 3,
-          "payoutYen": 942590,
-          "catchRate": 0.13043478260869565
+          "n": 57,
+          "picked": 5,
+          "payoutYen": 1097680,
+          "catchRate": 0.16129032258064516
         },
         "2200+": {
-          "n": 16,
+          "n": 17,
           "picked": 4,
-          "payoutYen": 313370,
-          "catchRate": 0.36363636363636365
+          "payoutYen": 343270,
+          "catchRate": 0.3333333333333333
         }
       },
       "byField": {
         "〜10頭": {
-          "n": 12,
+          "n": 13,
           "picked": 0,
-          "payoutYen": 180120,
+          "payoutYen": 202750,
           "catchRate": 0
         },
         "15頭+": {
-          "n": 92,
+          "n": 106,
           "picked": 5,
-          "payoutYen": 1896290,
-          "catchRate": 0.10869565217391304
+          "payoutYen": 2175680,
+          "catchRate": 0.08333333333333333
         },
         "11-14頭": {
-          "n": 71,
-          "picked": 8,
-          "payoutYen": 1334490,
-          "catchRate": 0.1951219512195122
+          "n": 76,
+          "picked": 11,
+          "payoutYen": 1429370,
+          "catchRate": 0.2391304347826087
         }
       },
       "byWeekday": {
         "土": {
-          "n": 86,
-          "picked": 3,
-          "payoutYen": 1652480,
-          "catchRate": 0.09090909090909091
+          "n": 93,
+          "picked": 4,
+          "payoutYen": 1751430,
+          "catchRate": 0.1
         },
         "日": {
-          "n": 73,
-          "picked": 7,
-          "payoutYen": 1549190,
-          "catchRate": 0.1346153846153846
+          "n": 86,
+          "picked": 9,
+          "payoutYen": 1847140,
+          "catchRate": 0.13846153846153847
         },
         "月": {
           "n": 16,
@@ -3021,22 +3159,22 @@
       },
       "byWeather": {
         "曇": {
-          "n": 39,
-          "picked": 6,
-          "payoutYen": 982210,
-          "catchRate": 0.2222222222222222
+          "n": 49,
+          "picked": 7,
+          "payoutYen": 1204300,
+          "catchRate": 0.1891891891891892
         },
         "雨": {
-          "n": 21,
-          "picked": 2,
-          "payoutYen": 409280,
+          "n": 26,
+          "picked": 3,
+          "payoutYen": 518090,
           "catchRate": 0.2
         },
         "晴": {
-          "n": 88,
-          "picked": 5,
-          "payoutYen": 1570330,
-          "catchRate": 0.1111111111111111
+          "n": 93,
+          "picked": 6,
+          "payoutYen": 1636330,
+          "catchRate": 0.12
         },
         "小雨": {
           "n": 10,
@@ -3059,9 +3197,9 @@
           "catchRate": null
         },
         "未捕捉": {
-          "n": 80,
+          "n": 97,
           "picked": 0,
-          "payoutYen": 1430310,
+          "payoutYen": 1771670,
           "catchRate": 0
         },
         "研究所注目": {
@@ -3071,9 +3209,15 @@
           "catchRate": 1
         },
         "抑え": {
-          "n": 10,
-          "picked": 10,
-          "payoutYen": 193940,
+          "n": 11,
+          "picked": 11,
+          "payoutYen": 208660,
+          "catchRate": 1
+        },
+        "検討": {
+          "n": 2,
+          "picked": 2,
+          "payoutYen": 40820,
           "catchRate": 1
         }
       },
@@ -3257,6 +3401,24 @@
           "picked": 0,
           "payoutYen": 265890,
           "catchRate": null
+        },
+        "2026-12-06": {
+          "n": 8,
+          "picked": 2,
+          "payoutYen": 163810,
+          "catchRate": 0.25
+        },
+        "2026-12-12": {
+          "n": 7,
+          "picked": 1,
+          "payoutYen": 98950,
+          "catchRate": 0.14285714285714285
+        },
+        "2026-12-13": {
+          "n": 5,
+          "picked": 0,
+          "payoutYen": 134140,
+          "catchRate": 0
         }
       }
     },
@@ -3267,20 +3429,20 @@
         "oddsMax": null,
         "scoreMin": 60
       },
-      "n": 228,
-      "picked": 17,
-      "missed": 111,
-      "catchRate": 0.1328125,
-      "payoutYen": 8902560,
+      "n": 266,
+      "picked": 22,
+      "missed": 144,
+      "catchRate": 0.13253012048192772,
+      "payoutYen": 10442440,
       "coverage": {
-        "payouts": 994,
-        "onBoard": 292,
-        "gated": 228,
-        "knownGated": 128,
-        "picked": 17,
-        "boardRate": 0.2937625754527163,
-        "gateRate": 0.7808219178082192,
-        "catchRate": 0.1328125
+        "payouts": 1102,
+        "onBoard": 337,
+        "gated": 266,
+        "knownGated": 166,
+        "picked": 22,
+        "boardRate": 0.3058076225045372,
+        "gateRate": 0.7893175074183977,
+        "catchRate": 0.13253012048192772
       },
       "byVenue": {
         "新潟": {
@@ -3296,22 +3458,22 @@
           "catchRate": 0.10526315789473684
         },
         "中京": {
-          "n": 26,
-          "picked": 4,
-          "payoutYen": 1124430,
-          "catchRate": 0.17391304347826086
+          "n": 40,
+          "picked": 5,
+          "payoutYen": 1686450,
+          "catchRate": 0.13513513513513514
         },
         "阪神": {
-          "n": 21,
-          "picked": 3,
-          "payoutYen": 770980,
-          "catchRate": 0.23076923076923078
+          "n": 35,
+          "picked": 5,
+          "payoutYen": 1373920,
+          "catchRate": 0.18518518518518517
         },
         "中山": {
-          "n": 27,
-          "picked": 3,
-          "payoutYen": 1045040,
-          "catchRate": 0.1875
+          "n": 37,
+          "picked": 5,
+          "payoutYen": 1419960,
+          "catchRate": 0.19230769230769232
         },
         "京都": {
           "n": 35,
@@ -3334,136 +3496,136 @@
       },
       "byTrack": {
         "芝": {
-          "n": 131,
-          "picked": 11,
-          "payoutYen": 5111480,
-          "catchRate": 0.13580246913580246
+          "n": 148,
+          "picked": 13,
+          "payoutYen": 5829850,
+          "catchRate": 0.1326530612244898
         },
         "ダート": {
-          "n": 97,
-          "picked": 6,
-          "payoutYen": 3791080,
-          "catchRate": 0.1276595744680851
+          "n": 118,
+          "picked": 9,
+          "payoutYen": 4612590,
+          "catchRate": 0.1323529411764706
         }
       },
       "byBetType": {
         "trifecta": {
-          "n": 228,
-          "picked": 17,
-          "payoutYen": 8902560,
-          "catchRate": 0.1328125
+          "n": 266,
+          "picked": 22,
+          "payoutYen": 10442440,
+          "catchRate": 0.13253012048192772
         }
       },
       "byOddsBand": {
         "500-999": {
-          "n": 63,
-          "picked": 3,
-          "payoutYen": 3848960,
-          "catchRate": 0.09375
+          "n": 77,
+          "picked": 4,
+          "payoutYen": 4730960,
+          "catchRate": 0.08695652173913043
         },
         "200-499": {
-          "n": 165,
-          "picked": 14,
-          "payoutYen": 5053600,
-          "catchRate": 0.14583333333333334
+          "n": 189,
+          "picked": 18,
+          "payoutYen": 5711480,
+          "catchRate": 0.15
         }
       },
       "byClass": {
         "特別他": {
-          "n": 66,
-          "picked": 3,
-          "payoutYen": 2726140,
-          "catchRate": 0.08571428571428572
+          "n": 76,
+          "picked": 4,
+          "payoutYen": 3054600,
+          "catchRate": 0.08888888888888889
         },
         "障害": {
-          "n": 10,
+          "n": 11,
           "picked": 1,
-          "payoutYen": 344320,
-          "catchRate": 0.14285714285714285
+          "payoutYen": 409490,
+          "catchRate": 0.125
         },
         "新馬": {
-          "n": 28,
-          "picked": 1,
-          "payoutYen": 1176010,
-          "catchRate": 0.07692307692307693
+          "n": 32,
+          "picked": 2,
+          "payoutYen": 1345680,
+          "catchRate": 0.11764705882352941
         },
         "未勝利": {
-          "n": 50,
-          "picked": 8,
-          "payoutYen": 1975530,
-          "catchRate": 0.25806451612903225
+          "n": 61,
+          "picked": 9,
+          "payoutYen": 2478590,
+          "catchRate": 0.21428571428571427
         },
         "1勝": {
-          "n": 64,
-          "picked": 4,
-          "payoutYen": 2294470,
-          "catchRate": 0.1111111111111111
+          "n": 75,
+          "picked": 6,
+          "payoutYen": 2728390,
+          "catchRate": 0.1276595744680851
         },
         "2勝": {
-          "n": 10,
+          "n": 11,
           "picked": 0,
-          "payoutYen": 386090,
+          "payoutYen": 425690,
           "catchRate": 0
         }
       },
       "byDistance": {
         "1400-1600": {
-          "n": 73,
-          "picked": 6,
-          "payoutYen": 2821430,
-          "catchRate": 0.16666666666666666
+          "n": 83,
+          "picked": 8,
+          "payoutYen": 3189870,
+          "catchRate": 0.17391304347826086
         },
         "2200+": {
-          "n": 26,
+          "n": 29,
           "picked": 3,
-          "payoutYen": 1205570,
-          "catchRate": 0.15
+          "payoutYen": 1382920,
+          "catchRate": 0.13043478260869565
         },
         "1800-2000": {
-          "n": 81,
-          "picked": 5,
-          "payoutYen": 2903750,
-          "catchRate": 0.11627906976744186
+          "n": 96,
+          "picked": 7,
+          "payoutYen": 3478020,
+          "catchRate": 0.1206896551724138
         },
         "〜1200": {
-          "n": 48,
-          "picked": 3,
-          "payoutYen": 1971810,
-          "catchRate": 0.10344827586206896
+          "n": 58,
+          "picked": 4,
+          "payoutYen": 2391630,
+          "catchRate": 0.10256410256410256
         }
       },
       "byField": {
         "15頭+": {
-          "n": 108,
-          "picked": 9,
-          "payoutYen": 4474410,
-          "catchRate": 0.15517241379310345
+          "n": 126,
+          "picked": 12,
+          "payoutYen": 5170280,
+          "catchRate": 0.15789473684210525
         },
         "〜10頭": {
-          "n": 29,
+          "n": 32,
           "picked": 2,
-          "payoutYen": 1109730,
-          "catchRate": 0.16666666666666666
+          "payoutYen": 1278580,
+          "catchRate": 0.13333333333333333
         },
         "11-14頭": {
-          "n": 91,
-          "picked": 6,
-          "payoutYen": 3318420,
-          "catchRate": 0.10344827586206896
+          "n": 108,
+          "picked": 8,
+          "payoutYen": 3993580,
+          "catchRate": 0.10666666666666667
         }
       },
       "byWeekday": {
         "土": {
-          "n": 115,
-          "picked": 5,
-          "payoutYen": 4274750,
-          "catchRate": 0.10204081632653061
+          "n": 131,
+          "picked": 7,
+          "payoutYen": 4995620,
+          "catchRate": 0.1076923076923077
         },
         "日": {
-          "n": 94,
-          "picked": 9,
-          "payoutYen": 4029030,
-          "catchRate": 0.140625
+          "n": 116,
+          "picked": 12,
+          "payoutYen": 4848040,
+          "catchRate": 0.13953488372093023
         },
         "月": {
           "n": 19,
@@ -3474,16 +3636,16 @@
       },
       "byWeather": {
         "曇": {
-          "n": 58,
-          "picked": 8,
-          "payoutYen": 2334890,
-          "catchRate": 0.1951219512195122
+          "n": 81,
+          "picked": 12,
+          "payoutYen": 3183750,
+          "catchRate": 0.1875
         },
         "晴": {
-          "n": 103,
-          "picked": 5,
-          "payoutYen": 4037390,
-          "catchRate": 0.0847457627118644
+          "n": 114,
+          "picked": 6,
+          "payoutYen": 4534170,
+          "catchRate": 0.08571428571428572
         },
         "小雨": {
           "n": 22,
@@ -3492,10 +3654,10 @@
           "catchRate": 0
         },
         "雨": {
-          "n": 27,
+          "n": 31,
           "picked": 3,
-          "payoutYen": 1135700,
-          "catchRate": 0.2
+          "payoutYen": 1329940,
+          "catchRate": 0.15789473684210525
         },
         "—": {
           "n": 18,
@@ -3512,21 +3674,21 @@
           "catchRate": null
         },
         "未捕捉": {
-          "n": 111,
+          "n": 144,
           "picked": 0,
-          "payoutYen": 4361730,
+          "payoutYen": 5728000,
           "catchRate": 0
         },
         "抑え": {
-          "n": 14,
-          "picked": 14,
-          "payoutYen": 498790,
+          "n": 18,
+          "picked": 18,
+          "payoutYen": 633770,
           "catchRate": 1
         },
         "研究所注目": {
-          "n": 3,
-          "picked": 3,
-          "payoutYen": 146380,
+          "n": 4,
+          "picked": 4,
+          "payoutYen": 185010,
           "catchRate": 1
         }
       },
@@ -3710,6 +3872,24 @@
           "picked": 0,
           "payoutYen": 153890,
           "catchRate": null
+        },
+        "2026-12-06": {
+          "n": 11,
+          "picked": 2,
+          "payoutYen": 368710,
+          "catchRate": 0.18181818181818182
+        },
+        "2026-12-12": {
+          "n": 16,
+          "picked": 2,
+          "payoutYen": 720870,
+          "catchRate": 0.125
+        },
+        "2026-12-13": {
+          "n": 11,
+          "picked": 1,
+          "payoutYen": 450300,
+          "catchRate": 0.09090909090909091
         }
       }
     }
