@@ -154,7 +154,14 @@ try {
 }
 
 const ddl = readFileSync(resolve(process.cwd(), "scripts/sql/tfjv-jockey-schema.sql"), "utf8");
-await client.query(ddl);
+try {
+  await client.query(ddl);
+} catch (error) {
+  if (error.code !== "42501") throw error;
+  const ready = await client.query("SELECT to_regclass('public.tfjv_jockeys') AS jockeys");
+  if (!ready.rows[0].jockeys) throw error;
+  console.log("schema already present; skip DDL");
+}
 
 const updates = COLS.filter((c) => c !== "jockey_code")
   .map((c) => `${c} = EXCLUDED.${c}`)

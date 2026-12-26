@@ -15,8 +15,7 @@
  *
  * 週次: 差分または全件 CSV を同じコマンドで再実行（ON CONFLICT 更新）
  */
-import { createReadStream, existsSync, readFileSync } from "node:fs";
-import { createInterface } from "node:readline";
+import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import pg from "pg";
 import {
@@ -29,6 +28,7 @@ import {
   stakesGrade,
   weightCarried,
 } from "./lib/tfjv-csv.mjs";
+import { decodeTfjvText } from "./lib/tfjv-full-csv.mjs";
 
 const { Client } = pg;
 
@@ -285,10 +285,7 @@ async function main() {
     }
   }
 
-  const rl = createInterface({
-    input: createReadStream(csvPath, { encoding: "utf8" }),
-    crlfDelay: Infinity,
-  });
+  const lines = decodeTfjvText(readFileSync(csvPath)).split(/\r?\n/);
 
   let headers = null;
   let rowCount = 0;
@@ -312,7 +309,7 @@ async function main() {
     if (entries.length) await flushEntries(client, entries);
   }
 
-  for await (const line of rl) {
+  for (const line of lines) {
     if (!line) continue;
     if (!headers) {
       headers = parseCsvLine(line);

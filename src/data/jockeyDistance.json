@@ -1,87 +1,96 @@
 {
   "builtFrom": "seiseki-full-ALL25-26.csv",
   "from": "2025-01-05",
-  "to": "2026-11-23",
-  "rides": 87842,
+  "to": "2026-12-20",
+  "rides": 91566,
   "priorStarts": 80,
   "minStarts": 80,
   "mentionPoints": 3,
   "jockeys": {
     "Ｃ．デム": {
-      "starts": 242,
-      "residual": 0.05575,
+      "starts": 285,
+      "residual": 0.03663,
       "bands": {
+        "短": {
+          "starts": 84,
+          "residual": -0.01886
+        },
         "マ": {
-          "starts": 109,
-          "residual": 0.07019
+          "starts": 133,
+          "residual": 0.0619
         }
       }
     },
     "Ｍ．デム": {
-      "starts": 513,
-      "residual": -0.02143,
+      "starts": 553,
+      "residual": -0.01641,
       "bands": {
         "短": {
-          "starts": 179,
-          "residual": -0.04417
+          "starts": 191,
+          "residual": -0.0338
         },
         "マ": {
-          "starts": 222,
-          "residual": 0.0184
+          "starts": 242,
+          "residual": 0.02281
         },
         "中": {
-          "starts": 93,
-          "residual": -0.04397
+          "starts": 98,
+          "residual": -0.04668
         }
       }
     },
     "ウィリア": {
       "starts": 12,
-      "residual": 0.04056,
+      "residual": 0.04067,
       "bands": {}
     },
     "ヴェロン": {
       "starts": 5,
-      "residual": -0.09005,
+      "residual": -0.09021,
       "bands": {}
     },
     "キング": {
-      "starts": 276,
-      "residual": -0.03407,
+      "starts": 294,
+      "residual": -0.04316,
       "bands": {
         "短": {
-          "starts": 82,
-          "residual": -0.03669
+          "starts": 88,
+          "residual": -0.05592
         },
         "マ": {
-          "starts": 139,
-          "residual": -0.01771
+          "starts": 146,
+          "residual": -0.02329
         }
       }
     },
     "コレット": {
       "starts": 97,
-      "residual": 0.03821,
+      "residual": 0.03822,
       "bands": {}
     },
     "ゴンサル": {
       "starts": 150,
-      "residual": 0.01607,
+      "residual": 0.0162,
       "bands": {}
     },
     "ザーラ": {
       "starts": 1,
-      "residual": -0.03156,
+      "residual": -0.03164,
       "bands": {}
     },
     "ジェルー": {
       "starts": 59,
-      "residual": 0.06187,
+      "residual": 0.06176,
       "bands": {}
     },
     "シュタル": {
       "starts": 148,
       "residual": -0.0104,
+      "bands": {}
+    },
+    "スミヨン": {
+      "starts": 3,
+      "residual": 0.47665,
       "bands": {}
     },
     "ディー": {
@@ -90,692 +99,730 @@
       "bands": {
         "短": {
           "starts": 89,
-          "residual": -0.0166
+          "residual": -0.01667
         },
         "マ": {
           "starts": 125,
-          "residual": -0.09955
+          "residual": -0.0996
         }
       }
     },
     "ティータ": {
       "starts": 12,
-      "residual": -0.09469,
+      "residual": -0.0945,
       "bands": {}
     },
     "ドイル": {
       "starts": 24,
-      "residual": 0.0099,
+      "residual": 0.01027,
       "bands": {}
     },
     "トーレス": {
-      "starts": 4,
-      "residual": -0.15947,
+      "starts": 5,
+      "residual": -0.14781,
       "bands": {}
     },
     "ナレドゥ": {
       "starts": 9,
-      "residual": 0.01774,
+      "residual": 0.01752,
       "bands": {}
     },
     "バデル": {
       "starts": 68,
-      "residual": 0.02224,
+      "residual": 0.02229,
       "bands": {}
     },
     "ハマーハ": {
       "starts": 115,
-      "residual": -0.01612,
+      "residual": -0.01601,
       "bands": {}
     },
     "バルザロ": {
-      "starts": 21,
-      "residual": 0.1624,
+      "starts": 30,
+      "residual": 0.10642,
+      "bands": {}
+    },
+    "ビュイッ": {
+      "starts": 8,
+      "residual": 0.16273,
       "bands": {}
     },
     "プーシャ": {
-      "starts": 173,
-      "residual": -0.01179,
+      "starts": 225,
+      "residual": -0.02526,
       "bands": {
         "マ": {
-          "starts": 87,
-          "residual": -0.00114
+          "starts": 115,
+          "residual": -0.02587
         }
       }
     },
     "フーリー": {
       "starts": 7,
-      "residual": -0.17142,
+      "residual": -0.17158,
       "bands": {}
     },
     "ヘルナン": {
       "starts": 9,
-      "residual": 0.07322,
+      "residual": 0.0731,
       "bands": {}
     },
     "マーカン": {
-      "starts": 202,
-      "residual": 0.0193,
+      "starts": 271,
+      "residual": 0.0252,
       "bands": {
         "マ": {
-          "starts": 102,
-          "residual": 0.02897
+          "starts": 137,
+          "residual": 0.02339
         }
       }
     },
     "ミシェル": {
       "starts": 63,
-      "residual": -0.0124,
+      "residual": -0.0125,
+      "bands": {}
+    },
+    "ムーア": {
+      "starts": 23,
+      "residual": -0.02504,
       "bands": {}
     },
     "モレイラ": {
-      "starts": 128,
-      "residual": 0.08603,
+      "starts": 146,
+      "residual": 0.08742,
       "bands": {}
     },
     "リョン": {
       "starts": 3,
-      "residual": 0.15164,
+      "residual": 0.15264,
       "bands": {}
     },
     "ルメート": {
       "starts": 98,
-      "residual": -0.04726,
+      "residual": -0.0472,
       "bands": {}
     },
     "ルメール": {
-      "starts": 1061,
-      "residual": 0.06062,
+      "starts": 1124,
+      "residual": 0.05511,
       "bands": {
         "短": {
-          "starts": 240,
-          "residual": 0.02293
+          "starts": 255,
+          "residual": 0.02968
         },
         "マ": {
-          "starts": 544,
-          "residual": 0.05342
+          "starts": 578,
+          "residual": 0.0436
         },
         "中": {
-          "starts": 199,
-          "residual": 0.10082
+          "starts": 210,
+          "residual": 0.09363
+        },
+        "長": {
+          "starts": 81,
+          "residual": 0.11737
         }
       }
     },
     "レーン": {
       "starts": 291,
-      "residual": 0.02407,
+      "residual": 0.02417,
       "bands": {
         "短": {
           "starts": 83,
-          "residual": -0.00944
+          "residual": -0.00939
         },
         "マ": {
           "starts": 132,
-          "residual": 0.05983
+          "residual": 0.06004
         }
       }
     },
     "ロイド": {
       "starts": 13,
-      "residual": 0.07863,
+      "residual": 0.07887,
       "bands": {}
     },
     "阿部龍": {
       "starts": 2,
-      "residual": -0.07523,
+      "residual": -0.07481,
       "bands": {}
     },
     "安藤洋一": {
       "starts": 9,
-      "residual": -0.04371,
+      "residual": -0.04369,
       "bands": {}
     },
     "伊藤工真": {
-      "starts": 109,
-      "residual": 0.01312,
+      "starts": 116,
+      "residual": 0.00902,
       "bands": {}
     },
     "井上瑛太": {
       "starts": 1,
-      "residual": -0.03085,
+      "residual": -0.03158,
       "bands": {}
     },
     "井上敏樹": {
       "starts": 31,
-      "residual": -0.03165,
+      "residual": -0.03183,
       "bands": {}
     },
     "永井孝典": {
       "starts": 1,
-      "residual": -0.01524,
+      "residual": -0.01569,
       "bands": {}
     },
     "永島まな": {
-      "starts": 770,
-      "residual": -0.02209,
+      "starts": 801,
+      "residual": -0.02374,
       "bands": {
         "短": {
-          "starts": 365,
-          "residual": -0.03012
+          "starts": 381,
+          "residual": -0.03315
         },
         "マ": {
-          "starts": 307,
-          "residual": -0.01336
+          "starts": 317,
+          "residual": -0.01183
         },
         "中": {
-          "starts": 89,
-          "residual": -0.03035
+          "starts": 94,
+          "residual": -0.03641
         }
       }
     },
+    "永野猛蔵": {
+      "starts": 7,
+      "residual": -0.00419,
+      "bands": {}
+    },
     "遠藤汰月": {
-      "starts": 660,
-      "residual": -0.02869,
+      "starts": 693,
+      "residual": -0.02941,
       "bands": {
         "短": {
-          "starts": 296,
-          "residual": -0.03013
+          "starts": 313,
+          "residual": -0.0309
         },
         "マ": {
-          "starts": 286,
-          "residual": -0.03432
+          "starts": 298,
+          "residual": -0.03437
         }
       }
     },
     "塩津璃菜": {
       "starts": 2,
-      "residual": 0.42774,
+      "residual": 0.42752,
       "bands": {}
     },
     "横山典弘": {
-      "starts": 594,
-      "residual": -0.00773,
+      "starts": 617,
+      "residual": -0.00593,
       "bands": {
         "短": {
-          "starts": 179,
-          "residual": -0.01743
+          "starts": 189,
+          "residual": -0.01131
         },
         "マ": {
-          "starts": 293,
-          "residual": -0.00017
+          "starts": 301,
+          "residual": 0.00025
         },
         "中": {
-          "starts": 93,
-          "residual": -0.02356
+          "starts": 97,
+          "residual": -0.02424
         }
       }
     },
     "横山武史": {
-      "starts": 1484,
-      "residual": -0.0138,
+      "starts": 1540,
+      "residual": -0.01549,
       "bands": {
         "短": {
-          "starts": 498,
-          "residual": 0.02405
+          "starts": 521,
+          "residual": 0.01106
         },
         "マ": {
-          "starts": 694,
-          "residual": -0.01614
+          "starts": 720,
+          "residual": -0.01258
         },
         "中": {
-          "starts": 225,
-          "residual": -0.07949
+          "starts": 232,
+          "residual": -0.0741
         }
       }
     },
     "横山琉人": {
-      "starts": 1042,
-      "residual": -0.00819,
+      "starts": 1071,
+      "residual": -0.00762,
       "bands": {
         "短": {
-          "starts": 388,
-          "residual": 0.0128
+          "starts": 401,
+          "residual": 0.01238
         },
         "マ": {
-          "starts": 456,
-          "residual": -0.0231
+          "starts": 471,
+          "residual": -0.02152
         },
         "中": {
-          "starts": 149,
-          "residual": 0.00243
+          "starts": 150,
+          "residual": 0.00222
         }
       }
     },
     "横山和生": {
-      "starts": 1128,
-      "residual": 0.0153,
+      "starts": 1175,
+      "residual": 0.0143,
       "bands": {
         "短": {
-          "starts": 364,
-          "residual": -0.01658
+          "starts": 375,
+          "residual": -0.01292
         },
         "マ": {
-          "starts": 557,
-          "residual": 0.03516
+          "starts": 584,
+          "residual": 0.0321
         },
         "中": {
-          "starts": 147,
-          "residual": 0.02447
+          "starts": 154,
+          "residual": 0.01835
         }
       }
     },
     "岡村健司": {
       "starts": 2,
-      "residual": -0.04697,
+      "residual": -0.04708,
       "bands": {}
     },
     "岡田祥嗣": {
       "starts": 40,
-      "residual": -0.02051,
+      "residual": -0.02054,
       "bands": {}
     },
     "荻野極": {
-      "starts": 1157,
-      "residual": 0.03624,
+      "starts": 1210,
+      "residual": 0.03634,
       "bands": {
         "短": {
-          "starts": 398,
-          "residual": 0.0264
+          "starts": 414,
+          "residual": 0.03062
         },
         "マ": {
-          "starts": 513,
-          "residual": 0.03301
+          "starts": 538,
+          "residual": 0.03026
         },
         "中": {
-          "starts": 186,
-          "residual": 0.06327
+          "starts": 194,
+          "residual": 0.06068
         }
       }
     },
     "荻野琢真": {
-      "starts": 347,
-      "residual": -0.01894,
+      "starts": 365,
+      "residual": -0.01531,
       "bands": {
         "短": {
-          "starts": 160,
-          "residual": 0.0099
+          "starts": 170,
+          "residual": 0.00793
         },
         "マ": {
-          "starts": 131,
-          "residual": -0.01392
+          "starts": 137,
+          "residual": -0.00613
         }
       }
     },
     "下原理": {
       "starts": 3,
-      "residual": 0.17694,
+      "residual": 0.17705,
       "bands": {}
     },
     "加藤祥太": {
-      "starts": 193,
-      "residual": 0.02225,
+      "starts": 203,
+      "residual": 0.01697,
       "bands": {
         "短": {
-          "starts": 89,
-          "residual": 0.02995
+          "starts": 95,
+          "residual": 0.02232
         }
       }
     },
     "加藤聡一": {
       "starts": 4,
-      "residual": -0.03327,
+      "residual": -0.03303,
+      "bands": {}
+    },
+    "加藤雄真": {
+      "starts": 3,
+      "residual": 0.14175,
       "bands": {}
     },
     "河原田菜": {
-      "starts": 685,
-      "residual": -0.0129,
+      "starts": 743,
+      "residual": -0.01514,
       "bands": {
         "短": {
-          "starts": 309,
-          "residual": -0.00014
+          "starts": 339,
+          "residual": -0.00141
         },
         "マ": {
-          "starts": 280,
-          "residual": -0.03145
+          "starts": 298,
+          "residual": -0.03719
         },
         "中": {
-          "starts": 82,
-          "residual": 0.01834
+          "starts": 92,
+          "residual": 0.01964
         }
       }
     },
     "角田大和": {
-      "starts": 769,
-      "residual": 0.00758,
+      "starts": 812,
+      "residual": 0.01272,
       "bands": {
         "短": {
-          "starts": 312,
-          "residual": -0.00065
+          "starts": 331,
+          "residual": -0.00183
         },
         "マ": {
-          "starts": 318,
-          "residual": 0.0116
+          "starts": 333,
+          "residual": 0.02159
         },
         "中": {
-          "starts": 124,
-          "residual": 0.03485
+          "starts": 132,
+          "residual": 0.04411
         }
       }
     },
     "鴨宮祥行": {
       "starts": 1,
-      "residual": -0.06061,
+      "residual": -0.06045,
       "bands": {}
     },
     "丸山元気": {
-      "starts": 891,
-      "residual": 0.03158,
+      "starts": 929,
+      "residual": 0.02942,
       "bands": {
         "短": {
-          "starts": 340,
-          "residual": 0.03691
+          "starts": 354,
+          "residual": 0.02807
         },
         "マ": {
-          "starts": 368,
-          "residual": 0.03779
+          "starts": 384,
+          "residual": 0.0359
         },
         "中": {
-          "starts": 152,
-          "residual": 0.02109
+          "starts": 160,
+          "residual": 0.03201
         }
       }
     },
     "丸田恭介": {
-      "starts": 663,
-      "residual": -0.01159,
+      "starts": 688,
+      "residual": -0.00859,
       "bands": {
         "短": {
-          "starts": 253,
-          "residual": -0.00273
+          "starts": 263,
+          "residual": 0.00322
         },
         "マ": {
-          "starts": 294,
-          "residual": -0.02114
+          "starts": 305,
+          "residual": -0.02036
+        },
+        "中": {
+          "starts": 80,
+          "residual": -0.03287
         }
       }
     },
     "丸野勝虎": {
       "starts": 7,
-      "residual": -0.07451,
+      "residual": -0.07456,
       "bands": {}
     },
     "岩田康誠": {
-      "starts": 1000,
-      "residual": -0.00644,
+      "starts": 1031,
+      "residual": -0.00665,
       "bands": {
         "短": {
-          "starts": 332,
-          "residual": -0.02203
+          "starts": 341,
+          "residual": -0.02276
         },
         "マ": {
-          "starts": 442,
-          "residual": -0.00344
+          "starts": 458,
+          "residual": -0.00187
         },
         "中": {
-          "starts": 178,
-          "residual": 0.01629
+          "starts": 182,
+          "residual": 0.01283
         }
       }
     },
     "岩田望来": {
-      "starts": 1387,
-      "residual": 0.0296,
+      "starts": 1451,
+      "residual": 0.02718,
       "bands": {
         "短": {
-          "starts": 512,
-          "residual": 0.02409
+          "starts": 536,
+          "residual": 0.01956
         },
         "マ": {
-          "starts": 591,
-          "residual": 0.03686
+          "starts": 621,
+          "residual": 0.03508
         },
         "中": {
-          "starts": 227,
-          "residual": 0.03027
+          "starts": 236,
+          "residual": 0.03287
         }
       }
     },
     "岩部純二": {
-      "starts": 127,
-      "residual": -0.03555,
+      "starts": 129,
+      "residual": -0.03611,
       "bands": {}
     },
     "亀田温心": {
-      "starts": 532,
-      "residual": -0.03323,
+      "starts": 552,
+      "residual": -0.03436,
       "bands": {
         "短": {
-          "starts": 232,
-          "residual": -0.03039
+          "starts": 240,
+          "residual": -0.03126
         },
         "マ": {
-          "starts": 204,
-          "residual": -0.03052
+          "starts": 212,
+          "residual": -0.03208
         },
         "中": {
-          "starts": 84,
-          "residual": -0.05166
+          "starts": 88,
+          "residual": -0.05222
         }
       }
     },
     "菊沢一樹": {
-      "starts": 1527,
-      "residual": -0.00652,
+      "starts": 1596,
+      "residual": -0.00409,
       "bands": {
         "短": {
-          "starts": 609,
-          "residual": 0.00499
+          "starts": 635,
+          "residual": 0.00387
         },
         "マ": {
-          "starts": 628,
-          "residual": -0.01536
+          "starts": 659,
+          "residual": -0.01162
         },
         "中": {
-          "starts": 224,
-          "residual": -0.01015
+          "starts": 233,
+          "residual": -0.00015
         }
       }
     },
+    "吉原寛人": {
+      "starts": 8,
+      "residual": -0.25903,
+      "bands": {}
+    },
     "吉村誠之": {
-      "starts": 1680,
-      "residual": -0.01645,
+      "starts": 1746,
+      "residual": -0.01598,
       "bands": {
         "短": {
-          "starts": 668,
-          "residual": -0.01625
+          "starts": 691,
+          "residual": -0.01567
         },
         "マ": {
-          "starts": 679,
-          "residual": -0.01022
+          "starts": 711,
+          "residual": -0.01136
         },
         "中": {
-          "starts": 277,
-          "residual": -0.02524
+          "starts": 288,
+          "residual": -0.02135
         }
       }
     },
     "吉村智洋": {
       "starts": 18,
-      "residual": -0.06555,
+      "residual": -0.0657,
       "bands": {}
     },
     "吉田隼人": {
-      "starts": 642,
-      "residual": 0.01579,
+      "starts": 675,
+      "residual": 0.01101,
       "bands": {
         "短": {
-          "starts": 228,
-          "residual": -0.01046
+          "starts": 242,
+          "residual": -0.01707
         },
         "マ": {
-          "starts": 269,
-          "residual": 0.06821
+          "starts": 283,
+          "residual": 0.0646
         },
         "中": {
-          "starts": 106,
-          "residual": -0.05474
+          "starts": 111,
+          "residual": -0.06028
         }
       }
     },
     "吉田豊": {
-      "starts": 730,
-      "residual": -0.00293,
+      "starts": 746,
+      "residual": -0.00378,
       "bands": {
         "短": {
-          "starts": 265,
-          "residual": 0.01218
+          "starts": 272,
+          "residual": 0.0122
         },
         "マ": {
-          "starts": 324,
-          "residual": -0.02808
+          "starts": 333,
+          "residual": -0.0296
         },
         "中": {
           "starts": 94,
-          "residual": 0.02212
+          "residual": 0.02208
         }
       }
     },
     "宮崎北斗": {
       "starts": 31,
-      "residual": -0.04306,
+      "residual": -0.0431,
       "bands": {}
     },
     "宮内勇樹": {
-      "starts": 2,
-      "residual": 0.39166,
+      "starts": 3,
+      "residual": 0.17383,
       "bands": {}
     },
     "橋木太希": {
       "starts": 207,
-      "residual": -0.01402,
+      "residual": -0.01413,
       "bands": {
         "短": {
           "starts": 98,
-          "residual": -0.02071
+          "residual": -0.02083
         },
         "マ": {
           "starts": 86,
-          "residual": 0.00831
+          "residual": 0.00819
         }
       }
     },
+    "近藤翔月": {
+      "starts": 3,
+      "residual": -0.05887,
+      "bands": {}
+    },
     "金山昇馬": {
       "starts": 1,
-      "residual": -0.04771,
+      "residual": -0.04719,
       "bands": {}
     },
     "桑村真明": {
       "starts": 11,
-      "residual": -0.0885,
+      "residual": -0.08876,
       "bands": {}
     },
     "原田和真": {
-      "starts": 401,
-      "residual": -0.01073,
+      "starts": 423,
+      "residual": -0.01376,
       "bands": {
         "短": {
-          "starts": 123,
-          "residual": -0.00468
+          "starts": 128,
+          "residual": -0.00999
         },
         "マ": {
-          "starts": 212,
-          "residual": -0.00243
+          "starts": 226,
+          "residual": -0.0053
         }
       }
     },
     "原優介": {
-      "starts": 1315,
-      "residual": -0.02142,
+      "starts": 1369,
+      "residual": -0.01932,
       "bands": {
         "短": {
-          "starts": 487,
-          "residual": -0.02781
+          "starts": 505,
+          "residual": -0.02864
         },
         "マ": {
-          "starts": 599,
-          "residual": -0.02769
+          "starts": 626,
+          "residual": -0.02266
         },
         "中": {
-          "starts": 175,
-          "residual": 0.01824
+          "starts": 182,
+          "residual": 0.01949
         }
       }
     },
     "古川吉洋": {
-      "starts": 856,
-      "residual": -0.00259,
+      "starts": 883,
+      "residual": -0.00028,
       "bands": {
         "短": {
-          "starts": 324,
-          "residual": -0.01138
+          "starts": 338,
+          "residual": -0.00738
         },
         "マ": {
-          "starts": 361,
-          "residual": -0.01702
+          "starts": 371,
+          "residual": -0.0138
         },
         "中": {
-          "starts": 122,
-          "residual": 0.02176
+          "starts": 123,
+          "residual": 0.02155
         }
       }
     },
     "古川奈穂": {
-      "starts": 545,
-      "residual": -0.00642,
+      "starts": 551,
+      "residual": -0.00583,
       "bands": {
         "短": {
-          "starts": 248,
-          "residual": 0.01623
+          "starts": 252,
+          "residual": 0.01472
         },
         "マ": {
           "starts": 201,
-          "residual": -0.05018
+          "residual": -0.05019
         }
       }
     },
     "戸崎圭太": {
-      "starts": 1405,
-      "residual": -0.00227,
+      "starts": 1461,
+      "residual": -0.00242,
       "bands": {
         "短": {
-          "starts": 440,
-          "residual": -0.01733
+          "starts": 457,
+          "residual": -0.01465
         },
         "マ": {
-          "starts": 650,
-          "residual": -0.00895
+          "starts": 680,
+          "residual": -0.01308
         },
         "中": {
-          "starts": 249,
-          "residual": 0.02668
+          "starts": 254,
+          "residual": 0.03597
         }
       }
     },
     "五十嵐雄": {
       "starts": 2,
-      "residual": -0.03928,
+      "residual": -0.03939,
       "bands": {}
     },
     "御神本訓": {
       "starts": 2,
-      "residual": -0.01585,
+      "residual": -0.01617,
       "bands": {}
     },
     "幸英明": {
-      "starts": 1270,
-      "residual": -0.00602,
+      "starts": 1340,
+      "residual": -0.0054,
       "bands": {
         "短": {
-          "starts": 492,
-          "residual": -0.00398
+          "starts": 518,
+          "residual": -0.0039
         },
         "マ": {
-          "starts": 528,
-          "residual": 0.00895
+          "starts": 564,
+          "residual": 0.00985
         },
         "中": {
-          "starts": 211,
-          "residual": -0.05181
+          "starts": 218,
+          "residual": -0.05025
         }
       }
     },
@@ -785,52 +832,57 @@
       "bands": {}
     },
     "江田照男": {
-      "starts": 615,
-      "residual": 0.00281,
+      "starts": 639,
+      "residual": -0.00061,
       "bands": {
         "短": {
-          "starts": 231,
-          "residual": -0.03357
+          "starts": 242,
+          "residual": -0.03553
         },
         "マ": {
-          "starts": 270,
-          "residual": 0.01106
+          "starts": 281,
+          "residual": 0.00645
         },
         "中": {
-          "starts": 88,
-          "residual": 0.05065
+          "starts": 90,
+          "residual": 0.0484
         }
       }
     },
+    "高橋優": {
+      "starts": 2,
+      "residual": -0.15415,
+      "bands": {}
+    },
     "高杉吏麒": {
-      "starts": 1319,
-      "residual": 0.01982,
+      "starts": 1357,
+      "residual": 0.02101,
       "bands": {
         "短": {
-          "starts": 546,
-          "residual": 0.06548
+          "starts": 558,
+          "residual": 0.06568
         },
         "マ": {
-          "starts": 537,
-          "residual": -0.01597
+          "starts": 556,
+          "residual": -0.01295
         },
         "中": {
-          "starts": 194,
-          "residual": -0.0162
+          "starts": 200,
+          "residual": -0.01893
         }
       }
     },
     "高倉稜": {
-      "starts": 373,
-      "residual": -0.00436,
+      "starts": 387,
+      "residual": -0.00796,
       "bands": {
         "短": {
-          "starts": 154,
-          "residual": -0.02198
+          "starts": 160,
+          "residual": -0.02753
         },
         "マ": {
-          "starts": 153,
-          "residual": 0.01626
+          "starts": 158,
+          "residual": 0.01172
         }
       }
     },
@@ -840,312 +892,321 @@
       "bands": {}
     },
     "国分恭介": {
-      "starts": 575,
-      "residual": 0.01781,
+      "starts": 606,
+      "residual": 0.01625,
       "bands": {
         "短": {
-          "starts": 259,
-          "residual": 0.00792
+          "starts": 271,
+          "residual": 0.01083
         },
         "マ": {
-          "starts": 217,
-          "residual": 0.03011
+          "starts": 232,
+          "residual": 0.02542
         },
         "中": {
-          "starts": 88,
-          "residual": 0.02784
+          "starts": 92,
+          "residual": 0.01961
         }
       }
     },
     "国分優作": {
-      "starts": 568,
-      "residual": -0.01893,
+      "starts": 596,
+      "residual": -0.01773,
       "bands": {
         "短": {
-          "starts": 237,
-          "residual": -0.01457
+          "starts": 246,
+          "residual": -0.00967
         },
         "マ": {
-          "starts": 233,
-          "residual": -0.01656
+          "starts": 245,
+          "residual": -0.01691
         },
         "中": {
-          "starts": 82,
-          "residual": -0.02665
+          "starts": 89,
+          "residual": -0.03135
         }
       }
     },
     "黒岩悠": {
       "starts": 5,
-      "residual": -0.07413,
+      "residual": -0.07431,
       "bands": {}
     },
     "今村聖奈": {
-      "starts": 681,
-      "residual": -0.0172,
+      "starts": 721,
+      "residual": -0.02243,
       "bands": {
         "短": {
-          "starts": 339,
-          "residual": -0.02877
+          "starts": 359,
+          "residual": -0.03166
         },
         "マ": {
-          "starts": 247,
-          "residual": -0.01946
+          "starts": 259,
+          "residual": -0.02648
+        },
+        "中": {
+          "starts": 84,
+          "residual": 0.02952
         }
       }
     },
     "佐々木大": {
-      "starts": 1594,
-      "residual": -0.00385,
+      "starts": 1664,
+      "residual": -0.0028,
       "bands": {
         "短": {
-          "starts": 546,
-          "residual": -0.01469
+          "starts": 571,
+          "residual": -0.014
         },
         "マ": {
-          "starts": 731,
-          "residual": 0.00054
+          "starts": 761,
+          "residual": 0.00386
         },
         "中": {
-          "starts": 229,
-          "residual": -0.01484
+          "starts": 242,
+          "residual": -0.02095
         },
         "長": {
-          "starts": 88,
-          "residual": 0.05543
+          "starts": 90,
+          "residual": 0.06075
         }
       }
     },
     "佐藤翔馬": {
-      "starts": 586,
-      "residual": -0.01704,
+      "starts": 616,
+      "residual": -0.01188,
       "bands": {
         "短": {
-          "starts": 304,
-          "residual": -0.02098
+          "starts": 320,
+          "residual": -0.00882
         },
         "マ": {
-          "starts": 228,
-          "residual": -0.01421
+          "starts": 241,
+          "residual": -0.01707
         }
       }
     },
     "佐野遥久": {
       "starts": 2,
-      "residual": 0.28134,
+      "residual": 0.28261,
       "bands": {}
     },
     "斎藤新": {
-      "starts": 1269,
-      "residual": -0.01632,
+      "starts": 1309,
+      "residual": -0.01464,
       "bands": {
         "短": {
-          "starts": 490,
-          "residual": -0.02118
+          "starts": 503,
+          "residual": -0.0243
         },
         "マ": {
-          "starts": 547,
-          "residual": -0.00042
+          "starts": 568,
+          "residual": 0.0042
         },
         "中": {
-          "starts": 171,
-          "residual": -0.03086
+          "starts": 177,
+          "residual": -0.02552
         }
       }
     },
     "細川智史": {
-      "starts": 1,
-      "residual": -0.03156,
+      "starts": 2,
+      "residual": -0.03161,
       "bands": {}
     },
     "坂井瑠星": {
-      "starts": 1270,
-      "residual": -0.01006,
+      "starts": 1325,
+      "residual": -0.00903,
       "bands": {
         "短": {
-          "starts": 427,
-          "residual": -0.00976
+          "starts": 442,
+          "residual": -0.00475
         },
         "マ": {
-          "starts": 552,
-          "residual": -0.03663
+          "starts": 584,
+          "residual": -0.03861
         },
         "中": {
-          "starts": 223,
-          "residual": 0.03234
+          "starts": 229,
+          "residual": 0.03718
         }
       }
     },
     "桜井光輔": {
       "starts": 4,
-      "residual": -0.01945,
+      "residual": -0.0199,
       "bands": {}
     },
     "笹川翼": {
       "starts": 16,
-      "residual": 0.00406,
+      "residual": 0.00377,
       "bands": {}
     },
     "鮫島克駿": {
-      "starts": 1401,
-      "residual": -0.00908,
+      "starts": 1466,
+      "residual": -0.00585,
       "bands": {
         "短": {
-          "starts": 506,
-          "residual": -0.00471
+          "starts": 531,
+          "residual": 0.00337
         },
         "マ": {
-          "starts": 611,
-          "residual": -0.01142
+          "starts": 641,
+          "residual": -0.01003
         },
         "中": {
-          "starts": 222,
-          "residual": -0.01648
+          "starts": 232,
+          "residual": -0.01827
         }
       }
     },
     "鮫島良太": {
-      "starts": 194,
-      "residual": 0.05289,
-      "bands": {}
-    },
-    "三浦皇成": {
-      "starts": 1085,
-      "residual": 0.00225,
+      "starts": 203,
+      "residual": 0.05454,
       "bands": {
         "短": {
-          "starts": 382,
-          "residual": 0.02967
+          "starts": 83,
+          "residual": 0.1046
+        }
+      }
+    },
+    "三浦皇成": {
+      "starts": 1132,
+      "residual": 0.00217,
+      "bands": {
+        "短": {
+          "starts": 394,
+          "residual": 0.03277
         },
         "マ": {
-          "starts": 507,
-          "residual": -0.00102
+          "starts": 534,
+          "residual": -0.00504
         },
         "中": {
-          "starts": 153,
-          "residual": -0.04336
+          "starts": 159,
+          "residual": -0.04184
         }
       }
     },
     "山中悠希": {
       "starts": 3,
-      "residual": -0.03037,
+      "residual": -0.03061,
       "bands": {}
     },
     "山田義貴": {
       "starts": 1,
-      "residual": -0.03156,
+      "residual": -0.03164,
       "bands": {}
     },
     "山本咲希": {
       "starts": 2,
-      "residual": -0.04771,
+      "residual": -0.04719,
       "bands": {}
     },
     "山本政聡": {
       "starts": 3,
-      "residual": -0.05265,
+      "residual": -0.05243,
       "bands": {}
     },
     "山本聡哉": {
       "starts": 3,
-      "residual": -0.07076,
+      "residual": -0.07082,
       "bands": {}
     },
     "山本大翔": {
       "starts": 2,
-      "residual": -0.05416,
+      "residual": -0.05382,
       "bands": {}
     },
     "山林堂信": {
       "starts": 4,
-      "residual": -0.05446,
+      "residual": -0.05442,
       "bands": {}
     },
     "柴田善臣": {
       "starts": 135,
-      "residual": -0.02157,
+      "residual": -0.02154,
       "bands": {}
     },
     "柴田大知": {
-      "starts": 727,
-      "residual": -0.01007,
+      "starts": 755,
+      "residual": -0.01126,
       "bands": {
         "短": {
-          "starts": 243,
-          "residual": -0.00852
+          "starts": 253,
+          "residual": -0.01087
         },
         "マ": {
-          "starts": 309,
-          "residual": -0.01995
+          "starts": 322,
+          "residual": -0.02235
         },
         "中": {
-          "starts": 147,
-          "residual": -0.01135
+          "starts": 150,
+          "residual": -0.01209
         }
       }
     },
     "柴田裕一": {
-      "starts": 680,
-      "residual": -0.02045,
+      "starts": 719,
+      "residual": -0.01992,
       "bands": {
         "短": {
-          "starts": 297,
-          "residual": 0.0022
+          "starts": 316,
+          "residual": 0.00297
         },
         "マ": {
-          "starts": 277,
-          "residual": -0.0366
+          "starts": 289,
+          "residual": -0.03824
         },
         "中": {
-          "starts": 84,
-          "residual": -0.05693
+          "starts": 92,
+          "residual": -0.04958
         }
       }
     },
     "酒井学": {
-      "starts": 878,
-      "residual": -0.01545,
+      "starts": 918,
+      "residual": -0.01379,
       "bands": {
         "短": {
-          "starts": 367,
-          "residual": -0.01662
+          "starts": 389,
+          "residual": -0.01576
         },
         "マ": {
-          "starts": 362,
-          "residual": -0.02655
+          "starts": 374,
+          "residual": -0.02173
         },
         "中": {
-          "starts": 117,
-          "residual": -0.00517
+          "starts": 123,
+          "residual": -0.00934
         }
       }
     },
     "秋山稔樹": {
-      "starts": 625,
-      "residual": -0.00033,
+      "starts": 654,
+      "residual": 0.00452,
       "bands": {
         "短": {
-          "starts": 307,
-          "residual": 0.02266
+          "starts": 321,
+          "residual": 0.01869
         },
         "マ": {
-          "starts": 212,
-          "residual": -0.02062
+          "starts": 224,
+          "residual": -0.00338
         },
         "中": {
-          "starts": 92,
-          "residual": -0.02399
+          "starts": 95,
+          "residual": -0.01786
         }
       }
     },
     "舟山瑠泉": {
       "starts": 756,
-      "residual": 0.02604,
+      "residual": 0.02603,
       "bands": {
         "短": {
           "starts": 287,
-          "residual": 0.04648
+          "residual": 0.04646
         },
         "マ": {
           "starts": 329,
@@ -1153,7 +1214,7 @@
         },
         "中": {
           "starts": 101,
-          "residual": 0.01359
+          "residual": 0.0135
         }
       }
     },
@@ -1163,284 +1224,289 @@
       "bands": {}
     },
     "小崎綾也": {
-      "starts": 765,
-      "residual": 0.01225,
+      "starts": 808,
+      "residual": 0.01132,
       "bands": {
         "短": {
-          "starts": 311,
-          "residual": 0.01733
+          "starts": 335,
+          "residual": 0.01974
         },
         "マ": {
-          "starts": 318,
-          "residual": 0.01932
+          "starts": 332,
+          "residual": 0.01494
         },
         "中": {
-          "starts": 118,
-          "residual": 0.00271
+          "starts": 123,
+          "residual": 0.00049
         }
       }
     },
     "小沢大仁": {
-      "starts": 1156,
-      "residual": -0.00518,
+      "starts": 1191,
+      "residual": -0.00544,
       "bands": {
         "短": {
-          "starts": 443,
-          "residual": -0.02365
+          "starts": 461,
+          "residual": -0.02255
         },
         "マ": {
-          "starts": 466,
-          "residual": -0.00456
+          "starts": 476,
+          "residual": -0.0072
         },
         "中": {
-          "starts": 194,
-          "residual": 0.03355
+          "starts": 201,
+          "residual": 0.036
         }
       }
     },
     "小谷哲平": {
       "starts": 1,
-      "residual": -0.01646,
+      "residual": -0.01665,
       "bands": {}
     },
     "小野寺祐": {
       "starts": 3,
-      "residual": -0.07984,
+      "residual": -0.07979,
       "bands": {}
     },
     "小野楓馬": {
       "starts": 13,
-      "residual": 0.02489,
+      "residual": 0.02496,
       "bands": {}
     },
     "小林美駒": {
-      "starts": 899,
-      "residual": -0.00537,
+      "starts": 946,
+      "residual": -0.00823,
       "bands": {
         "短": {
-          "starts": 423,
-          "residual": -0.01459
+          "starts": 445,
+          "residual": -0.01744
         },
         "マ": {
-          "starts": 372,
-          "residual": -0.00523
+          "starts": 391,
+          "residual": -0.00856
         },
         "中": {
-          "starts": 81,
-          "residual": 0.04818
+          "starts": 87,
+          "residual": 0.04517
         }
       }
     },
     "小林凌大": {
       "starts": 195,
-      "residual": -0.00736,
+      "residual": -0.00751,
       "bands": {
         "短": {
           "starts": 100,
-          "residual": 0.00372
+          "residual": 0.00358
         },
         "マ": {
           "starts": 86,
-          "residual": -0.01488
+          "residual": -0.01504
         }
       }
     },
     "小林脩斗": {
-      "starts": 405,
-      "residual": -0.00347,
+      "starts": 418,
+      "residual": -0.00055,
       "bands": {
         "短": {
-          "starts": 171,
-          "residual": 0.0093
+          "starts": 175,
+          "residual": 0.01216
         },
         "マ": {
-          "starts": 178,
-          "residual": -0.01202
+          "starts": 185,
+          "residual": -0.00768
         }
       }
     },
     "松岡正海": {
-      "starts": 782,
-      "residual": -0.00291,
+      "starts": 804,
+      "residual": -0.00227,
       "bands": {
         "短": {
-          "starts": 297,
-          "residual": -0.0282
+          "starts": 305,
+          "residual": -0.02926
         },
         "マ": {
-          "starts": 344,
-          "residual": 0.00673
+          "starts": 355,
+          "residual": 0.00687
         },
         "中": {
-          "starts": 93,
-          "residual": 0.03788
+          "starts": 96,
+          "residual": 0.04574
         }
       }
     },
     "松戸政也": {
       "starts": 1,
-      "residual": -0.07869,
+      "residual": -0.07847,
       "bands": {}
     },
     "松山弘平": {
-      "starts": 1607,
-      "residual": -0.0012,
+      "starts": 1674,
+      "residual": -0.00137,
       "bands": {
         "短": {
-          "starts": 584,
-          "residual": -0.00971
+          "starts": 604,
+          "residual": -0.00737
         },
         "マ": {
-          "starts": 670,
-          "residual": -0.00268
+          "starts": 705,
+          "residual": -0.00383
         },
         "中": {
-          "starts": 282,
-          "residual": 0.02769
+          "starts": 293,
+          "residual": 0.02266
         }
       }
     },
     "松若風馬": {
-      "starts": 1196,
-      "residual": 0.0275,
+      "starts": 1263,
+      "residual": 0.02388,
       "bands": {
         "短": {
-          "starts": 502,
-          "residual": 0.00616
+          "starts": 525,
+          "residual": 0.00163
         },
         "マ": {
-          "starts": 458,
-          "residual": 0.05053
+          "starts": 493,
+          "residual": 0.04647
         },
         "中": {
-          "starts": 199,
-          "residual": 0.02777
+          "starts": 207,
+          "residual": 0.02602
         }
       }
     },
     "松本一心": {
-      "starts": 2,
-      "residual": -0.09991,
+      "starts": 4,
+      "residual": -0.15828,
       "bands": {}
     },
     "松本大輝": {
-      "starts": 646,
-      "residual": -0.00184,
+      "starts": 677,
+      "residual": -0.00367,
       "bands": {
         "短": {
-          "starts": 260,
-          "residual": 0.02042
+          "starts": 274,
+          "residual": 0.0206
         },
         "マ": {
-          "starts": 243,
-          "residual": -0.02762
+          "starts": 252,
+          "residual": -0.02778
         },
         "中": {
-          "starts": 100,
-          "residual": -0.00902
+          "starts": 108,
+          "residual": -0.02085
         }
       }
     },
     "上野翔": {
-      "starts": 8,
-      "residual": -0.05515,
+      "starts": 9,
+      "residual": -0.05577,
       "bands": {}
     },
     "上里直汰": {
       "starts": 559,
-      "residual": -0.00357,
+      "residual": -0.00364,
       "bands": {
         "短": {
           "starts": 268,
-          "residual": -0.02759
+          "residual": -0.0276
         },
         "マ": {
           "starts": 225,
-          "residual": 0.01407
+          "residual": 0.01397
         }
       }
     },
     "城戸義政": {
-      "starts": 220,
-      "residual": -0.02777,
+      "starts": 224,
+      "residual": -0.02116,
       "bands": {
         "短": {
-          "starts": 91,
-          "residual": -0.02398
+          "starts": 92,
+          "residual": -0.02422
         },
         "マ": {
-          "starts": 101,
-          "residual": -0.04708
+          "starts": 104,
+          "residual": -0.03212
         }
       }
     },
+    "新庄海誠": {
+      "starts": 2,
+      "residual": -0.23433,
+      "bands": {}
+    },
     "森一馬": {
       "starts": 1,
-      "residual": -0.10276,
+      "residual": -0.10242,
       "bands": {}
     },
     "森田誠也": {
-      "starts": 588,
-      "residual": -0.00471,
+      "starts": 618,
+      "residual": -0.00213,
       "bands": {
         "短": {
-          "starts": 284,
-          "residual": -0.00885
+          "starts": 298,
+          "residual": -0.00607
         },
         "マ": {
-          "starts": 208,
-          "residual": -0.00367
+          "starts": 220,
+          "residual": -0.00283
         },
         "中": {
-          "starts": 80,
-          "residual": 0.01508
+          "starts": 84,
+          "residual": 0.02165
         }
       }
     },
     "森裕太朗": {
       "starts": 4,
-      "residual": 0.04089,
+      "residual": 0.04062,
       "bands": {}
     },
     "神尾香澄": {
       "starts": 2,
-      "residual": -0.03147,
+      "residual": -0.03144,
       "bands": {}
     },
     "水口優也": {
       "starts": 85,
-      "residual": -0.03649,
+      "residual": -0.03653,
       "bands": {}
     },
     "水沼元輝": {
-      "starts": 272,
-      "residual": -0.02414,
+      "starts": 287,
+      "residual": -0.02316,
       "bands": {
         "短": {
-          "starts": 133,
-          "residual": -0.02883
+          "starts": 140,
+          "residual": -0.02541
         },
         "マ": {
-          "starts": 107,
-          "residual": -0.02042
+          "starts": 113,
+          "residual": -0.02122
         }
       }
     },
     "杉原誠人": {
-      "starts": 802,
-      "residual": -0.0085,
+      "starts": 830,
+      "residual": -0.01102,
       "bands": {
         "短": {
-          "starts": 307,
-          "residual": -0.01105
+          "starts": 317,
+          "residual": -0.01295
         },
         "マ": {
-          "starts": 335,
-          "residual": -0.00582
+          "starts": 348,
+          "residual": -0.00799
         },
         "中": {
-          "starts": 119,
-          "residual": 0.00481
+          "starts": 121,
+          "residual": 0.00216
         }
       }
     },
@@ -1450,500 +1516,520 @@
       "bands": {}
     },
     "菅原明良": {
-      "starts": 990,
-      "residual": -0.00387,
+      "starts": 1033,
+      "residual": -0.00227,
       "bands": {
         "短": {
-          "starts": 344,
-          "residual": 0.00831
+          "starts": 357,
+          "residual": 0.01204
         },
         "マ": {
-          "starts": 465,
-          "residual": -0.01059
+          "starts": 491,
+          "residual": -0.00917
         },
         "中": {
-          "starts": 142,
-          "residual": -0.02625
+          "starts": 145,
+          "residual": -0.02789
         }
       }
     },
     "菅原隆一": {
-      "starts": 136,
-      "residual": -0.01444,
+      "starts": 140,
+      "residual": -0.01054,
       "bands": {}
     },
     "西村淳也": {
-      "starts": 1178,
-      "residual": 0.01072,
+      "starts": 1241,
+      "residual": 0.00895,
       "bands": {
         "短": {
-          "starts": 402,
-          "residual": -0.02105
+          "starts": 422,
+          "residual": -0.02539
         },
         "マ": {
-          "starts": 512,
-          "residual": 0.03806
+          "starts": 542,
+          "residual": 0.03626
         },
         "中": {
-          "starts": 219,
-          "residual": 0.01
+          "starts": 232,
+          "residual": 0.01186
         }
       }
     },
     "西村太一": {
       "starts": 46,
-      "residual": 0.02098,
+      "residual": 0.02089,
       "bands": {}
     },
     "西塚洸二": {
-      "starts": 802,
-      "residual": 0.00046,
+      "starts": 836,
+      "residual": -0.00221,
       "bands": {
         "短": {
-          "starts": 303,
-          "residual": -0.03378
+          "starts": 314,
+          "residual": -0.03605
         },
         "マ": {
-          "starts": 330,
-          "residual": 0.01658
+          "starts": 344,
+          "residual": 0.01544
         },
         "中": {
-          "starts": 142,
-          "residual": 0.06828
+          "starts": 151,
+          "residual": 0.05779
         }
       }
     },
     "青海大樹": {
       "starts": 2,
-      "residual": -0.02365,
+      "residual": -0.02411,
       "bands": {}
     },
     "石橋脩": {
-      "starts": 777,
-      "residual": 0.00505,
+      "starts": 804,
+      "residual": 0.00343,
       "bands": {
         "短": {
-          "starts": 272,
-          "residual": -0.01326
+          "starts": 278,
+          "residual": -0.01504
         },
         "マ": {
-          "starts": 352,
-          "residual": 0.0068
+          "starts": 367,
+          "residual": 0.00703
         },
         "中": {
-          "starts": 130,
-          "residual": 0.0304
+          "starts": 133,
+          "residual": 0.0255
         }
       }
     },
     "石神深一": {
       "starts": 7,
-      "residual": -0.05295,
+      "residual": -0.05301,
       "bands": {}
     },
     "石神深道": {
-      "starts": 880,
-      "residual": -0.006,
+      "starts": 924,
+      "residual": -0.00253,
       "bands": {
         "短": {
-          "starts": 353,
-          "residual": -0.02725
+          "starts": 371,
+          "residual": -0.01985
         },
         "マ": {
-          "starts": 365,
-          "residual": 0.02184
+          "starts": 380,
+          "residual": 0.02361
         },
         "中": {
-          "starts": 135,
-          "residual": -0.03236
+          "starts": 146,
+          "residual": -0.03208
         }
       }
     },
     "石川裕紀": {
-      "starts": 820,
-      "residual": 0.00584,
+      "starts": 840,
+      "residual": 0.00801,
       "bands": {
         "短": {
-          "starts": 265,
-          "residual": 0.01812
+          "starts": 272,
+          "residual": 0.0216
         },
         "マ": {
-          "starts": 374,
-          "residual": -0.00168
+          "starts": 384,
+          "residual": 0.00118
         },
         "中": {
-          "starts": 142,
-          "residual": -0.00695
+          "starts": 145,
+          "residual": -0.00823
         }
       }
     },
     "石川倭": {
       "starts": 70,
-      "residual": -0.06237,
+      "residual": -0.06231,
       "bands": {}
     },
     "石田拓郎": {
-      "starts": 793,
-      "residual": -0.01732,
+      "starts": 827,
+      "residual": -0.01684,
       "bands": {
         "短": {
-          "starts": 372,
-          "residual": -0.00578
+          "starts": 386,
+          "residual": -0.00552
         },
         "マ": {
-          "starts": 316,
-          "residual": -0.01516
+          "starts": 329,
+          "residual": -0.01924
         },
         "中": {
-          "starts": 84,
-          "residual": -0.06178
+          "starts": 91,
+          "residual": -0.04239
         }
       }
     },
     "川原正一": {
       "starts": 1,
-      "residual": -0.06061,
+      "residual": -0.06045,
       "bands": {}
     },
     "川須栄彦": {
-      "starts": 340,
-      "residual": -0.01112,
+      "starts": 358,
+      "residual": -0.01128,
       "bands": {
         "短": {
-          "starts": 191,
-          "residual": 0.00936
+          "starts": 198,
+          "residual": 0.011
         },
         "マ": {
-          "starts": 95,
-          "residual": -0.03556
+          "starts": 105,
+          "residual": -0.03666
         }
       }
     },
     "川端海翼": {
-      "starts": 412,
-      "residual": -0.01055,
+      "starts": 421,
+      "residual": -0.01165,
       "bands": {
         "短": {
-          "starts": 181,
-          "residual": -0.00961
+          "starts": 188,
+          "residual": -0.01151
         },
         "マ": {
-          "starts": 164,
-          "residual": -0.01768
+          "starts": 166,
+          "residual": -0.01824
         }
       }
     },
     "川田将雅": {
-      "starts": 966,
-      "residual": 0.02771,
+      "starts": 1008,
+      "residual": 0.02558,
       "bands": {
         "短": {
-          "starts": 317,
-          "residual": -0.02744
+          "starts": 328,
+          "residual": -0.02941
         },
         "マ": {
-          "starts": 399,
-          "residual": 0.0608
+          "starts": 423,
+          "residual": 0.05977
         },
         "中": {
-          "starts": 204,
-          "residual": 0.0322
+          "starts": 210,
+          "residual": 0.02335
         }
       }
     },
     "川又賢治": {
-      "starts": 376,
-      "residual": -0.03861,
+      "starts": 386,
+      "residual": -0.03414,
       "bands": {
         "短": {
-          "starts": 163,
-          "residual": -0.03346
+          "starts": 167,
+          "residual": -0.02993
         },
         "マ": {
-          "starts": 141,
-          "residual": -0.03087
+          "starts": 147,
+          "residual": -0.02355
         }
       }
     },
     "泉谷楓真": {
-      "starts": 178,
-      "residual": 0.01868,
+      "starts": 181,
+      "residual": 0.01686,
       "bands": {
         "短": {
-          "starts": 80,
-          "residual": 0.04767
+          "starts": 82,
+          "residual": 0.04449
         }
       }
     },
     "草野太郎": {
       "starts": 1,
-      "residual": -0.06061,
+      "residual": -0.06045,
       "bands": {}
     },
     "太宰啓介": {
-      "starts": 474,
-      "residual": 0.0075,
+      "starts": 492,
+      "residual": 0.00984,
       "bands": {
         "短": {
-          "starts": 183,
-          "residual": 0.00862
+          "starts": 192,
+          "residual": 0.00776
         },
         "マ": {
-          "starts": 197,
-          "residual": 0.00737
+          "starts": 204,
+          "residual": 0.01538
         }
       }
     },
     "黛弘人": {
-      "starts": 535,
-      "residual": 0.00716,
+      "starts": 554,
+      "residual": 0.00409,
       "bands": {
         "短": {
-          "starts": 216,
-          "residual": 0.00925
+          "starts": 225,
+          "residual": 0.00467
         },
         "マ": {
-          "starts": 207,
-          "residual": 0.01173
+          "starts": 217,
+          "residual": 0.00833
         }
       }
     },
     "大柿一真": {
       "starts": 1,
-      "residual": -0.01524,
+      "residual": -0.01569,
       "bands": {}
     },
     "大久保友": {
-      "starts": 159,
-      "residual": -0.04735,
+      "starts": 170,
+      "residual": -0.04559,
+      "bands": {
+        "短": {
+          "starts": 80,
+          "residual": -0.03581
+        }
+      }
+    },
+    "大畑雅章": {
+      "starts": 1,
+      "residual": -0.214,
       "bands": {}
     },
     "大野拓弥": {
-      "starts": 1020,
-      "residual": 0.01363,
+      "starts": 1070,
+      "residual": 0.00972,
       "bands": {
         "短": {
-          "starts": 354,
-          "residual": 0.00988
+          "starts": 374,
+          "residual": 0.00158
         },
         "マ": {
-          "starts": 468,
-          "residual": 0.01626
+          "starts": 494,
+          "residual": 0.01516
         },
         "中": {
-          "starts": 152,
-          "residual": 0.01956
+          "starts": 155,
+          "residual": 0.01642
         }
       }
     },
     "谷原柚希": {
-      "starts": 121,
-      "residual": -0.06374,
+      "starts": 125,
+      "residual": -0.063,
       "bands": {}
     },
     "谷内貫太": {
       "starts": 2,
-      "residual": -0.26123,
+      "residual": -0.26111,
       "bands": {}
     },
     "丹内祐次": {
-      "starts": 1862,
-      "residual": -0.00289,
+      "starts": 1944,
+      "residual": -0.00434,
       "bands": {
         "短": {
-          "starts": 634,
-          "residual": -0.00463
+          "starts": 659,
+          "residual": -0.00524
         },
         "マ": {
-          "starts": 837,
-          "residual": -0.00417
+          "starts": 881,
+          "residual": -0.00595
         },
         "中": {
-          "starts": 282,
-          "residual": -0.00194
+          "starts": 290,
+          "residual": -0.00162
         },
         "長": {
-          "starts": 109,
-          "residual": 0.01453
+          "starts": 114,
+          "residual": 0.00634
         }
       }
     },
     "団野大成": {
       "starts": 1226,
-      "residual": 0.00535,
+      "residual": 0.00538,
       "bands": {
         "短": {
           "starts": 492,
-          "residual": -0.01087
+          "residual": -0.01079
         },
         "マ": {
           "starts": 496,
-          "residual": 0.02139
+          "residual": 0.02138
         },
         "中": {
           "starts": 207,
-          "residual": 0.01659
+          "residual": 0.01662
         }
       }
     },
     "池添謙一": {
-      "starts": 773,
-      "residual": 0.00358,
+      "starts": 802,
+      "residual": 0.00206,
       "bands": {
         "短": {
-          "starts": 268,
-          "residual": -0.01872
+          "starts": 279,
+          "residual": -0.0194
         },
         "マ": {
-          "starts": 316,
-          "residual": -0.01708
+          "starts": 330,
+          "residual": -0.01705
         },
         "中": {
-          "starts": 144,
-          "residual": 0.0889
+          "starts": 148,
+          "residual": 0.08318
         }
       }
     },
     "中井裕二": {
-      "starts": 447,
-      "residual": -0.01991,
+      "starts": 453,
+      "residual": -0.01946,
       "bands": {
         "短": {
-          "starts": 194,
-          "residual": -0.00611
+          "starts": 196,
+          "residual": -0.00319
         },
         "マ": {
-          "starts": 192,
-          "residual": -0.02321
+          "starts": 195,
+          "residual": -0.02512
         }
       }
     },
+    "中山遥人": {
+      "starts": 2,
+      "residual": -0.12434,
+      "bands": {}
+    },
     "中村将之": {
       "starts": 1,
-      "residual": -0.03085,
+      "residual": -0.03158,
       "bands": {}
     },
     "長岡禎仁": {
-      "starts": 481,
-      "residual": -0.0029,
+      "starts": 498,
+      "residual": 0.00027,
       "bands": {
         "短": {
-          "starts": 241,
-          "residual": -0.00454
+          "starts": 251,
+          "residual": 0.00635
         },
         "マ": {
-          "starts": 178,
-          "residual": -0.00727
+          "starts": 183,
+          "residual": -0.0109
         }
       }
     },
     "長谷川蓮": {
-      "starts": 1,
-      "residual": -0.01646,
+      "starts": 3,
+      "residual": -0.15048,
       "bands": {}
     },
     "長浜鴻緒": {
-      "starts": 1056,
-      "residual": 0.00444,
+      "starts": 1094,
+      "residual": 0.00159,
       "bands": {
         "短": {
-          "starts": 398,
-          "residual": 0.00075
+          "starts": 416,
+          "residual": -0.00277
         },
         "マ": {
-          "starts": 506,
-          "residual": 0.01667
+          "starts": 523,
+          "residual": 0.01349
         },
         "中": {
-          "starts": 120,
-          "residual": -0.02602
+          "starts": 122,
+          "residual": -0.02376
         }
       }
     },
     "津村明秀": {
-      "starts": 1278,
-      "residual": 0.00106,
+      "starts": 1323,
+      "residual": 0.00104,
       "bands": {
         "短": {
-          "starts": 417,
-          "residual": -0.02268
+          "starts": 431,
+          "residual": -0.02726
         },
         "マ": {
-          "starts": 579,
-          "residual": 0.00895
+          "starts": 600,
+          "residual": 0.00853
         },
         "中": {
-          "starts": 218,
-          "residual": 0.02711
+          "starts": 226,
+          "residual": 0.03723
         }
       }
     },
+    "塚本征吾": {
+      "starts": 7,
+      "residual": 0.08959,
+      "bands": {}
+    },
     "的場勇人": {
-      "starts": 102,
-      "residual": -0.02602,
+      "starts": 107,
+      "residual": -0.02607,
       "bands": {}
     },
     "田口貫太": {
-      "starts": 1427,
-      "residual": 0.02803,
+      "starts": 1489,
+      "residual": 0.02667,
       "bands": {
         "短": {
-          "starts": 596,
-          "residual": 0.02775
+          "starts": 622,
+          "residual": 0.02795
         },
         "マ": {
-          "starts": 586,
-          "residual": 0.02184
+          "starts": 612,
+          "residual": 0.01759
         },
         "中": {
-          "starts": 212,
-          "residual": 0.05343
+          "starts": 221,
+          "residual": 0.05584
         }
       }
     },
     "田山旺佑": {
-      "starts": 1087,
-      "residual": -0.00913,
+      "starts": 1153,
+      "residual": -0.00937,
       "bands": {
         "短": {
-          "starts": 435,
-          "residual": -0.00081
+          "starts": 465,
+          "residual": 0.00065
         },
         "マ": {
-          "starts": 440,
-          "residual": -0.00649
+          "starts": 464,
+          "residual": -0.01131
         },
         "中": {
-          "starts": 179,
-          "residual": -0.03362
+          "starts": 191,
+          "residual": -0.02703
         }
       }
     },
     "田村太雅": {
-      "starts": 5,
-      "residual": -0.03363,
+      "starts": 6,
+      "residual": -0.03602,
       "bands": {}
     },
     "田中健": {
       "starts": 62,
-      "residual": -0.00889,
+      "residual": -0.00895,
       "bands": {}
     },
     "田辺裕信": {
-      "starts": 673,
-      "residual": 0.02016,
+      "starts": 696,
+      "residual": 0.02193,
       "bands": {
         "短": {
-          "starts": 211,
-          "residual": 0.06952
+          "starts": 216,
+          "residual": 0.06662
         },
         "マ": {
-          "starts": 328,
-          "residual": 0.01562
+          "starts": 343,
+          "residual": 0.01973
         },
         "中": {
-          "starts": 104,
-          "residual": -0.09046
+          "starts": 106,
+          "residual": -0.09401
         }
       }
     },
@@ -1954,364 +2040,373 @@
     },
     "渡辺竜也": {
       "starts": 70,
-      "residual": -0.01084,
+      "residual": -0.01092,
       "bands": {}
     },
     "土田真翔": {
       "starts": 59,
-      "residual": -0.04008,
+      "residual": -0.04019,
       "bands": {}
     },
     "土方颯太": {
       "starts": 2,
-      "residual": -0.31559,
+      "residual": -0.31576,
       "bands": {}
     },
     "嶋田純次": {
-      "starts": 448,
-      "residual": 0.02611,
+      "starts": 464,
+      "residual": 0.02517,
       "bands": {
         "短": {
-          "starts": 217,
-          "residual": 0.04177
+          "starts": 225,
+          "residual": 0.03779
         },
         "マ": {
-          "starts": 158,
-          "residual": 0.0138
+          "starts": 165,
+          "residual": 0.0125
         }
       }
     },
     "筒井勇介": {
       "starts": 3,
-      "residual": -0.05754,
+      "residual": -0.05755,
       "bands": {}
     },
     "藤岡佑介": {
       "starts": 414,
-      "residual": 0.03643,
+      "residual": 0.03654,
       "bands": {
         "短": {
           "starts": 143,
-          "residual": 0.00977
+          "residual": 0.00988
         },
         "マ": {
           "starts": 173,
-          "residual": 0.04996
+          "residual": 0.05003
         }
       }
     },
     "藤懸貴志": {
-      "starts": 676,
-      "residual": 0.00175,
+      "starts": 704,
+      "residual": 0.00362,
       "bands": {
         "短": {
-          "starts": 301,
-          "residual": 0.00627
+          "starts": 314,
+          "residual": 0.00955
         },
         "マ": {
-          "starts": 275,
-          "residual": 0.00556
+          "starts": 286,
+          "residual": 0.00806
+        },
+        "中": {
+          "starts": 83,
+          "residual": -0.0471
         }
       }
     },
+    "藤田凌駕": {
+      "starts": 2,
+      "residual": 0.46145,
+      "bands": {}
+    },
     "内田博幸": {
-      "starts": 716,
-      "residual": 0.00286,
+      "starts": 734,
+      "residual": 0.00242,
       "bands": {
         "短": {
-          "starts": 248,
-          "residual": 0.02145
+          "starts": 257,
+          "residual": 0.0172
         },
         "マ": {
-          "starts": 342,
-          "residual": -0.01769
+          "starts": 351,
+          "residual": -0.01545
         },
         "中": {
           "starts": 97,
-          "residual": -0.00635
+          "residual": -0.00633
         }
       }
     },
     "難波剛健": {
       "starts": 2,
-      "residual": -0.03928,
+      "residual": -0.03939,
       "bands": {}
     },
     "伴啓太": {
       "starts": 1,
-      "residual": -0.06061,
+      "residual": -0.06045,
       "bands": {}
     },
     "飛田愛斗": {
-      "starts": 11,
-      "residual": 0.17354,
+      "starts": 18,
+      "residual": 0.0677,
       "bands": {}
     },
     "菱田裕二": {
-      "starts": 1017,
-      "residual": 0.00504,
+      "starts": 1063,
+      "residual": 0.00748,
       "bands": {
         "短": {
-          "starts": 433,
-          "residual": 0.01653
+          "starts": 458,
+          "residual": 0.0126
         },
         "マ": {
-          "starts": 415,
-          "residual": 0.00563
+          "starts": 431,
+          "residual": 0.01099
         },
         "中": {
-          "starts": 146,
-          "residual": -0.05535
+          "starts": 150,
+          "residual": -0.04828
         }
       }
     },
     "浜中俊": {
-      "starts": 715,
-      "residual": 0.01955,
+      "starts": 752,
+      "residual": 0.02643,
       "bands": {
         "短": {
-          "starts": 234,
-          "residual": -0.02916
+          "starts": 249,
+          "residual": -0.01631
         },
         "マ": {
-          "starts": 320,
-          "residual": 0.05112
+          "starts": 337,
+          "residual": 0.05738
         },
         "中": {
-          "starts": 122,
-          "residual": 0.03504
+          "starts": 126,
+          "residual": 0.03643
         }
       }
     },
     "富田暁": {
-      "starts": 700,
-      "residual": 0.02981,
+      "starts": 746,
+      "residual": 0.02954,
       "bands": {
         "短": {
-          "starts": 297,
-          "residual": 0.02491
+          "starts": 317,
+          "residual": 0.02901
         },
         "マ": {
-          "starts": 262,
-          "residual": 0.02936
+          "starts": 279,
+          "residual": 0.02595
         },
         "中": {
-          "starts": 114,
-          "residual": 0.046
+          "starts": 123,
+          "residual": 0.04129
         }
       }
     },
     "武藤雅": {
-      "starts": 698,
-      "residual": -0.00336,
+      "starts": 729,
+      "residual": -0.00326,
       "bands": {
         "短": {
-          "starts": 264,
-          "residual": 0.01493
+          "starts": 277,
+          "residual": 0.01549
         },
         "マ": {
-          "starts": 290,
-          "residual": -0.00336
+          "starts": 304,
+          "residual": -0.00388
         },
         "中": {
-          "starts": 118,
-          "residual": -0.01827
+          "starts": 121,
+          "residual": -0.01897
         }
       }
     },
     "武豊": {
-      "starts": 1094,
-      "residual": -0.01589,
+      "starts": 1138,
+      "residual": -0.01991,
       "bands": {
         "短": {
-          "starts": 353,
-          "residual": -0.02306
+          "starts": 369,
+          "residual": -0.02338
         },
         "マ": {
-          "starts": 488,
-          "residual": -0.0272
+          "starts": 509,
+          "residual": -0.03118
         },
         "中": {
-          "starts": 190,
-          "residual": 0.03143
+          "starts": 196,
+          "residual": 0.02033
         }
       }
     },
     "服部茂史": {
       "starts": 8,
-      "residual": -0.22371,
+      "residual": -0.22372,
       "bands": {}
     },
     "福原杏": {
       "starts": 3,
-      "residual": -0.03581,
+      "residual": -0.03593,
       "bands": {}
     },
     "望月洵輝": {
       "starts": 4,
-      "residual": 0.19859,
+      "residual": 0.19888,
       "bands": {}
     },
     "北村宏司": {
       "starts": 382,
-      "residual": -0.01156,
+      "residual": -0.01158,
       "bands": {
         "短": {
           "starts": 115,
-          "residual": 0.01632
+          "residual": 0.01635
         },
         "マ": {
           "starts": 177,
-          "residual": -0.00945
+          "residual": -0.00953
         }
       }
     },
     "北村友一": {
-      "starts": 1163,
-      "residual": 0.00533,
+      "starts": 1218,
+      "residual": 0.00788,
       "bands": {
         "短": {
-          "starts": 393,
-          "residual": -0.00027
+          "starts": 412,
+          "residual": 0.0013
         },
         "マ": {
-          "starts": 510,
-          "residual": -0.00316
+          "starts": 538,
+          "residual": 0.00083
         },
         "中": {
-          "starts": 194,
-          "residual": 0.02971
+          "starts": 202,
+          "residual": 0.032
         }
       }
     },
     "本田正重": {
       "starts": 20,
-      "residual": 0.01727,
+      "residual": 0.01719,
       "bands": {}
     },
     "木幡育也": {
-      "starts": 244,
-      "residual": -0.03306,
+      "starts": 260,
+      "residual": -0.03498,
       "bands": {
         "短": {
-          "starts": 80,
-          "residual": -0.03031
+          "starts": 88,
+          "residual": -0.03562
         },
         "マ": {
-          "starts": 127,
-          "residual": -0.03679
+          "starts": 135,
+          "residual": -0.03693
         }
       }
     },
     "木幡巧也": {
-      "starts": 1264,
-      "residual": -0.00584,
+      "starts": 1317,
+      "residual": -0.00291,
       "bands": {
         "短": {
-          "starts": 457,
-          "residual": -0.01802
+          "starts": 473,
+          "residual": -0.00959
         },
         "マ": {
-          "starts": 576,
-          "residual": -0.00294
+          "starts": 602,
+          "residual": -0.00135
         },
         "中": {
-          "starts": 182,
-          "residual": 0.01696
+          "starts": 190,
+          "residual": 0.01111
         }
       }
     },
     "木幡初也": {
-      "starts": 345,
-      "residual": -0.02948,
+      "starts": 367,
+      "residual": -0.02866,
       "bands": {
         "短": {
-          "starts": 157,
-          "residual": -0.01847
+          "starts": 168,
+          "residual": -0.0241
         },
         "マ": {
-          "starts": 157,
-          "residual": -0.03249
+          "starts": 168,
+          "residual": -0.02565
         }
       }
     },
     "野中悠太": {
-      "starts": 571,
-      "residual": -0.01515,
+      "starts": 590,
+      "residual": -0.01202,
       "bands": {
         "短": {
-          "starts": 218,
-          "residual": -0.01128
+          "starts": 226,
+          "residual": -0.00471
         },
         "マ": {
-          "starts": 257,
-          "residual": -0.02048
+          "starts": 266,
+          "residual": -0.01837
         }
       }
     },
     "野畑凌": {
       "starts": 7,
-      "residual": -0.06657,
+      "residual": -0.0665,
       "bands": {}
     },
     "矢野貴之": {
-      "starts": 34,
-      "residual": -0.05999,
+      "starts": 40,
+      "residual": -0.01246,
       "bands": {}
     },
     "落合玄太": {
       "starts": 36,
-      "residual": 0.01835,
+      "residual": 0.0185,
       "bands": {}
     },
     "和田陽希": {
-      "starts": 672,
-      "residual": -0.00895,
+      "starts": 698,
+      "residual": -0.00638,
       "bands": {
         "短": {
-          "starts": 285,
-          "residual": -0.00244
+          "starts": 298,
+          "residual": 0.00145
         },
         "マ": {
-          "starts": 287,
-          "residual": -0.02718
+          "starts": 298,
+          "residual": -0.02282
         }
       }
     },
     "和田翼": {
       "starts": 18,
-      "residual": -0.03979,
+      "residual": -0.04003,
       "bands": {}
     },
     "和田竜二": {
       "starts": 530,
-      "residual": -0.00249,
+      "residual": -0.00244,
       "bands": {
         "短": {
           "starts": 200,
-          "residual": 0.0113
+          "residual": 0.01125
         },
         "マ": {
           "starts": 225,
-          "residual": -0.00506
+          "residual": -0.005
         },
         "中": {
           "starts": 84,
-          "residual": -0.02485
+          "residual": -0.0246
         }
       }
     },
     "鷲頭虎太": {
       "starts": 354,
-      "residual": 0.01839,
+      "residual": 0.01836,
       "bands": {
         "短": {
           "starts": 149,
-          "residual": 0.03106
+          "residual": 0.03103
         },
         "マ": {
           "starts": 162,
-          "residual": 0.0282
+          "residual": 0.02819
         }
       }
     }

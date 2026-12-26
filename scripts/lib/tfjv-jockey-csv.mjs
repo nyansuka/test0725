@@ -1,5 +1,5 @@
 /**
- * TARGET 騎手データ CSV（見出し付き）。
+ * TARGET 騎手データ CSV（見出し付き、または同じ45列の見出しなし）。
  * 成績フルセットとは別ファイル。コードは JRA-VAN の騎手コード。
  */
 import { toInt, toNum } from "./tfjv-csv.mjs";
@@ -51,6 +51,62 @@ const FIELDS = {
   "本年順位(平地)": "rank_flat",
   "前年順位(平地)": "rank_flat_prev",
 };
+
+const DEFAULT_HEADERS = [
+  "順位",
+  "名前(ターゲット内表記)",
+  "フルネーム(JRA-VANデータ内表記)",
+  "読み(半角仮名/欧字)",
+  "欧字表記名",
+  "所属",
+  "年齢",
+  "誕生日",
+  "免許取得年",
+  "キャリア",
+  "本年着度数",
+  "1着数",
+  "2着数",
+  "3着数",
+  "着外数",
+  "総数",
+  "勝率",
+  "連対率",
+  "複勝率",
+  "前年着度数",
+  "前年1着",
+  "前年2着",
+  "前年3着",
+  "前年着外",
+  "前年総数",
+  "前年勝率",
+  "前年連対率",
+  "前年複勝率",
+  "生涯着度数",
+  "生涯1着",
+  "生涯2着",
+  "生涯3着",
+  "生涯着外",
+  "生涯総数",
+  "生涯勝率",
+  "生涯連対率",
+  "生涯複勝率",
+  "コード",
+  "現役・抹消",
+  "チェック",
+  "勝数前年比",
+  "総レース数前年比",
+  "コメント",
+  "本年順位(平地)",
+  "前年順位(平地)",
+];
+
+function looksLikeHeaderlessJockey(cols) {
+  return (
+    /^\d+$/.test(String(cols[0] ?? "").trim()) &&
+    cols.length >= 38 &&
+    /^\d{4,5}$/.test(String(cols[37] ?? "").replace(/\D/g, ""))
+  );
+}
 
 const INTS = new Set([
   "rank_no",
@@ -132,13 +188,18 @@ export function parseJockeyCsv(text) {
     .split(/\r?\n/)
     .filter((line) => line.trim());
   if (!lines.length) return { headers: [], rows: [], skipped: 0 };
-  const headers = parseCsvLine(lines[0]);
+  let headers = parseCsvLine(lines[0]);
+  let start = 1;
   if (!headers.includes("コード") || !headers.includes("名前(ターゲット内表記)")) {
-    return { headers, rows: [], skipped: lines.length };
+    if (!looksLikeHeaderlessJockey(headers)) {
+      return { headers, rows: [], skipped: lines.length };
+    }
+    headers = DEFAULT_HEADERS;
+    start = 0;
   }
   const rows = [];
   let skipped = 0;
-  for (const line of lines.slice(1)) {
+  for (const line of lines.slice(start)) {
     const row = parseJockeyRow(headers, parseCsvLine(line));
     if (!row) skipped += 1;
     else rows.push(row);

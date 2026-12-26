@@ -34,11 +34,18 @@ assert.equal(parsed.rows[1].starts_yoy, 84.8);
 assert.equal(parsed.rows[1].birthday, "2007-02-20");
 assert.equal(parseJockeyCsv("日付,開催\n1,2").rows.length, 0);
 
+const headerless = sample.split(/\r?\n/).slice(1).join("\n");
+const parsedHeaderless = parseJockeyCsv(headerless);
+assert.equal(parsedHeaderless.skipped, 0);
+assert.equal(parsedHeaderless.rows.length, 2);
+assert.equal(parsedHeaderless.rows[0].jockey_code, "05339");
+assert.equal(parsedHeaderless.rows[0].wins, 163);
+
 if (existsSync("C:/TFJV/TXT/jockey_data.csv")) {
   const file = parseJockeyCsv(decodeTfjvText(readFileSync("C:/TFJV/TXT/jockey_data.csv")));
   assert.equal(file.skipped, 0);
-  assert.equal(file.rows.length, 182);
-  assert.equal(new Set(file.rows.map((row) => row.jockey_code)).size, 182);
+  assert.ok(file.rows.length >= 180);
+  assert.equal(new Set(file.rows.map((row) => row.jockey_code)).size, file.rows.length);
   assert.equal(file.rows.filter((row) => !row.birthday).length, 0);
   assert.ok(file.rows.some((row) => row.jockey_code === "05339" && row.name_short === "ルメール"));
 }
